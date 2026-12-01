@@ -262,18 +262,21 @@
             </div>
         </div>
     </section>      
-    <section id="contatos" class="contatos">
+     <section id="contatos" class="contatos">
         <h2 class="contatos-titulo">Entre em Contato</h2>
-        <p class="contatos-sub-titulo">Entre em contato via WhatsApp.</p>
-        
-        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+        <p class="contatos-sub-titulo">Tem alguma dica, projeto ou quer trocar uma ideia? Mande uma mensagem!</p>
+
+        <form action="mailto: silvapereiraalice528@gmail.com" method="post" enctype="text/plain" class="formulario-contato">
             <div class="grupo-form">
-                <input type="text" placeholder="Seu Nome" class="campo-form" id="nome" required>
+                <input type="text" placeholder="Seu Nome" class="campo-form" name="nome" required>
             </div>
             <div class="grupo-form">
-                <textarea class="campo-form" placeholder="Digite sua mensagem aqui..." id="menssagem" rows="5" required></textarea>
+                <input type="email" placeholder="Seu E-mail" class="campo-form" name="email" required>
             </div>
-            <button type="submit" class="botao-form">Enviar para WhatsApp</button>
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua mensagem aqui..." name="mensagem" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="botao-form">Enviar E-mail</button>
         </form>
     </section>
     <footer class="rodape">
@@ -292,19 +295,6 @@
     </footer>
 
     <script>
-        function enviarWhats(event) {
-            event.preventDefault();
-            const nome = document.getElementById("nome").value;
-            const menssagem = document.getElementById("menssagem").value;
-            const telefone = '5511917953772';
-
-            const texto = `Olá! Meu nome é ${nome}. ${menssagem}`;
-            const menssagemFormatada = encodeURIComponent(texto);
-            const url = `https://wa.me/${telefone}?text=${menssagemFormatada}`;
-
-            window.open(url, '_blank'); 
-        }
-
         function filtrarProjetos(categoria, elemento) {
             const botoes = document.querySelectorAll('.btn-filtro, .botao-filtro');
             botoes.forEach(btn => btn.classList.remove('ativo')); //oposto de ativo = desativo
