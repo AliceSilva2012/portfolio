@@ -20,6 +20,12 @@ A página possui uma identidade visual única e nostálgica (com a animação de
 
 ---
 
+## 🌎 Dá uma olhada! 
+
+- **Portfólio:** [VEJA MEU PORTIFÓLIO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/portfolio/)
+
+---
+
 ## 🚀 Como Executar o Projeto Localmente
 
 ### Pré-requisitos
