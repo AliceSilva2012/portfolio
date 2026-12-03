@@ -1,4 +1,4 @@
-# 🚀 Meu Portfólio Web | Alice Silva Pereira
+<h1 align="center">🚀 Meu Portfólio Web | Alice Silva Pereira</h1>
 
 <img width="1440" height="900" alt="Preview do Portfólio Web" src="https://github.com/user-attachments/assets/ce9774a8-1072-47dc-a140-7acaf5474efc" />
 
