@@ -5,7 +5,6 @@ const USUARIO_GITHUB = 'AliceSilva2012';
 const CAMINHO_SAIDA = path.resolve('data/projetos.json');
 const TOKEN_GITHUB = process.env.GITHUB_TOKEN || '';
 const CHAVE_GROQ = process.env.GROQ_API_KEY || '';
-const CHAVE_GEMINI = process.env.GEMINI_API_KEY || '';
 
 const CAPAS_LOCAIS = {
   previsao_tempo: './img/projeto5.png',
@@ -20,6 +19,10 @@ const CAPAS_LOCAIS = {
   ominitrix: './img/projeto9.png',
   'trainer-wiki': './img/projeto11.png'
 };
+
+function esperar(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
 
 function cabecalhosGithub() {
   const cabecalhos = {
@@ -96,7 +99,7 @@ Schema obrigatório:
 }
 
 Regras de categorização:
-- Use "fullstack" se envolver Back-End + Front-End ou integração com IA/LLMs (Groq, Gemini, OpenRouter).
+- Use "fullstack" se envolver Back-End + Front-End ou integração com IA/LLMs (Groq, OpenRouter).
 - Use "backend" se for API REST pura, CLI em Node.js, automação ou pipeline CI/CD sem interface web principal.
 - Use "frontend" se for aplicação web client-side (HTML, CSS, JS, consumo de APIs no navegador).
 
@@ -198,20 +201,18 @@ async function gerarResumoProjeto(repo, readme) {
   if (CHAVE_GROQ) {
     try {
       const convertido = await gerarComGroq(prompt);
-      return normalizarDadosIa(convertido, repo);
+      return {
+        geradoPorIa: true,
+        dadosIa: normalizarDadosIa(convertido, repo)
+      };
     } catch (erro) {
       console.warn(`Falha na Groq para ${repo.name}: ${erro.message}`);
     }
   }
-  if (CHAVE_GEMINI) {
-    try {
-      const convertido = await gerarComGemini(prompt);
-      return normalizarDadosIa(convertido, repo);
-    } catch (erro) {
-      console.warn(`Falha no Gemini para ${repo.name}: ${erro.message}`);
-    }
-  }
-  return metadadosPadrao(repo);
+  return {
+    geradoPorIa: false,
+    dadosIa: metadadosPadrao(repo)
+  };
 }
 
 async function executar() {
@@ -225,6 +226,7 @@ async function executar() {
     const emCache = mapaExistente.get(repo.name);
     const semAlteracoes =
       emCache &&
+      emCache.geradoPorIa !== false &&
       emCache.ultimoCommitEm === repo.pushed_at &&
       emCache.urlDemo === (repo.homepage || '');
 
@@ -243,11 +245,12 @@ async function executar() {
       buscarReadme(repo.name),
       resolverImagemCapa(repo)
     ]);
-    const dadosIa = await gerarResumoProjeto(repo, readme);
+    const { geradoPorIa, dadosIa } = await gerarResumoProjeto(repo, readme);
 
     projetosAtualizados.push({
       id: repo.id,
       repositorio: repo.name,
+      geradoPorIa,
       ...dadosIa,
       imagem,
       imagemAlternativa: `https://opengraph.githubassets.com/1/${USUARIO_GITHUB}/${repo.name}`,
@@ -257,6 +260,8 @@ async function executar() {
       ultimoCommitEm: repo.pushed_at,
       atualizadoEm: repo.updated_at
     });
+
+    await esperar(2000);
   }
 
   await fs.mkdir(path.dirname(CAMINHO_SAIDA), { recursive: true });

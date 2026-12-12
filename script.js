@@ -309,3 +309,78 @@ if (seletorOrdenacao) {
 }
 
 carregarProjetos();
+
+const modalProjeto = document.getElementById('modal-projeto');
+const botaoFecharModal = document.getElementById('modal-fechar');
+
+window.abrirModalProjeto = function (projeto) {
+    if (!modalProjeto) return;
+
+    const modalImagem = document.getElementById('modal-imagem');
+    const modalEtiqueta = document.getElementById('modal-etiqueta');
+    const modalTitulo = document.getElementById('modal-titulo');
+    const modalResumo = document.getElementById('modal-resumo');
+    const modalProblema = document.getElementById('modal-problema');
+    const modalPontos = document.getElementById('modal-pontos');
+    const modalPublico = document.getElementById('modal-publico');
+    const modalTecnologias = document.getElementById('modal-tecnologias');
+    const modalLinkDemo = document.getElementById('modal-link-demo');
+    const modalLinkGithub = document.getElementById('modal-link-github');
+
+    modalImagem.src = projeto.imagem;
+    modalImagem.alt = `Preview do projeto ${projeto.titulo}`;
+    modalImagem.onerror = function () {
+        this.onerror = null;
+        this.src = projeto.imagemAlternativa || '';
+    };
+
+    modalEtiqueta.className = `tag-categoria ${obterClasseTag(projeto.categoria)}`;
+    modalEtiqueta.textContent = projeto.etiqueta;
+    modalTitulo.textContent = projeto.titulo;
+    modalResumo.textContent = projeto.resumoCurto;
+    modalProblema.textContent = projeto.problema;
+    modalPublico.textContent = projeto.paraQuemE;
+
+    modalPontos.innerHTML = (projeto.pontosChave || [])
+        .map(ponto => `<li>${ponto}</li>`)
+        .join('');
+
+    modalTecnologias.innerHTML = (projeto.tecnologias || [])
+        .map(tech => `<span class="selo-tecnologia">${tech}</span>`)
+        .join('');
+
+    if (projeto.urlDemo) {
+        modalLinkDemo.href = projeto.urlDemo;
+        modalLinkDemo.style.display = 'inline-flex';
+    } else {
+        modalLinkDemo.style.display = 'none';
+    }
+
+    modalLinkGithub.href = projeto.urlGithub;
+    modalProjeto.hidden = false;
+    document.body.style.overflow = 'hidden';
+};
+
+function fecharModalProjeto() {
+    if (!modalProjeto) return;
+    modalProjeto.hidden = true;
+    document.body.style.overflow = '';
+}
+
+if (botaoFecharModal) {
+    botaoFecharModal.addEventListener('click', fecharModalProjeto);
+}
+
+if (modalProjeto) {
+    modalProjeto.addEventListener('click', evento => {
+        if (evento.target === modalProjeto) {
+            fecharModalProjeto();
+        }
+    });
+}
+
+document.addEventListener('keydown', evento => {
+    if (evento.key === 'Escape' && modalProjeto && !modalProjeto.hidden) {
+        fecharModalProjeto();
+    }
+});

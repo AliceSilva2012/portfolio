@@ -35,31 +35,27 @@
         </ul>
     </nav>
     <main id="inicio" class="cabecalho">
-        <img src="./img/pfp.jpeg" alt="Foto de perfil de Alice Silva" class="foto-perfil">
+        <img src="./img/pfp.jpeg" alt="Foto de perfil - Alice Silva" class="foto-perfil">
         <h1>Alice Silva Pereira</h1>
         <p class="subtitulo-hero">
             <span class="sr-only">Estudante de Desenvolvimento Full-Stack, Rotas, IA & APIs, Automações & GitHub Actions, Desenvolvendo projetos</span>
             <span id="typewriter-texto" aria-hidden="true"></span><span class="cursor" aria-hidden="true">|</span>
         </p>
     </main>
-    <section id="terminal" class="terminal-container">
-    <div class="terminal-header">
-        <div class="terminal-botoes">
-            <span class="dot vermelho"></span>
-            <span class="dot amarelo"></span>
-            <span class="dot verde"></span>
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">Olá! Meu nome é Alice Silva Pereira e tenho 14 anos. Sou estudante de desenvolvimento de software focada no ecossistema JavaScript. Construo interfaces modernas e dinâmicas no Front-End, além de explorar a criação de APIs, aplicações CLI via linha de comando em Node.js e esteiras de testes automatizados.</p>
         </div>
-        <span class="terminal-titulo">alice@portfolio:~ (bash)</span>
-    </div>
-    <div class="terminal-body" id="terminal-body">
-        <p class="boas-vindas">Bem-vindo ao AliceOS! Digite <strong>'help'</strong> para começar.</p>
-        <div id="terminal-saida"></div>
-        <div class="terminal-linha-input">
-            <span class="prompt">alice@dev:~$</span>
-            <input type="text" id="terminal-input" placeholder="Digite um comando..." autocomplete="off">
+        <h2 class="sobre-titulo">Minha Jornada</h2>
+        <div class="sobre-caixa sobre-caixa-grid">
+            <img class="sobre-imagem" src="./img/sobre.png" alt="Foto sobre minha jornada">
+            <div class="sobre-conteudo-texto">
+                <p class="sobre-paragrafo">Minha trajetória começou com a construção de projetos focados em HTML semântico, CSS e manipulação de DOM (JavaScript). Conforme avancei nos estudos, passei a conectar meus projetos a APIs externas (como a iTunes Search API e OpenWeatherMap) e a integrar modelos de Inteligência Artificial via Groq API.</p>
+                <p class="sobre-paragrafo">Hoje, estou expandindo meus conhecimentos em Back-End com Node.js, aplicando Orientação a Objetos e estruturando pipelines de CI/CD via GitHub Actions para garantir a qualidade, versionamento e execução automatizada dos meus projetos e testes de código.</p>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
     <section id="tecnologias" class="habilidades">
         <h2 class="habilidades-titulo">Tecnologias e Habilidades</h2>
         <p class="habilidades-sub-titulo">O que estou aprendendo e utilizo para construir meus projetos</p>
@@ -102,19 +98,23 @@
             </div>
         </div>
     </section>
-    <section id="sobre" class="sobre">
-        <h2 class="sobre-titulo">Sobre mim</h2>
-        <div class="sobre-caixa">
-            <p class="sobre-paragrafo">Olá! Meu nome é Alice Silva Pereira e tenho 14 anos. Sou estudante de desenvolvimento de software focada no ecossistema JavaScript. Construo interfaces modernas e dinâmicas no Front-End, além de explorar a criação de APIs, aplicações CLI via linha de comando em Node.js e esteiras de testes automatizados.</p>
+    <section id="terminal" class="terminal-container">
+    <div class="terminal-header">
+        <div class="terminal-botoes">
+            <span class="dot vermelho"></span>
+            <span class="dot amarelo"></span>
+            <span class="dot verde"></span>
         </div>
-        <h2 class="sobre-titulo">Minha Jornada</h2>
-        <div class="sobre-caixa sobre-caixa-grid">
-            <img class="sobre-imagem" src="./img/sobre.png" alt="Foto sobre minha jornada">
-            <div class="sobre-conteudo-texto">
-                <p class="sobre-paragrafo">Minha trajetória começou com a construção de projetos focados em HTML semântico, CSS e manipulação de DOM (JavaScript). Conforme avancei nos estudos, passei a conectar meus projetos a APIs externas (como a iTunes Search API e OpenWeatherMap) e a integrar modelos de Inteligência Artificial via Groq API.</p>
-                <p class="sobre-paragrafo">Hoje, estou expandindo meus conhecimentos em Back-End com Node.js, aplicando Orientação a Objetos e estruturando pipelines de CI/CD via GitHub Actions para garantir a qualidade, versionamento e execução automatizada dos meus projetos e testes de código.</p>
-            </div>
+        <span class="terminal-titulo">alice@portfolio:~ (bash)</span>
+    </div>
+    <div class="terminal-body" id="terminal-body">
+        <p class="boas-vindas">Bem-vindo ao AliceOS! Digite <strong>'help'</strong> para começar.</p>
+        <div id="terminal-saida"></div>
+        <div class="terminal-linha-input">
+            <span class="prompt">alice@dev:~$</span>
+            <input type="text" id="terminal-input" placeholder="Digite um comando..." autocomplete="off">
         </div>
+    </div>
     </section>
         <section id="projetos" class="projetos">
         <h2 class="projetos-titulo">Projetos em Destaque</h2>
@@ -145,7 +145,38 @@
 
         <p id="mensagem-vazia" class="mensagem-vazia" hidden>Nenhum projeto encontrado para esse filtro ou busca.</p>
         <div class="projetos-caixa" id="lista-projetos"></div>
-    </section>      
+    </section> 
+    <section id="estatisticas" class="estatisticas-github">
+        <h2 class="projetos-titulo">Atividade no GitHub</h2>
+        <p class="projetos-sub-titulo">Estatísticas em tempo real e histórico de contribuições</p>
+
+        <div class="estatisticas-caixa">
+            <div class="estatisticas-cards">
+                <img
+                    src="https://github-readme-stats.vercel.app/api?username=AliceSilva2012&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a"
+                    alt="Estatísticas do GitHub de AliceSilva2012"
+                    class="estatistica-imagem"
+                    loading="lazy"
+                >
+                <img
+                    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliceSilva2012&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a"
+                    alt="Linguagens mais usadas por AliceSilva2012"
+                    class="estatistica-imagem"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="cobrinha-container">
+                <img
+                    src="https://raw.githubusercontent.com/AliceSilva2012/AliceSilva2012/output/github-contribution-grid-snake-dark.svg"
+                    alt="Animação da cobrinha das contribuições no GitHub"
+                    class="cobrinha-imagem"
+                    loading="lazy"
+                    onerror="this.parentElement.style.display='none';"
+                >
+            </div>
+        </div>
+    </section>     
      <section id="contatos" class="contatos">
         <h2 class="contatos-titulo">Entre em Contato</h2>
         <p class="contatos-sub-titulo">Tem alguma dica, projeto ou quer trocar uma ideia? Mande uma mensagem!</p>
@@ -177,7 +208,42 @@
             </div>
         </div>
     </footer>
+        <div id="modal-projeto" class="modal-fundo" hidden role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+        <div class="modal-caixa">
+            <button type="button" id="modal-fechar" class="modal-fechar" aria-label="Fechar detalhes">&times;</button>
+            <img id="modal-imagem" src="" alt="" class="modal-imagem">
+            <div class="modal-conteudo">
+                <span id="modal-etiqueta" class="tag-categoria"></span>
+                <h3 id="modal-titulo" class="modal-titulo"></h3>
+                <p id="modal-resumo" class="modal-texto"></p>
 
+                <div class="modal-secao">
+                    <h4>Problema que resolve</h4>
+                    <p id="modal-problema" class="modal-texto"></p>
+                </div>
+
+                <div class="modal-secao">
+                    <h4>Funcionalidades principais</h4>
+                    <ul id="modal-pontos" class="modal-lista"></ul>
+                </div>
+
+                <div class="modal-secao">
+                    <h4>Para quem é</h4>
+                    <p id="modal-publico" class="modal-texto"></p>
+                </div>
+
+                <div class="modal-secao">
+                    <h4>Tecnologias utilizadas</h4>
+                    <div id="modal-tecnologias" class="lista-tecnologias"></div>
+                </div>
+
+                <div class="modal-acoes">
+                    <a id="modal-link-demo" href="#" target="_blank" rel="noopener noreferrer" class="botao-detalhes">Testar no Navegador</a>
+                    <a id="modal-link-github" href="#" target="_blank" rel="noopener noreferrer" class="btn-filtro">Ver Código no GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
     <script>
         function filtrarProjetos(categoria, elemento) {
             const botoes = document.querySelectorAll('.btn-filtro, .botao-filtro');
