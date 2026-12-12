@@ -1,311 +1,267 @@
-const terminalInput = document.getElementById('terminal-input');
-const terminalSaida = document.getElementById('terminal-saida');
-const terminalBody = document.getElementById('terminal-body');
+import fs from 'node:fs/promises';
+import path from 'node:path';
 
-const comandos = {
-    help: "Comandos disponíveis: <strong>sobre</strong>, <strong>skills</strong>, <strong>projetos</strong>, <strong>github</strong>, <strong>easter eggs</strong>, <strong>clear</strong> <br> <strong style='color: #f83838;'>ATENÇÃO: easter eggs disponíveis, tente encontrar!</strong>",
-    sobre: "Alice Silva Pereira, 14 anos. Estudante Full-Stack focada no ecossistema JavaScript, Node.js e automações de testes com GitHub Actions.",
-    skills: "HTML5, CSS3, JavaScript, Node.js, Git/GitHub, GitHub Actions e consumo de REST APIs.",
-    projetos: "Alguns dos meus projetos mais recentes:<br>1. J.A.R.V.I.S. (IA & Voz)<br>2. Conversa com Terminal (CLI em Node.js)<br>3. Previsão do Tempo (API Groq)<br>4. Spotify Web (iTunes API)<br>Inclusive, todos estão sincronizados automaticamente na seção de Projetos!<br><strong style='color: #38bdf8;'>Dica: tente encontrar os easter eggs!</strong>",
-    github: 'Meu perfil: <a href="https://github.com/AliceSilva2012" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">github.com/AliceSilva2012</a>',
-    eastereggs: "Achou que era só isso? Tente procurar mais easter eggs, tem muitos escondidos!",
-    "easter eggs": "Achou que era só isso? Tente procurar mais easter eggs, tem muitos escondidos!",
-    "easter egg": "Parabéns, você desbloqueou um easter egg! <br> Tente procurar mais, tem muitos escondidos!",
-    clear: "Terminal limpo! Digite <strong style='color: #38bdf8;'>help</strong> para ver os comandos disponíveis.",
-    404: "Achou que ia conseguir me bugar não é? <br> Digite <strong style='color: #38bdf8;'>help</strong> para ver os comandos disponíveis.",
-    ps2: "🔊 WOOOOOOOOOOWWW (não esquece do PS3!)",
-    ps3: "🎮 'Não esquece do PS4!'",
-    ps4: "🎮 'Não esquece do ps5!'",
-    ps1: "🎮 'Não esquece do PS2!'",
-    psvita: "🎮 'Não esquece do XBOX!'",
-    jarvis: "🤖 'Ao seu dispor, Sr. Stark. Sistemas operando a 100%.'",
-    ps5: "🎮 'Não esquece do psvita!'",
-    zelda: "🗡️ 'It's dangerous to go alone! Take this: console.log(\"Hero!\");'",
-    "tony stark": "🦾 'Eu sou o Homem de Ferro.'",
-    nintendinho: "🎮 'Não esquece do nintendo switch!'",
-    "nintendo switch": "🎮 'Não esquece do game boy!'",
-    "game boy": "🎮 'Não esquece do nintendo ds!'",
-    "nintendo ds": "🎮 'Não esquece do nintendo 3ds!'",
-    "nintendo 3ds": "🎮 'Não esquece do xbox 360!'",
-    "xbox 360": "🎮 'Não esquece do xbox one!'",
-    "xbox one": "🎮 'Não esquece do minecraft!'",
-    nintendo: "🎮 'ZEEEELLLLDAAAAAAAAAAAAAAA!'",
-    xbox: "🎮 'Xbox? NOSTALGIC (não esquece do nintendinho)'",
-    code: "Easter egg encontrado! Você é um verdadeiro dev, parabéns! <br> Tente procurar mais easter eggs, tem muitos escondidos!",
-    minecraft: "⛏️ 'Cuidado com os Creepers! Não esquece do super mario world!'",
-    "super mario world": "🍄 'Não esquece do super mario 64!'",
-    "super mario 64": "🍄 'Não esquece do sonic!'",
-    sonic: "🦔 'Não esquece do tetris!'",
-    tetris: "🧩 'Não esquece do pacman!'",
-    pacman: "👾 'Não esquece do donkey kong!'",
-    "donkey kong": "🦍 'Não esquece do pokemon!'",
-    "capitao america": "Eu posso fazer isso o dia todo.",
-    thor: "Traga-me o Thanos!",
-    hulk: "Esse é o meu segredo, Capitão, tô sempre com raiva.",
-    "homem aranha": "🕷️ 'Com grandes poderes vêm grandes responsabilidades.'",
-    "viuva negra": "Eu não tinha nada, e aí eu consegui esse emprego, essa família. Mas nada dura para sempre.",
-    "gaviao arqueiro": "A cidade está voando, estamos lutando contra um exército de robôs e eu tenho um arco e flecha. Nada disso faz sentido.",
-    pokemon: "🔴 'Um Pikachu selvagem apareceu! Ele usou Choque do Trovão no seu servidor! <br> <span style='color: #efecec;'>Caramba, que tanto jogo, já viu algum filme dos Vingadores?</span>'",
-    roblox: "AAÀAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA, não me pagam pra isso!",
-    jesus: "✝️ 'Eu sou o caminho, a verdade e a vida'. <br> Boa, tem muito mais easter eggs escondidos, tente procurar mais!",
-    darthvader: "'Luke, eu sou seu pai.', <br> AAAAAAAAAAAAAAAA, plot twist!",
-    ola: "Olá, que formal! Está procurando easter eggs? Tenta de novo<br>Digite <strong style='color: #38bdf8;'>help</strong> para ver os comandos disponíveis. <br> Digite <strong style='color: #38bdf8;'>clear</strong> para o terminal voltar ao normal (se quiser).",
-    alice: "EEEEEEEEUUUUU?!",
-    matrix: "<span style='color: #00ff00;'>01000001 01001100 01001001 01000011 01000101 (Você encontrou a Matrix!)</span>",
-    oi: "Olá ser humano! Digite <strong style='color: #38bdf8;'>help</strong> para ver os comandos disponíveis."
+const USUARIO_GITHUB = 'AliceSilva2012';
+const CAMINHO_SAIDA = path.resolve('data/projetos.json');
+const TOKEN_GITHUB = process.env.GITHUB_TOKEN || '';
+const CHAVE_GROQ = process.env.GROQ_API_KEY || '';
+const CHAVE_GEMINI = process.env.GEMINI_API_KEY || '';
+
+const CAPAS_LOCAIS = {
+  previsao_tempo: './img/projeto5.png',
+  spotify: './img/projeto8.png',
+  pixelhub: './img/projeto1.png',
+  projetoSTEAM: './img/projeto2.png',
+  'agente-ia': './img/projeto10.png',
+  'teste_node-js': './img/projeto7.png',
+  pokedex: './img/projeto3.png',
+  deliveryhub: './img/projeto4.png',
+  selibi: './img/projeto6.png',
+  ominitrix: './img/projeto9.png',
+  'trainer-wiki': './img/projeto11.png'
 };
 
-if (terminalInput) {
-    terminalInput.addEventListener('keydown', function (event) {
-        if (event.key === 'Enter') {
-            const comandoDigitado = this.value.trim().toLowerCase();
-            this.value = '';
-            if (comandoDigitado === '') return;
-            if (comandoDigitado === 'limpar' || comandoDigitado === 'clear') {
-                terminalSaida.innerHTML = '';
-                return;
-            }
-            processarComando(comandoDigitado);
-        }
-    });
+function cabecalhosGithub() {
+  const cabecalhos = {
+    Accept: 'application/vnd.github+json',
+    'User-Agent': `${USUARIO_GITHUB}-sincronizador-portfolio`
+  };
+  if (TOKEN_GITHUB) {
+    cabecalhos.Authorization = `Bearer ${TOKEN_GITHUB}`;
+  }
+  return cabecalhos;
 }
 
-function processarComando(comando) {
-    const linhaComando = document.createElement('div');
-    linhaComando.style.marginTop = '8px';
-    linhaComando.innerHTML = `<span class="prompt">alice@dev:~$</span> ${comando}`;
-    terminalSaida.appendChild(linhaComando);
+async function lerProjetosExistentes() {
+  try {
+    const conteudo = await fs.readFile(CAMINHO_SAIDA, 'utf-8');
+    const convertido = JSON.parse(conteudo);
+    return Array.isArray(convertido) ? convertido : [];
+  } catch {
+    return [];
+  }
+}
 
-    if (comando === 'matrix') {
-        terminalBody.style.backgroundColor = '#020617';
-        terminalBody.style.borderColor = '#00ff00';
-        terminalBody.style.boxShadow = '0 0 15px rgba(0, 255, 0, 0.4)';
+async function buscarRepositoriosMarcados() {
+  const url = `https://api.github.com/search/repositories?q=user:${USUARIO_GITHUB}+topic:portfolio&sort=updated&order=desc&per_page=100`;
+  const resposta = await fetch(url, { headers: cabecalhosGithub() });
+  if (!resposta.ok) {
+    throw new Error(`Falha na API de Busca do GitHub: ${resposta.status} ${await resposta.text()}`);
+  }
+  const dados = await resposta.json();
+  return dados.items || [];
+}
+
+async function buscarReadme(nomeRepo) {
+  const url = `https://api.github.com/repos/${USUARIO_GITHUB}/${nomeRepo}/readme`;
+  const resposta = await fetch(url, { headers: cabecalhosGithub() });
+  if (!resposta.ok) {
+    return '';
+  }
+  const dados = await resposta.json();
+  if (!dados.content) {
+    return '';
+  }
+  return Buffer.from(dados.content, 'base64').toString('utf-8').slice(0, 8000);
+}
+
+async function resolverImagemCapa(repo) {
+  const branch = repo.default_branch || 'main';
+  const urlPreview = `https://raw.githubusercontent.com/${USUARIO_GITHUB}/${repo.name}/${branch}/preview.png`;
+  try {
+    const verificacao = await fetch(urlPreview, { method: 'HEAD' });
+    if (verificacao.ok) {
+      return urlPreview;
     }
-
-    const linhaResposta = document.createElement('div');
-    linhaResposta.style.color = '#cbd5e1';
-    linhaResposta.style.marginBottom = '8px';
-
-    if (comandos[comando]) {
-        linhaResposta.innerHTML = comandos[comando];
-    } else {
-        linhaResposta.innerHTML = `Comando não reconhecido: <span style="color: #ef4444;">${comando}</span>. Digite <strong style="color: #38bdf8;">'help'</strong> para ver a lista.`;
-    }
-
-    terminalSaida.appendChild(linhaResposta);
-    terminalBody.scrollTop = terminalBody.scrollHeight;
+  } catch {}
+  if (CAPAS_LOCAIS[repo.name]) {
+    return CAPAS_LOCAIS[repo.name];
+  }
+  return `https://opengraph.githubassets.com/1/${USUARIO_GITHUB}/${repo.name}`;
 }
 
-const frases = [
-    "Estudante de Desenvolvimento Full-Stack",
-    "Rotas, IA & APIs",
-    "Automações & GitHub Actions",
-    "Desenvolvendo projetos"
-];
+function montarPrompt(repo, readme) {
+  return `Analise os metadados e o README de um repositório do GitHub e retorne APENAS um objeto JSON válido em português do Brasil (pt-BR), sem markdown e sem texto extra.
 
-const elementoTexto = document.getElementById('typewriter-texto');
-const prefereMenosMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-if (elementoTexto) {
-    if (prefereMenosMovimento) {
-        elementoTexto.textContent = frases[0];
-    } else {
-        let fraseIndex = 0;
-        let letraIndex = 0;
-        let apagando = false;
-
-        function animarTexto() {
-            const fraseAtual = frases[fraseIndex];
-            if (!apagando) {
-                elementoTexto.textContent = fraseAtual.substring(0, letraIndex + 1);
-                letraIndex++;
-                if (letraIndex === fraseAtual.length) {
-                    apagando = true;
-                    setTimeout(animarTexto, 2000);
-                    return;
-                }
-            } else {
-                elementoTexto.textContent = fraseAtual.substring(0, letraIndex - 1);
-                letraIndex--;
-                if (letraIndex === 0) {
-                    apagando = false;
-                    fraseIndex = (fraseIndex + 1) % frases.length;
-                }
-            }
-            setTimeout(animarTexto, apagando ? 50 : 100);
-        }
-
-        animarTexto();
-    }
+Schema obrigatório:
+{
+  "titulo": "Nome limpo e atrativo do projeto",
+  "categoria": "fullstack" | "backend" | "frontend",
+  "etiqueta": "Rótulo curto da tag, ex: Full-Stack & IA, Back-End & CI/CD, Front-End & API",
+  "resumoCurto": "Resumo técnico direto em 2 a 3 frases sobre o que o projeto faz e tecnologias principais.",
+  "problema": "Qual problema real essa aplicação resolve em 1 a 2 frases.",
+  "pontosChave": ["Funcionalidade 1", "Funcionalidade 2", "Funcionalidade 3"],
+  "tecnologias": ["Tech 1", "Tech 2", "Tech 3"],
+  "paraQuemE": "Público-alvo ou cenário de uso ideal em 1 frase."
 }
 
-function enviarWhats(event) {
-    event.preventDefault();
-    const nome = document.getElementById('nome').value;
-    const menssagem = document.getElementById('menssagem').value;
-    const telefone = '5511917953772';
-    const texto = `Olá! Meu nome é ${nome}. ${menssagem}`;
-    const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
-    window.open(url, '_blank', 'noopener,noreferrer');
+Regras de categorização:
+- Use "fullstack" se envolver Back-End + Front-End ou integração com IA/LLMs (Groq, Gemini, OpenRouter).
+- Use "backend" se for API REST pura, CLI em Node.js, automação ou pipeline CI/CD sem interface web principal.
+- Use "frontend" se for aplicação web client-side (HTML, CSS, JS, consumo de APIs no navegador).
+
+Metadados do repositório:
+- Nome: ${repo.name}
+- Descrição: ${repo.description || 'Sem descrição'}
+- Linguagem principal: ${repo.language || 'Não informada'}
+- Tópicos: ${(repo.topics || []).join(', ')}
+- Homepage: ${repo.homepage || 'Nenhuma'}
+
+Conteúdo do README.md:
+${readme || 'README não disponível.'}`;
 }
 
-let todosOsProjetos = [];
-let categoriaAtiva = 'todos';
-let termoBusca = '';
-let ordenacaoAtiva = 'recentes';
-
-const containerProjetos = document.getElementById('lista-projetos');
-const campoBusca = document.getElementById('campo-busca-projetos');
-const seletorOrdenacao = document.getElementById('seletor-ordenacao');
-const mensagemVazia = document.getElementById('mensagem-vazia');
-const botoesFiltro = document.querySelectorAll('#filtros-projetos .btn-filtro');
-
-function obterClasseTag(categoria) {
-    const mapa = {
-        fullstack: 'tag-fullstack',
-        backend: 'tag-backend',
-        frontend: 'tag-frontend'
-    };
-    return mapa[categoria] || 'tag-frontend';
+async function gerarComGroq(prompt) {
+  const resposta = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${CHAVE_GROQ}`
+    },
+    body: JSON.stringify({
+      model: 'llama-3.3-70b-versatile',
+      temperature: 0.3,
+      response_format: { type: 'json_object' },
+      messages: [
+        {
+          role: 'system',
+          content: 'Você é um engenheiro de software sênior que documenta portfólios técnicos em JSON estrito.'
+        },
+        { role: 'user', content: prompt }
+      ]
+    })
+  });
+  if (!resposta.ok) {
+    throw new Error(`Erro na Groq API ${resposta.status}: ${await resposta.text()}`);
+  }
+  const dados = await resposta.json();
+  return JSON.parse(dados.choices[0].message.content);
 }
 
-function normalizarTexto(texto) {
-    return String(texto || '')
-        .toLowerCase()
-        .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '');
+async function gerarComGemini(prompt) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${CHAVE_GEMINI}`;
+  const resposta = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: {
+        temperature: 0.3,
+        responseMimeType: 'application/json'
+      }
+    })
+  });
+  if (!resposta.ok) {
+    throw new Error(`Erro na Gemini API ${resposta.status}: ${await resposta.text()}`);
+  }
+  const dados = await resposta.json();
+  const texto = dados.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
+  return JSON.parse(texto);
 }
 
-function ordenarLista(lista) {
-    const copia = [...lista];
-    if (ordenacaoAtiva === 'estrelas') {
-        return copia.sort((a, b) => (b.estrelas || 0) - (a.estrelas || 0));
-    }
-    if (ordenacaoAtiva === 'alfabetica') {
-        return copia.sort((a, b) => a.titulo.localeCompare(b.titulo, 'pt-BR'));
-    }
-    return copia.sort((a, b) => new Date(b.ultimoCommitEm || 0) - new Date(a.ultimoCommitEm || 0));
+function normalizarDadosIa(bruto, repo) {
+  const categoriasPermitidas = new Set(['fullstack', 'backend', 'frontend']);
+  const categoria = categoriasPermitidas.has(bruto.categoria) ? bruto.categoria : 'frontend';
+  return {
+    titulo: typeof bruto.titulo === 'string' && bruto.titulo.trim() ? bruto.titulo.trim() : repo.name,
+    categoria,
+    etiqueta: typeof bruto.etiqueta === 'string' && bruto.etiqueta.trim() ? bruto.etiqueta.trim() : 'Projeto',
+    resumoCurto: typeof bruto.resumoCurto === 'string' ? bruto.resumoCurto.trim() : (repo.description || ''),
+    problema: typeof bruto.problema === 'string' ? bruto.problema.trim() : 'Automação e prática de engenharia de software.',
+    pontosChave: Array.isArray(bruto.pontosChave) ? bruto.pontosChave.slice(0, 4).map(String) : [],
+    tecnologias: Array.isArray(bruto.tecnologias) ? bruto.tecnologias.map(String) : [repo.language].filter(Boolean),
+    paraQuemE: typeof bruto.paraQuemE === 'string' ? bruto.paraQuemE.trim() : 'Desenvolvedores e recrutadores técnicos.'
+  };
 }
 
-function renderizarProjetos() {
-    if (!containerProjetos) return;
-
-    const termoNormalizado = normalizarTexto(termoBusca);
-
-    const filtrados = todosOsProjetos.filter(projeto => {
-        const bateCategoria = categoriaAtiva === 'todos' || projeto.categoria === categoriaAtiva;
-        if (!bateCategoria) return false;
-        if (!termoNormalizado) return true;
-
-        const alvoBusca = normalizarTexto([
-            projeto.titulo,
-            projeto.repositorio,
-            projeto.etiqueta,
-            projeto.resumoCurto,
-            projeto.problema,
-            ...(projeto.tecnologias || [])
-        ].join(' '));
-
-        return alvoBusca.includes(termoNormalizado);
-    });
-
-    const ordenados = ordenarLista(filtrados);
-    containerProjetos.innerHTML = '';
-
-    if (ordenados.length === 0) {
-        if (mensagemVazia) mensagemVazia.hidden = false;
-        return;
-    }
-
-    if (mensagemVazia) mensagemVazia.hidden = true;
-
-    ordenados.forEach(projeto => {
-        const card = document.createElement('article');
-        card.className = 'projetos-card';
-        card.setAttribute('data-category', projeto.categoria);
-
-        const selosTech = (projeto.tecnologias || [])
-            .slice(0, 4)
-            .map(tech => `<span class="selo-tecnologia">${tech}</span>`)
-            .join('');
-
-        const linkDemoHtml = projeto.urlDemo
-            ? `<a href="${projeto.urlDemo}" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | `
-            : '';
-
-        card.innerHTML = `
-            <img
-                src="${projeto.imagem}"
-                alt="Preview do projeto ${projeto.titulo}"
-                class="projetos-imagem"
-                loading="lazy"
-                onerror="this.onerror=null;this.src='${projeto.imagemAlternativa || ''}';"
-            >
-            <div class="caixa-textos-projeto">
-                <span class="tag-categoria ${obterClasseTag(projeto.categoria)}">${projeto.etiqueta}</span>
-                <h3 class="info-projetos">${projeto.titulo}</h3>
-                <p class="info-projetos-descricao">${projeto.resumoCurto}</p>
-                <div class="lista-tecnologias">${selosTech}</div>
-                <div class="rodape-card-projeto">
-                    <p class="link-projetos">
-                        ${linkDemoHtml}<a href="${projeto.urlGithub}" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    </p>
-                    <button type="button" class="botao-detalhes" data-id="${projeto.id}">Ver Detalhes</button>
-                </div>
-            </div>
-        `;
-
-        card.addEventListener('click', evento => {
-            if (evento.target.closest('a')) return;
-            if (typeof window.abrirModalProjeto === 'function') {
-                window.abrirModalProjeto(projeto);
-            }
-        });
-
-        containerProjetos.appendChild(card);
-    });
+function metadadosPadrao(repo) {
+  return normalizarDadosIa(
+    {
+      titulo: repo.name,
+      categoria: repo.language === 'JavaScript' ? 'frontend' : 'backend',
+      etiqueta: repo.language || 'GitHub',
+      resumoCurto: repo.description || `Repositório ${repo.name} desenvolvido por ${USUARIO_GITHUB}.`,
+      problema: 'Aplicação prática de desenvolvimento web e automação.',
+      pontosChave: ['Código versionado no GitHub', 'Estrutura modular e documentada'],
+      tecnologias: [repo.language, ...(repo.topics || []).filter(t => t !== 'portfolio')].filter(Boolean),
+      paraQuemE: 'Estudantes e desenvolvedores interessados no ecossistema JavaScript.'
+    },
+    repo
+  );
 }
 
-async function carregarProjetos() {
-    if (!containerProjetos) return;
+async function gerarResumoProjeto(repo, readme) {
+  const prompt = montarPrompt(repo, readme);
+  if (CHAVE_GROQ) {
     try {
-        const resposta = await fetch('./data/projetos.json');
-        if (!resposta.ok) {
-            throw new Error(`Erro HTTP ${resposta.status}`);
-        }
-        const dados = await resposta.json();
-        todosOsProjetos = Array.isArray(dados) ? dados : [];
-        renderizarProjetos();
+      const convertido = await gerarComGroq(prompt);
+      return normalizarDadosIa(convertido, repo);
     } catch (erro) {
-        console.error('Erro ao carregar data/projetos.json:', erro);
-        if (mensagemVazia) {
-            mensagemVazia.textContent = 'Não foi possível carregar os projetos no momento.';
-            mensagemVazia.hidden = false;
-        }
+      console.warn(`Falha na Groq para ${repo.name}: ${erro.message}`);
     }
+  }
+  if (CHAVE_GEMINI) {
+    try {
+      const convertido = await gerarComGemini(prompt);
+      return normalizarDadosIa(convertido, repo);
+    } catch (erro) {
+      console.warn(`Falha no Gemini para ${repo.name}: ${erro.message}`);
+    }
+  }
+  return metadadosPadrao(repo);
 }
 
-botoesFiltro.forEach(botao => {
-    botao.addEventListener('click', () => {
-        botoesFiltro.forEach(b => b.classList.remove('ativo'));
-        botao.classList.add('ativo');
-        categoriaAtiva = botao.getAttribute('data-categoria') || 'todos';
-        renderizarProjetos();
+async function executar() {
+  const listaExistente = await lerProjetosExistentes();
+  const mapaExistente = new Map(listaExistente.map(item => [item.repositorio, item]));
+  const repositorios = await buscarRepositoriosMarcados();
+
+  const projetosAtualizados = [];
+
+  for (const repo of repositorios) {
+    const emCache = mapaExistente.get(repo.name);
+    const semAlteracoes =
+      emCache &&
+      emCache.ultimoCommitEm === repo.pushed_at &&
+      emCache.urlDemo === (repo.homepage || '');
+
+    if (semAlteracoes) {
+      projetosAtualizados.push({
+        ...emCache,
+        estrelas: repo.stargazers_count,
+        atualizadoEm: repo.updated_at
+      });
+      console.log(`[CACHE] ${repo.name} sem novos commits.`);
+      continue;
+    }
+
+    console.log(`[SINCRONIZANDO] Processando ${repo.name}...`);
+    const [readme, imagem] = await Promise.all([
+      buscarReadme(repo.name),
+      resolverImagemCapa(repo)
+    ]);
+    const dadosIa = await gerarResumoProjeto(repo, readme);
+
+    projetosAtualizados.push({
+      id: repo.id,
+      repositorio: repo.name,
+      ...dadosIa,
+      imagem,
+      imagemAlternativa: `https://opengraph.githubassets.com/1/${USUARIO_GITHUB}/${repo.name}`,
+      urlGithub: repo.html_url,
+      urlDemo: repo.homepage && repo.homepage.trim() ? repo.homepage.trim() : '',
+      estrelas: repo.stargazers_count,
+      ultimoCommitEm: repo.pushed_at,
+      atualizadoEm: repo.updated_at
     });
+  }
+
+  await fs.mkdir(path.dirname(CAMINHO_SAIDA), { recursive: true });
+  await fs.writeFile(CAMINHO_SAIDA, `${JSON.stringify(projetosAtualizados, null, 2)}\n`, 'utf-8');
+  console.log(`Concluído: ${projetosAtualizados.length} projetos salvos em data/projetos.json.`);
+}
+
+executar().catch(erro => {
+  console.error(erro);
+  process.exit(1);
 });
-
-if (campoBusca) {
-    campoBusca.addEventListener('input', evento => {
-        termoBusca = evento.target.value;
-        renderizarProjetos();
-    });
-}
-
-if (seletorOrdenacao) {
-    seletorOrdenacao.addEventListener('change', evento => {
-        ordenacaoAtiva = evento.target.value;
-        renderizarProjetos();
-    });
-}
-
-carregarProjetos();
