@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1430191873,
+    "repositorio": "teste_node-js",
+    "titulo": "teste_node-js",
+    "categoria": "frontend",
+    "etiqueta": "JavaScript",
+    "resumoCurto": "Minha primeira interação com node js, que agora recebeu um v2, desenvolvendo ainda mais o projeto.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "JavaScript"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto7.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
+    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
+    "urlDemo": "",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-09T20:45:37Z",
+    "atualizadoEm": "2026-12-10T20:56:19Z"
+  },
+  {
+    "id": 1436977584,
+    "repositorio": "agente-ia",
+    "titulo": "agente-ia",
+    "categoria": "frontend",
+    "etiqueta": "JavaScript",
+    "resumoCurto": "✋ Eu sou... O homem de ferro. 🤚",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "JavaScript"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto10.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/agente-ia",
+    "urlGithub": "https://github.com/AliceSilva2012/agente-ia",
+    "urlDemo": "",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-07T19:34:40Z",
+    "atualizadoEm": "2026-12-10T20:53:28Z"
+  },
+  {
+    "id": 1370333107,
+    "repositorio": "spotify",
+    "titulo": "spotify",
+    "categoria": "backend",
+    "etiqueta": "CSS",
+    "resumoCurto": "Aplicação web interativa inspirada no Spotify, desenvolvida em HTML5, CSS3 e JavaScript, com busca de músicas e reprodução com prévias de 30 segundos, em tempo real através da API do iTunes.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "CSS"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto8.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/spotify",
+    "urlGithub": "https://github.com/AliceSilva2012/spotify",
+    "urlDemo": "https://alicesilva2012.github.io/spotify/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-06T17:30:53Z",
+    "atualizadoEm": "2026-12-10T20:55:39Z"
+  },
+  {
+    "id": 1389780917,
+    "repositorio": "previsao_tempo",
+    "titulo": "previsao_tempo",
+    "categoria": "frontend",
+    "etiqueta": "JavaScript",
+    "resumoCurto": "Aplicação web interativa de previsão do tempo, desenvolvida em HTML5, CSS3 e JavaScript, com consulta climática em tempo real e sugestões de roupas personalizadas com Inteligência Artificial.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "JavaScript"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto5.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
+    "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
+    "urlDemo": "https://alicesilva2012.github.io/previsao_tempo/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-11-24T18:43:34Z",
+    "atualizadoEm": "2026-12-10T20:56:57Z"
+  },
+  {
+    "id": 1465700829,
+    "repositorio": "trainer-wiki",
+    "titulo": "trainer-wiki",
+    "categoria": "backend",
+    "etiqueta": "CSS",
+    "resumoCurto": "Uma pokedex local de treinadores.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "CSS"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto11.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/trainer-wiki",
+    "urlGithub": "https://github.com/AliceSilva2012/trainer-wiki",
+    "urlDemo": "https://alicesilva2012.github.io/trainer-wiki/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-11-20T18:53:11Z",
+    "atualizadoEm": "2026-12-10T21:01:59Z"
+  },
+  {
+    "id": 1346491870,
+    "repositorio": "projetoSTEAM",
+    "titulo": "projetoSTEAM",
+    "categoria": "backend",
+    "etiqueta": "HTML",
+    "resumoCurto": "Site institucional do SenseFire, um projeto S.T.E.A.M. de monitoramento e prevenção de incêndios florestais por meio de sensores e um aplicativo de alertas.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "HTML"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto2.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/projetoSTEAM",
+    "urlGithub": "https://github.com/AliceSilva2012/projetoSTEAM",
+    "urlDemo": "",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-11-19T01:04:27Z",
+    "atualizadoEm": "2026-12-10T21:01:37Z"
+  },
+  {
+    "id": 1353830860,
+    "repositorio": "pixelhub",
+    "titulo": "pixelhub",
+    "categoria": "frontend",
+    "etiqueta": "JavaScript",
+    "resumoCurto": "Meu primeiro projeto. Um site de catálogo de jogos desenvolvido com HTML, CSS e JavaScript, com cards de jogos, avaliações, gêneros, links oficiais e sistema de pesquisa.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "JavaScript"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto1.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pixelhub",
+    "urlGithub": "https://github.com/AliceSilva2012/pixelhub",
+    "urlDemo": "https://alicesilva2012.github.io/pixelhub/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-11-19T00:59:32Z",
+    "atualizadoEm": "2026-12-10T21:01:09Z"
+  },
+  {
+    "id": 1353883787,
+    "repositorio": "pokedex",
+    "titulo": "pokedex",
+    "categoria": "frontend",
+    "etiqueta": "JavaScript",
+    "resumoCurto": "Pokédex desenvolvida com HTML, CSS e JavaScript, utilizando a PokéAPI para pesquisa e permitir navegação entre Pokémon (projeto baseado na Pokédex dos jogos clássicos de Pokémon).",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "JavaScript"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto3.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pokedex",
+    "urlGithub": "https://github.com/AliceSilva2012/pokedex",
+    "urlDemo": "https://alicesilva2012.github.io/pokedex/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-11-19T00:52:51Z",
+    "atualizadoEm": "2026-12-10T21:00:33Z"
+  },
+  {
+    "id": 1412575312,
+    "repositorio": "ominitrix",
+    "titulo": "ominitrix",
+    "categoria": "backend",
+    "etiqueta": "CSS",
+    "resumoCurto": "Aplicação web interativa inspirada no Omnitrix de Ben 10, desenvolvida em HTML5, CSS3 e JavaScript, com transformações entre alienígenas, animações holográficas e design responsivo.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "CSS"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto9.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/ominitrix",
+    "urlGithub": "https://github.com/AliceSilva2012/ominitrix",
+    "urlDemo": "https://alicesilva2012.github.io/ominitrix/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-11-19T00:48:40Z",
+    "atualizadoEm": "2026-12-10T21:00:16Z"
+  },
+  {
+    "id": 1357431056,
+    "repositorio": "deliveryhub",
+    "titulo": "deliveryhub",
+    "categoria": "backend",
+    "etiqueta": "HTML",
+    "resumoCurto": "Site de delivery de hambúrgueres artesanais, desenvolvido em HTML e CSS, com cardápio, informações sobre o estabelecimento e pedidos via WhatsApp.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "HTML"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto4.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/deliveryhub",
+    "urlGithub": "https://github.com/AliceSilva2012/deliveryhub",
+    "urlDemo": "https://alicesilva2012.github.io/deliveryhub/",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-11-19T00:44:03Z",
+    "atualizadoEm": "2026-12-10T20:59:24Z"
+  },
+  {
+    "id": 1382495799,
+    "repositorio": "selibi",
+    "titulo": "selibi",
+    "categoria": "backend",
+    "etiqueta": "HTML",
+    "resumoCurto": "Blog literário interativo desenvolvido em HTML5 e CSS3 para a Feira Literária Selibi SESI-SP 2026, homenageando Thalita Rebouças, em um design moderno e responsivo.",
+    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "pontosChave": [
+      "Código versionado no GitHub",
+      "Estrutura modular e documentada"
+    ],
+    "tecnologias": [
+      "HTML"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "imagem": "./img/projeto6.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/selibi",
+    "urlGithub": "https://github.com/AliceSilva2012/selibi",
+    "urlDemo": "https://alicesilva2012.github.io/selibi/",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-11-19T00:18:22Z",
+    "atualizadoEm": "2026-12-10T20:55:06Z"
+  }
+]
