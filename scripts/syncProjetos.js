@@ -111,7 +111,31 @@ Conteúdo do README.md:
 ${readme || 'README não disponível.'}`;
 }
 
+async function selecionarModeloGroq() {
+  const preferencia = [
+    'llama-3.3-70b-versatile',
+    'openai/gpt-oss-120b',
+    'openai/gpt-oss-20b',
+    'llama-3.1-8b-instant',
+    'gemma2-9b-it'
+  ];
+  try {
+    const resposta = await fetch('https://api.groq.com/openai/v1/models', {
+      headers: { Authorization: `Bearer ${CHAVE_GROQ}` }
+    });
+    if (resposta.ok) {
+      const dados = await resposta.json();
+      const disponiveis = (dados.data || []).map(m => m.id);
+      const escolhido = preferencia.find(id => disponiveis.includes(id))
+        || disponiveis.find(id => !id.includes('whisper') && !id.includes('guard') && !id.includes('tts'));
+      if (escolhido) return escolhido;
+    }
+  } catch {}
+  return 'llama-3.1-8b-instant';
+}
+
 async function gerarComGroq(prompt) {
+  const modelo = await selecionarModeloGroq();
   const resposta = await fetch('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST',
     headers: {
@@ -119,7 +143,7 @@ async function gerarComGroq(prompt) {
       Authorization: `Bearer ${CHAVE_GROQ}`
     },
     body: JSON.stringify({
-      model: 'llama-3.3-70b-versatile',
+      model: modelo,
       temperature: 0.3,
       response_format: { type: 'json_object' },
       messages: [
@@ -132,31 +156,10 @@ async function gerarComGroq(prompt) {
     })
   });
   if (!resposta.ok) {
-    throw new Error(`Erro na Groq API ${resposta.status}: ${await resposta.text()}`);
+    throw new Error(`Erro na Groq API (${modelo}) ${resposta.status}: ${await resposta.text()}`);
   }
   const dados = await resposta.json();
   return JSON.parse(dados.choices[0].message.content);
-}
-
-async function gerarComGemini(prompt) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${CHAVE_GEMINI}`;
-  const resposta = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.3,
-        responseMimeType: 'application/json'
-      }
-    })
-  });
-  if (!resposta.ok) {
-    throw new Error(`Erro na Gemini API ${resposta.status}: ${await resposta.text()}`);
-  }
-  const dados = await resposta.json();
-  const texto = dados.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
-  return JSON.parse(texto);
 }
 
 function normalizarDadosIa(bruto, repo) {
