@@ -99,20 +99,25 @@
   {
     "id": 1389780917,
     "repositorio": "previsao_tempo",
-    "geradoPorIa": false,
-    "titulo": "previsao_tempo",
+    "geradoPorIa": true,
+    "titulo": "Previsão do Tempo Interativa com IA",
     "categoria": "frontend",
-    "etiqueta": "JavaScript",
-    "resumoCurto": "Aplicação web interativa de previsão do tempo, desenvolvida em HTML5, CSS3 e JavaScript, com consulta climática em tempo real e sugestões de roupas personalizadas com Inteligência Artificial.",
-    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "etiqueta": "Front-End & IA",
+    "resumoCurto": "Aplicação web que exibe a previsão do tempo em tempo real e gera sugestões de vestimenta usando IA. Desenvolvida com HTML5, CSS3 e JavaScript puro, consome as APIs OpenWeatherMap e Groq.",
+    "problema": "Facilita o acesso rápido a informações climáticas e recomendações de roupa adequadas ao clima atual.",
     "pontosChave": [
-      "Código versionado no GitHub",
-      "Estrutura modular e documentada"
+      "Busca meteorológica em tempo real",
+      "Sugestão de roupas baseada em IA",
+      "Interface responsiva com tratamento assíncrono"
     ],
     "tecnologias": [
-      "JavaScript"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "OpenWeatherMap API",
+      "Groq API"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "paraQuemE": "Público geral que precisa consultar o clima e obter recomendações de vestimenta de forma prática",
     "imagem": "./img/projeto5.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
     "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
@@ -124,20 +129,25 @@
   {
     "id": 1465700829,
     "repositorio": "trainer-wiki",
-    "geradoPorIa": false,
-    "titulo": "trainer-wiki",
-    "categoria": "backend",
-    "etiqueta": "CSS",
-    "resumoCurto": "Uma pokedex local de treinadores.",
-    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "geradoPorIa": true,
+    "titulo": "Trainerdex – Pokédex de Treinadores",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & API",
+    "resumoCurto": "Aplicação web interativa que exibe informações detalhadas de treinadores da franquia Pokémon, consumindo dados de JSON e da PokéAPI. Desenvolvida com HTML5, CSS3 e JavaScript puro, oferece navegação por teclado e cliques. O layout replica a estética clássica de uma Pokédex.",
+    "problema": "Facilita o acesso rápido e visual a perfis de treinadores e suas equipes, substituindo buscas manuais em múltiplas fontes.",
     "pontosChave": [
-      "Código versionado no GitHub",
-      "Estrutura modular e documentada"
+      "Navegação por D‑Pad e teclado",
+      "Carregamento dinâmico de dados via fetch",
+      "Renderização automática de sprites de equipes"
     ],
     "tecnologias": [
-      "CSS"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Fetch API",
+      "PokéAPI"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "paraQuemE": "Fãs de Pokémon que desejam uma enciclopédia rápida e visual dos treinadores e suas equipes.",
     "imagem": "./img/projeto11.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/trainer-wiki",
     "urlGithub": "https://github.com/AliceSilva2012/trainer-wiki",
@@ -149,20 +159,23 @@
   {
     "id": 1346491870,
     "repositorio": "projetoSTEAM",
-    "geradoPorIa": false,
-    "titulo": "projetoSTEAM",
-    "categoria": "backend",
-    "etiqueta": "HTML",
-    "resumoCurto": "Site institucional do SenseFire, um projeto S.T.E.A.M. de monitoramento e prevenção de incêndios florestais por meio de sensores e um aplicativo de alertas.",
-    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "geradoPorIa": true,
+    "titulo": "SenseFire – Monitoramento Ambiental de Incêndios Florestais",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & UI",
+    "resumoCurto": "Aplicação web que visualiza em tempo real dados de sensores de temperatura, umidade e fumaça para detectar incêndios florestais. Desenvolvida com HTML5, CSS3 e JavaScript puro, oferece painéis de status e alertas interativos.",
+    "problema": "Ajuda a detectar rapidamente focos de incêndio em áreas de risco, permitindo intervenções preventivas.",
     "pontosChave": [
-      "Código versionado no GitHub",
-      "Estrutura modular e documentada"
+      "Monitoramento contínuo de dados ambientais",
+      "Análise de risco com cruzamento de temperatura, umidade e fumaça",
+      "Painel de alertas e relatórios para moradores e autoridades"
     ],
     "tecnologias": [
-      "HTML"
+      "HTML5",
+      "CSS3",
+      "JavaScript (Vanilla)"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "paraQuemE": "Órgãos ambientais, comunidades locais e desenvolvedores interessados em visualização de dados de sensores.",
     "imagem": "./img/projeto2.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/projetoSTEAM",
     "urlGithub": "https://github.com/AliceSilva2012/projetoSTEAM",
@@ -174,20 +187,23 @@
   {
     "id": 1353830860,
     "repositorio": "pixelhub",
-    "geradoPorIa": false,
-    "titulo": "pixelhub",
+    "geradoPorIa": true,
+    "titulo": "PixelHub - Catálogo Interativo de Jogos",
     "categoria": "frontend",
-    "etiqueta": "JavaScript",
-    "resumoCurto": "Meu primeiro projeto. Um site de catálogo de jogos desenvolvido com HTML, CSS e JavaScript, com cards de jogos, avaliações, gêneros, links oficiais e sistema de pesquisa.",
-    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "etiqueta": "Front-End & Catálogo",
+    "resumoCurto": "PixelHub é um site responsivo que exibe um catálogo de jogos com cards dinâmicos, permite busca em tempo real e acesso direto aos sites oficiais. Desenvolvido com HTML5, CSS3 e JavaScript puro.",
+    "problema": "Facilita a busca e visualização de informações de jogos dispersas em múltiplas plataformas, centralizando tudo em um único lugar.",
     "pontosChave": [
-      "Código versionado no GitHub",
-      "Estrutura modular e documentada"
+      "Catálogo dinâmico com cards de jogos",
+      "Busca em tempo real",
+      "Design responsivo com cores temáticas"
     ],
     "tecnologias": [
-      "JavaScript"
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES6+)"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "paraQuemE": "Jogadores e entusiastas que desejam explorar e comparar jogos de forma rápida e visual.",
     "imagem": "./img/projeto1.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pixelhub",
     "urlGithub": "https://github.com/AliceSilva2012/pixelhub",
@@ -229,20 +245,24 @@
   {
     "id": 1412575312,
     "repositorio": "ominitrix",
-    "geradoPorIa": false,
-    "titulo": "ominitrix",
-    "categoria": "backend",
-    "etiqueta": "CSS",
-    "resumoCurto": "Aplicação web interativa inspirada no Omnitrix de Ben 10, desenvolvida em HTML5, CSS3 e JavaScript, com transformações entre alienígenas, animações holográficas e design responsivo.",
-    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "geradoPorIa": true,
+    "titulo": "Omnitrix Web – Relógio Interativo de Ben 10",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & Animações",
+    "resumoCurto": "Aplicação web que reproduz o Omnitrix, permitindo ao usuário alternar entre alienígenas com animações holográficas. Desenvolvida com HTML5, CSS3 avançado e JavaScript vanilla, funciona totalmente offline.",
+    "problema": "Oferece uma experiência interativa e educativa para fãs e desenvolvedores que desejam explorar manipulação do DOM e animações CSS sem dependência de servidores.",
     "pontosChave": [
-      "Código versionado no GitHub",
-      "Estrutura modular e documentada"
+      "Renderização dinâmica de alienígenas via array JavaScript",
+      "Animações CSS holográficas com keyframes e filtros",
+      "Design responsivo e otimizado para dispositivos móveis",
+      "Operação offline usando assets locais"
     ],
     "tecnologias": [
-      "CSS"
+      "HTML5",
+      "CSS3",
+      "JavaScript (Vanilla)"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "paraQuemE": "Fãs de Ben 10, estudantes de front‑end e portfólios que buscam demonstrações de animações avançadas.",
     "imagem": "./img/projeto9.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/ominitrix",
     "urlGithub": "https://github.com/AliceSilva2012/ominitrix",
@@ -254,20 +274,23 @@
   {
     "id": 1357431056,
     "repositorio": "deliveryhub",
-    "geradoPorIa": false,
-    "titulo": "deliveryhub",
-    "categoria": "backend",
-    "etiqueta": "HTML",
-    "resumoCurto": "Site de delivery de hambúrgueres artesanais, desenvolvido em HTML e CSS, com cardápio, informações sobre o estabelecimento e pedidos via WhatsApp.",
-    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "geradoPorIa": true,
+    "titulo": "DeliveryHub – Landing Page de Delivery de Hambúrgueres",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & UI",
+    "resumoCurto": "Landing page responsiva desenvolvida em HTML5 e CSS3 que apresenta o cardápio de uma hamburgueria artesanal e permite iniciar pedidos via WhatsApp. O design foca em UX/UI com navegação por âncoras, métricas de impacto e badges de destaque.",
+    "problema": "Facilita a visualização do menu e o contato rápido para pedidos, evitando a necessidade de aplicativos ou sistemas complexos.",
     "pontosChave": [
-      "Código versionado no GitHub",
-      "Estrutura modular e documentada"
+      "Navegação fluida por âncoras entre seções",
+      "Integração de botões CTA com WhatsApp para pedidos",
+      "Cardápio estilizado com badges e métricas sociais"
     ],
     "tecnologias": [
-      "HTML"
+      "HTML5",
+      "CSS3",
+      "WhatsApp API"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "paraQuemE": "Clientes de hamburguerias artesanais que buscam um site rápido e intuitivo para consultar o menu e fazer pedidos.",
     "imagem": "./img/projeto4.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/deliveryhub",
     "urlGithub": "https://github.com/AliceSilva2012/deliveryhub",
@@ -279,20 +302,23 @@
   {
     "id": 1382495799,
     "repositorio": "selibi",
-    "geradoPorIa": false,
-    "titulo": "selibi",
-    "categoria": "backend",
-    "etiqueta": "HTML",
-    "resumoCurto": "Blog literário interativo desenvolvido em HTML5 e CSS3 para a Feira Literária Selibi SESI-SP 2026, homenageando Thalita Rebouças, em um design moderno e responsivo.",
-    "problema": "Aplicação prática de desenvolvimento web e automação.",
+    "geradoPorIa": true,
+    "titulo": "Blog Selibi – Blog Literário Interativo",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & UI/UX",
+    "resumoCurto": "Um site estático responsivo que celebra a autora Thalita Rebouças, desenvolvido com HTML5 e CSS3 puro, incluindo animações, carrossel de livros e navegação suave.",
+    "problema": "Apresenta de forma atraente e acessível a trajetória e obras da autora, facilitando a descoberta de livros e adaptações cinematográficas.",
     "pontosChave": [
-      "Código versionado no GitHub",
-      "Estrutura modular e documentada"
+      "Carrossel animado de capas de livros",
+      "Linha do tempo interativa da carreira",
+      "Efeitos de hover com blur e backdrop-filter",
+      "Layout responsivo com CSS Grid e Flexbox"
     ],
     "tecnologias": [
-      "HTML"
+      "HTML5",
+      "CSS3 (Flexbox, Grid, animações)"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores interessados no ecossistema JavaScript.",
+    "paraQuemE": "Estudantes, fãs da literatura e visitantes da Feira Literária Selibi que buscam uma experiência visual imersiva.",
     "imagem": "./img/projeto6.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/selibi",
     "urlGithub": "https://github.com/AliceSilva2012/selibi",
