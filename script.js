@@ -139,16 +139,6 @@ if (elementoTexto) {
     }
 }
 
-function enviarWhats(event) {
-    event.preventDefault();
-    const nome = document.getElementById('nome').value;
-    const menssagem = document.getElementById('menssagem').value;
-    const telefone = '5511917953772';
-    const texto = `Olá! Meu nome é ${nome}. ${menssagem}`;
-    const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
-    window.open(url, '_blank', 'noopener,noreferrer');
-}
-
 let todosOsProjetos = [];
 let categoriaAtiva = 'todos';
 let termoBusca = '';

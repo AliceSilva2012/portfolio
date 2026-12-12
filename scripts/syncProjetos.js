@@ -65,7 +65,7 @@ async function buscarReadme(nomeRepo) {
   if (!dados.content) {
     return '';
   }
-  return Buffer.from(dados.content, 'base64').toString('utf-8').slice(0, 8000);
+    return Buffer.from(dados.content, 'base64').toString('utf-8').slice(0, 3000);
 }
 
 async function resolverImagemCapa(repo) {
@@ -139,30 +139,40 @@ async function selecionarModeloGroq() {
 
 async function gerarComGroq(prompt) {
   const modelo = await selecionarModeloGroq();
-  const resposta = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${CHAVE_GROQ}`
-    },
-    body: JSON.stringify({
-      model: modelo,
-      temperature: 0.3,
-      response_format: { type: 'json_object' },
-      messages: [
-        {
-          role: 'system',
-          content: 'Você é um engenheiro de software sênior que documenta portfólios técnicos em JSON estrito.'
-        },
-        { role: 'user', content: prompt }
-      ]
-    })
-  });
-  if (!resposta.ok) {
-    throw new Error(`Erro na Groq API (${modelo}) ${resposta.status}: ${await resposta.text()}`);
+  for (let tentativa = 1; tentativa <= 3; tentativa++) {
+    const resposta = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${CHAVE_GROQ}`
+      },
+      body: JSON.stringify({
+        model: modelo,
+        temperature: 0.3,
+        response_format: { type: 'json_object' },
+        messages: [
+          {
+            role: 'system',
+            content: 'Você é um engenheiro de software sênior que documenta portfólios técnicos em JSON estrito.'
+          },
+          { role: 'user', content: prompt }
+        ]
+      })
+    });
+
+    if (resposta.status === 429 && tentativa < 3) {
+      console.warn(`Limite de tokens da Groq atingido. Aguardando 15s (tentativa ${tentativa}/3)...`);
+      await esperar(15000);
+      continue;
+    }
+
+    if (!resposta.ok) {
+      throw new Error(`Erro na Groq API (${modelo}) ${resposta.status}: ${await resposta.text()}`);
+    }
+
+    const dados = await resposta.json();
+    return JSON.parse(dados.choices[0].message.content);
   }
-  const dados = await resposta.json();
-  return JSON.parse(dados.choices[0].message.content);
 }
 
 function normalizarDadosIa(bruto, repo) {
