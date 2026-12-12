@@ -116,151 +116,35 @@
             </div>
         </div>
     </section>
-    <section id="projetos" class="projetos">
+        <section id="projetos" class="projetos">
         <h2 class="projetos-titulo">Projetos em Destaque</h2>
-        <p class="projetos-sub-titulo">Meus projetos e aplicações em cena!</p>
+        <p class="projetos-sub-titulo">Sincronizados automaticamente do GitHub com análise técnica por IA</p>
 
-        <!-- Botao de Filtro -->
-        <div class="filtros-projetos">
-            <button class="btn-filtro ativo" onclick="filtrarProjetos('todos', this)">Todos</button>
-            <button class="btn-filtro" onclick="filtrarProjetos('fullstack', this)">Full-Stack & IA</button>
-            <button class="btn-filtro" onclick="filtrarProjetos('backend', this)">Back-End & CI/CD</button>
-            <button class="btn-filtro" onclick="filtrarProjetos('frontend', this)">Front-End</button></div>
-        
-        <div class="projetos-caixa">
-            <div class="projetos-card" data-category="fullstack">
-                <img src="./img/projeto5.png" alt="Preview da Previsão do Tempo com IA" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-ia">IA & REST APIs</span>
-                    <h3 class="info-projetos">Previsão do Tempo</h3>
-                    <p class="info-projetos-descricao">Consulta condições climáticas em tempo real e consome a API de Inteligência Artificial da Groq para gerar sugestões personalizadas de vestuário. Aplica consumo assíncrono de múltiplas APIs (OpenWeatherMap e Groq) e manipulação dinâmica de DOM.</p>
-                    <p class="link-projetos">
-                        <a href="https://alicesilva2012.github.io/previsao_tempo/" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/previsao_tempo" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
+        <div class="controles-projetos">
+            <div class="caixa-busca">
+                <input
+                    type="search"
+                    id="campo-busca-projetos"
+                    class="campo-busca"
+                    placeholder="Buscar por nome, descrição ou tecnologia (ex: Node.js, Groq, API)..."
+                    aria-label="Buscar projetos">
             </div>
-            <div class="projetos-card" data-category="frontend">
-                <img src="./img/projeto8.png" alt="Preview da aplicação Spotify Web" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-frontend">Front-End & API</span>
-                    <h3 class="info-projetos">Spotify Web</h3>
-                    <p class="info-projetos-descricao">Interface responsiva inspirada no Spotify. Consome a iTunes Search API via Fetch/Async-Await para busca de faixas em tempo real, renderização de álbuns e tocador interativo com prévia de áudio instantânea.</p>
-                    <p class="link-projetos">
-                        <a href="https://alicesilva2012.github.io/spotify/" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/spotify" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
-            <div class="projetos-card" data-category="frontend">
-                <img src="./img/projeto1.png" alt="Preview do PixelHub" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-frontend">Front-End</span>
-                    <h3 class="info-projetos">PixelHub</h3>
-                    <p class="info-projetos-descricao">Catálogo web de jogos com renderização dinâmica de cards a partir de arrays de objetos em JavaScript. Inclui sinopses, avaliações e visual estilizado de acordo com a identidade visual dos jogos.</p>
-                    <p class="link-projetos">
-                        <a href="https://pixelhhub.netlify.app/" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/pixelhub" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
-            <div class="projetos-card" data-category="frontend">
-                <img src="./img/projeto2.png" alt="Preview do SenseFire" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-frontend">Web & IoT</span>
-                    <h3 class="info-projetos">SenseFire</h3>
-                    <p class="info-projetos-descricao">Aplicação institucional para apresentação de sistema IoT focado na prevenção de incêndios florestais. Layout adaptativo construído com CSS Grid, Flexbox e interatividade com JavaScript.</p>
-                    <p class="link-projetos">
-                        <a href="https://sensefire.netlify.app" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/projetoSTEAM" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
-            <div class="projetos-card" data-category="fullstack">
-                <img src="./img/projeto10.png" alt="Preview do Assistente Virtual J.A.R.V.I.S." class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-fullstack">Full-Stack & IA</span>
-                    <h3 class="info-projetos">J.A.R.V.I.S.</h3>
-                    <p class="info-projetos-descricao">Assistente virtual interativo inspirado no J.A.R.V.I.S., desenvolvido com Node.js e Express. Utiliza inferência ultrarrápida via Groq API (<code>gpt-oss-120b</code>) com fallback automático para OpenRouter, reconhecimento e síntese de voz em tempo real pela Web Speech API, injeção dinâmica de data/hora e interface futurista.</p>
-                    <p class="link-projetos">
-                        <span style="color: #6566F1; font-weight: bold;">Full-Stack / Node.js Local</span> | 
-                        <a href="https://github.com/AliceSilva2012/agente-ia" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
-            <div class="projetos-card" data-category="fullstack">
-                <img src="./img/projeto7.png" alt="Preview da aplicação web Conversa com Terminal em Node.js e Express" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-fullstack">Full-Stack & CI/CD</span>
-                    <h3 class="info-projetos">Conversa com Terminal</h3>
-                    <p class="info-projetos-descricao">Aplicação Full-Stack desenvolvida em Node.js e Express.js com Orientação a Objetos. Evoluiu de uma ferramenta CLI para uma interface visual de terminal no navegador com comunicação assíncrona via Fetch API, validação de inputs, reinicialização dinâmica e pipeline de CI no GitHub Actions.</p>
-                    <p class="link-projetos">
-                        <a href="https://github.com/AliceSilva2012/teste_node-js/actions" target="_blank" rel="noopener noreferrer" style="color: #2088FF; font-weight: bold;">CI Actions</a> | 
-                        <a href="https://github.com/AliceSilva2012/teste_node-js" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>  
-            <div class="projetos-card" data-category="frontend">
-                <img src="./img/projeto3.png" alt="Preview da Pokédex" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-frontend">Front-End & API</span>
-                    <h3 class="info-projetos">Pokédex Web</h3>
-                    <p class="info-projetos-descricao">Aplicação interativa para busca de Pokémons por nome/ID e navegação por botões. Explora consumo de API REST via <code>fetch</code>, manipulação do DOM e tratamento de erros de consulta.</p>
-                    <p class="link-projetos">
-                        <a href="https://alicesilva2012.github.io/pokedex/" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/pokedex" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
-            <div class="projetos-card" data-category="frontend">
-                <img src="./img/projeto4.png" alt="Preview do DeliveryHub" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-frontend">Front-End</span>
-                    <h3 class="info-projetos">DeliveryHub</h3>
-                    <p class="info-projetos-descricao">Simulação de e-commerce de hamburgueria delivery com navegação interativa pelo cardápio e checkout rápido com integração para envio de pedidos via WhatsApp.</p>
-                    <p class="link-projetos">
-                        <a href="https://deliveryhhub.netlify.app" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/deliveryhub" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
-            <div class="projetos-card" data-category="frontend">
-                <img src="./img/projeto6.png" alt="Preview do Blog Selibi 2026" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-frontend">Front-End & CSS</span>
-                    <h3 class="info-projetos">Blog Selibi</h3>
-                    <p class="info-projetos-descricao">Blog literário desenvolvido para homenagear a escritora Thalita Rebouças. Foco em HTML5 semântico, layouts adaptativos com CSS Grid/Flexbox e carrosséis com animações CSS puras (@keyframes).</p>
-                    <p class="link-projetos">
-                        <a href="https://alicesilva2012.github.io/selibi/" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/selibi" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
-            <div class="projetos-card" data-category="frontend">
-                <img src="./img/projeto9.png" alt="Preview do projeto Omnitrix Web" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-frontend">Front-End Interativo</span>
-                    <h3 class="info-projetos">Omnitrix Web</h3>
-                    <p class="info-projetos-descricao">Aplicação interativa inspirada no relógio do Ben 10. Desenvolvida em JavaScript Vanilla, utiliza manipulação do DOM e animações CSS para criar efeitos holográficos e alternar dinamicamente a projeção dos alienígenas a cada clique.</p>
-                    <p class="link-projetos">
-                        <a href="https://alicesilva2012.github.io/ominitrix/" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/ominitrix" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
-            <div class="projetos-card" data-category="frontend">
-                <img src="./img/projeto11.png" alt="Preview do projeto Trainer-Wiki" class="projetos-imagem">
-                <div class="caixa-textos-projeto">
-                    <span class="tag-categoria tag-frontend">Front-End Interativo</span>
-                    <h3 class="info-projetos">TrainerDex</h3>
-                    <p class="info-projetos-descricao">Enciclopédia interativa em formato de Pokédex (TrainerDex) desenvolvida com HTML5, CSS3 e JavaScript Vanilla. Consome dados assíncronos via Fetch API e integra sprites da PokéAPI para navegar pelas equipes e regiões de treinadores clássicos.</p>
-                    <p class="link-projetos">
-                        <a href="https://alicesilva2012.github.io/trainer-wiki/" target="_blank" rel="noopener noreferrer">Teste no Navegador</a> | 
-                        <a href="https://github.com/AliceSilva2012/trainer-wiki" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-                    </p>
-                </div>
-            </div>
+            <select id="seletor-ordenacao" class="seletor-ordenacao" aria-label="Ordenar projetos">
+                <option value="recentes">Mais recentes</option>
+                <option value="estrelas">Mais estrelas</option>
+                <option value="alfabetica">Ordem alfabética (A-Z)</option>
+            </select>
         </div>
+
+        <div class="filtros-projetos" id="filtros-projetos">
+            <button type="button" class="btn-filtro ativo" data-categoria="todos">Todos</button>
+            <button type="button" class="btn-filtro" data-categoria="fullstack">Full-Stack & IA</button>
+            <button type="button" class="btn-filtro" data-categoria="backend">Back-End & CI/CD</button>
+            <button type="button" class="btn-filtro" data-categoria="frontend">Front-End</button>
+        </div>
+
+        <p id="mensagem-vazia" class="mensagem-vazia" hidden>Nenhum projeto encontrado para esse filtro ou busca.</p>
+        <div class="projetos-caixa" id="lista-projetos"></div>
     </section>      
      <section id="contatos" class="contatos">
         <h2 class="contatos-titulo">Entre em Contato</h2>
