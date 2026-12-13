@@ -1,5 +1,7 @@
 # 💻 Portfólio Interativo — Alice Silva Pereira
 
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/0c3e2613-0b72-4a77-90d2-0c2840d5998e" />
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -7,7 +9,6 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Bot](https://img.shields.io/badge/GitHub_Bot-24292F?style=for-the-badge&logo=github&logoColor=white)
-
 
 Portfólio pessoal desenvolvido para apresentar meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub**.
 
