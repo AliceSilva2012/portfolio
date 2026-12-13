@@ -8,8 +8,6 @@
 
 Portfólio pessoal desenvolvido para apresentar meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub**.
 
-🔗 **Acesse online:** [alicesilva2012.github.io/portfolio](https://alicesilva2012.github.io/portfolio/)
-
 ---
 
 ## ✨ Funcionalidades Principais
@@ -56,6 +54,43 @@ flowchart LR
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **🔗 Portfólio Interativo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://portfolio-7xn07asuw-alice-aa95.vercel.app/)
+
+---
+
+## 🚀 Como Executar o Projeto Localmente
+
+### Pré-requisitos
+- [Node.js](https://nodejs.org) (v18 ou superior recomendada) instalado na máquina (apenas caso queira rodar o script de sincronização com o GitHub).
+- Extensão **Live Server** instalada no VS Code (necessária para carregar o arquivo `data/projetos.json` via `fetch` sem bloqueio de CORS do navegador).
+
+### ☕ Passo a Passo
+
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/AliceSilva2012/portfolio.git
+   ```
+
+2. **Acesse a pasta do projeto:**
+   ```bash
+   cd portfolio
+   ```
+
+3. **Atualize a lista de projetos com o GitHub (opcional):**
+   Como o arquivo `data/projetos.json` já vem preenchido, este passo só é necessário se você quiser puxar novos repositórios marcados com o tópico `portfolio` nos meus repositórios:
+   ```bash
+   node scripts/syncProjetos.js
+   ```
+
+4. **Inicie a interface Front-end:**
+   - Abra a pasta no **VS Code**, clique com o botão direito no arquivo `index.html` e selecione **Open with Live Server**.
+   - Navegue pelos cards, teste os filtros e a barra de busca inteligente.
+   - Explore o **terminal AliceOS** digitando `help` (e tente encontrar os easter eggs escondidos!).
+
+---
+
 ## 📂 Estrutura do Projeto
 
 ```text
@@ -74,6 +109,3 @@ portfolio/
 ├── ps2.mp4                        # Vídeo de fundo da seção principal
 └── README.md
 ```
-
----
-
