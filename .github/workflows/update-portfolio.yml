@@ -1,4 +1,4 @@
-name: Atualizar Projetos do Portfólio com IA
+name: Atualizar Projetos do Portfólio
 
 on:
   schedule:
@@ -16,26 +16,19 @@ jobs:
       - name: Checkout do repositório
         uses: actions/checkout@v4
 
-      - name: Configurar Node.js 20
+      - name: Configurar Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: Sincronizar repositórios e gerar resumos com IA
+      - name: Sincronizar repositórios
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/syncProjetos.js
 
-      - name: Commit e Push de data/projetos.json se houver alterações
+      - name: Salvar alterações se houver
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/projetos.json
-          if git diff --staged --quiet; then
-            echo "Nenhuma alteração detectada em data/projetos.json."
-          else
-            git commit -m "chore(portfolio): sincroniza projetos via GitHub API e IA"
-            git push
-          fi
+          git diff --cached --quiet || (git commit -m "chore: atualiza lista de projetos" && git push)

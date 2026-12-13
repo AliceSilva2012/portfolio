@@ -4,7 +4,6 @@ import path from 'node:path';
 const USUARIO_GITHUB = 'AliceSilva2012';
 const CAMINHO_SAIDA = path.resolve('data/projetos.json');
 const TOKEN_GITHUB = process.env.GITHUB_TOKEN || '';
-const CHAVE_GROQ = process.env.GROQ_API_KEY || '';
 
 const CAPAS_LOCAIS = {
   previsao_tempo: './img/projeto5.png',
@@ -20,9 +19,140 @@ const CAPAS_LOCAIS = {
   'trainer-wiki': './img/projeto11.png'
 };
 
-function esperar(ms) {
-  return new Promise(resolve => setTimeout(resolve, ms));
-}
+const PERFIS_PROJETOS = {
+  'agente-ia': {
+    titulo: 'J.A.R.V.I.S. – Assistente Virtual IA',
+    categoria: 'fullstack',
+    etiqueta: 'Full-Stack & IA',
+    problema: 'Facilita a interação por voz com modelos de linguagem em tempo real diretamente no navegador.',
+    pontosChave: [
+      'Interface visual interativa inspirada no Reator Arc',
+      'Reconhecimento e síntese de voz com Web Speech API',
+      'Back-end Node.js/Express integrado a APIs de IA'
+    ],
+    paraQuemE: 'Desenvolvedores e entusiastas que querem testar assistentes de voz com IA.'
+  },
+  'teste_node-js': {
+    titulo: 'Conversa com Terminal',
+    categoria: 'fullstack',
+    etiqueta: 'Full-Stack & Node.js',
+    problema: 'Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.',
+    pontosChave: [
+      'Arquitetura cliente-servidor com Express.js',
+      'Comandos dinâmicos e respostas em tempo real',
+      'Interface estilizada de linha de comando no navegador'
+    ],
+    paraQuemE: 'Estudantes de programação praticando Node.js, rotas e manipulação do DOM.'
+  },
+  previsao_tempo: {
+    titulo: 'Previsão do Tempo Inteligente',
+    categoria: 'fullstack',
+    etiqueta: 'Front-End & IA',
+    problema: 'Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.',
+    pontosChave: [
+      'Consulta de clima, temperatura e umidade em tempo real',
+      'Sugestões personalizadas de vestuário baseadas no clima',
+      'Interface responsiva com atualização instantânea'
+    ],
+    paraQuemE: 'Qualquer pessoa que deseja consultar o clima de forma prática antes de sair.'
+  },
+  spotify: {
+    titulo: 'Spotify Web Clone',
+    categoria: 'frontend',
+    etiqueta: 'Front-End & API',
+    problema: 'Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.',
+    pontosChave: [
+      'Busca em tempo real integrada à API pública do iTunes',
+      'Player funcional com reprodução de prévias de 30 segundos',
+      'Layout escuro inspirado na interface oficial do Spotify'
+    ],
+    paraQuemE: 'Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.'
+  },
+  pixelhub: {
+    titulo: 'PixelHub',
+    categoria: 'frontend',
+    etiqueta: 'Front-End & UI',
+    problema: 'Centraliza jogos e experiências retrô em uma vitrine organizada e visualmente imersiva.',
+    pontosChave: [
+      'Catálogo interativo com identidade visual gamer/retrô',
+      'Navegação fluida entre seções e destaques',
+      'Design responsivo adaptado para desktop e mobile'
+    ],
+    paraQuemE: 'Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.'
+  },
+  projetoSTEAM: {
+    titulo: 'SenseFire – Monitoramento Ambiental',
+    categoria: 'frontend',
+    etiqueta: 'Front-End & S.T.E.A.M.',
+    problema: 'Apresenta uma solução tecnológica para prevenção e alerta precoce de incêndios florestais.',
+    pontosChave: [
+      'Site institucional detalhando o funcionamento dos sensores',
+      'Demonstração visual do fluxo de monitoramento e alertas',
+      'Projeto multidisciplinar focado em impacto ambiental'
+    ],
+    paraQuemE: 'Avaliadores de projetos S.T.E.A.M. e interessados em tecnologia sustentável.'
+  },
+  pokedex: {
+    titulo: 'Pokédex Web',
+    categoria: 'frontend',
+    etiqueta: 'Front-End & API',
+    problema: 'Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.',
+    pontosChave: [
+      'Consumo dinâmico de dados da PokéAPI',
+      'Exibição de sprites, numeração e tipos elemental',
+      'Busca rápida e navegação intuitiva entre criaturas'
+    ],
+    paraQuemE: 'Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.'
+  },
+  deliveryhub: {
+    titulo: 'DeliveryHub',
+    categoria: 'frontend',
+    etiqueta: 'Front-End & E-commerce',
+    problema: 'Organiza cardápios e pedidos online em uma experiência simples e rápida para o cliente.',
+    pontosChave: [
+      'Vitrine de produtos organizada por categorias',
+      'Fluxo visual intuitivo para escolha de itens',
+      'Layout moderno focado em conversão e usabilidade'
+    ],
+    paraQuemE: 'Pequenos negócios e usuários que buscam interfaces de pedidos online.'
+  },
+  selibi: {
+    titulo: 'Blog Literário Selibi',
+    categoria: 'frontend',
+    etiqueta: 'Front-End & Conteúdo',
+    problema: 'Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.',
+    pontosChave: [
+      'Tipografia e espaçamento pensados para leitura confortável',
+      'Organização clara de artigos e destaques literários',
+      'Interface leve construída com HTML5 e CSS3 semântico'
+    ],
+    paraQuemE: 'Leitores e criadores de conteúdo literário na web.'
+  },
+  ominitrix: {
+    titulo: 'Omnitrix Web Interativo',
+    categoria: 'frontend',
+    etiqueta: 'Front-End & Animações',
+    problema: 'Recria de forma interativa no navegador a seleção de alienígenas do clássico Omnitrix.',
+    pontosChave: [
+      'Animações e transições visuais controladas via JavaScript',
+      'Efeitos sonoros e visuais sincronizados com a interação',
+      'Estilização avançada com CSS3'
+    ],
+    paraQuemE: 'Fãs de animação e entusiastas de interatividade criativa no navegador.'
+  },
+  'trainer-wiki': {
+    titulo: 'Trainer Wiki',
+    categoria: 'frontend',
+    etiqueta: 'Front-End & Catálogo',
+    problema: 'Reúne informações e perfis de treinadores em uma enciclopédia local de fácil acesso.',
+    pontosChave: [
+      'Interface temática inspirada em dispositivos portáteis',
+      'Exibição estruturada de perfis e equipes',
+      'Navegação rápida sem recarregamento de página'
+    ],
+    paraQuemE: 'Fãs do universo Pokémon e visitantes explorando layouts criativos.'
+  }
+};
 
 function cabecalhosGithub() {
   const cabecalhos = {
@@ -35,233 +165,77 @@ function cabecalhosGithub() {
   return cabecalhos;
 }
 
-async function lerProjetosExistentes() {
-  try {
-    const conteudo = await fs.readFile(CAMINHO_SAIDA, 'utf-8');
-    const convertido = JSON.parse(conteudo);
-    return Array.isArray(convertido) ? convertido : [];
-  } catch {
-    return [];
-  }
-}
-
 async function buscarRepositoriosMarcados() {
   const url = `https://api.github.com/search/repositories?q=user:${USUARIO_GITHUB}+topic:portfolio&sort=updated&order=desc&per_page=100`;
   const resposta = await fetch(url, { headers: cabecalhosGithub() });
   if (!resposta.ok) {
-    throw new Error(`Falha na API de Busca do GitHub: ${resposta.status} ${await resposta.text()}`);
+    throw new Error(`Falha na API do GitHub: ${resposta.status}`);
   }
   const dados = await resposta.json();
   return dados.items || [];
 }
 
-async function buscarReadme(nomeRepo) {
-  const url = `https://api.github.com/repos/${USUARIO_GITHUB}/${nomeRepo}/readme`;
-  const resposta = await fetch(url, { headers: cabecalhosGithub() });
-  if (!resposta.ok) {
-    return '';
-  }
-  const dados = await resposta.json();
-  if (!dados.content) {
-    return '';
-  }
-    return Buffer.from(dados.content, 'base64').toString('utf-8').slice(0, 3000);
-}
-
 async function resolverImagemCapa(repo) {
+  if (CAPAS_LOCAIS[repo.name]) {
+    return CAPAS_LOCAIS[repo.name];
+  }
   const branch = repo.default_branch || 'main';
   const urlPreview = `https://raw.githubusercontent.com/${USUARIO_GITHUB}/${repo.name}/${branch}/preview.png`;
   try {
     const verificacao = await fetch(urlPreview, { method: 'HEAD' });
-    if (verificacao.ok) {
-      return urlPreview;
-    }
+    if (verificacao.ok) return urlPreview;
   } catch {}
-  if (CAPAS_LOCAIS[repo.name]) {
-    return CAPAS_LOCAIS[repo.name];
-  }
   return `https://opengraph.githubassets.com/1/${USUARIO_GITHUB}/${repo.name}`;
 }
 
-function montarPrompt(repo, readme) {
-  return `Analise os metadados e o README de um repositório do GitHub e retorne APENAS um objeto JSON válido em português do Brasil (pt-BR), sem markdown e sem texto extra.
+function detectarCategoria(repo) {
+  const perfil = PERFIS_PROJETOS[repo.name];
+  if (perfil?.categoria) return perfil.categoria;
 
-Schema obrigatório:
-{
-  "titulo": "Nome limpo e atrativo do projeto",
-  "categoria": "fullstack" | "backend" | "frontend",
-  "etiqueta": "Rótulo curto da tag, ex: Full-Stack & IA, Back-End & CI/CD, Front-End & API",
-  "resumoCurto": "Resumo técnico direto em 2 a 3 frases sobre o que o projeto faz e tecnologias principais.",
-  "problema": "Qual problema real essa aplicação resolve em 1 a 2 frases.",
-  "pontosChave": ["Funcionalidade 1", "Funcionalidade 2", "Funcionalidade 3"],
-  "tecnologias": ["Tech 1", "Tech 2", "Tech 3"],
-  "paraQuemE": "Público-alvo ou cenário de uso ideal em 1 frase."
+  const topicos = (repo.topics || []).map(t => t.toLowerCase());
+  if (topicos.includes('fullstack') || topicos.includes('ia')) return 'fullstack';
+  if (topicos.includes('backend') || topicos.includes('node') || topicos.includes('cli')) return 'backend';
+  return 'frontend';
 }
 
-Regras de categorização:
-- Use "fullstack" se envolver Back-End + Front-End ou integração com IA/LLMs (Groq, OpenRouter).
-- Use "backend" se for API REST pura, CLI em Node.js, automação ou pipeline CI/CD sem interface web principal.
-- Use "frontend" se for aplicação web client-side (HTML, CSS, JS, consumo de APIs no navegador).
+function formatarTecnologias(repo) {
+  const topicos = (repo.topics || [])
+    .filter(t => t.toLowerCase() !== 'portfolio')
+    .map(t => t.charAt(0).toUpperCase() + t.slice(1));
 
-Metadados do repositório:
-- Nome: ${repo.name}
-- Descrição: ${repo.description || 'Sem descrição'}
-- Linguagem principal: ${repo.language || 'Não informada'}
-- Tópicos: ${(repo.topics || []).join(', ')}
-- Homepage: ${repo.homepage || 'Nenhuma'}
-
-Conteúdo do README.md:
-${readme || 'README não disponível.'}`;
-}
-
-async function selecionarModeloGroq() {
-  const preferencia = [
-    'llama-3.3-70b-versatile',
-    'openai/gpt-oss-120b',
-    'openai/gpt-oss-20b',
-    'llama-3.1-8b-instant',
-    'gemma2-9b-it'
-  ];
-  try {
-    const resposta = await fetch('https://api.groq.com/openai/v1/models', {
-      headers: { Authorization: `Bearer ${CHAVE_GROQ}` }
-    });
-    if (resposta.ok) {
-      const dados = await resposta.json();
-      const disponiveis = (dados.data || []).map(m => m.id);
-      const escolhido = preferencia.find(id => disponiveis.includes(id))
-        || disponiveis.find(id => !id.includes('whisper') && !id.includes('guard') && !id.includes('tts'));
-      if (escolhido) return escolhido;
-    }
-  } catch {}
-  return 'llama-3.1-8b-instant';
-}
-
-async function gerarComGroq(prompt) {
-  const modelo = await selecionarModeloGroq();
-  for (let tentativa = 1; tentativa <= 3; tentativa++) {
-    const resposta = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${CHAVE_GROQ}`
-      },
-      body: JSON.stringify({
-        model: modelo,
-        temperature: 0.3,
-        response_format: { type: 'json_object' },
-        messages: [
-          {
-            role: 'system',
-            content: 'Você é um engenheiro de software sênior que documenta portfólios técnicos em JSON estrito.'
-          },
-          { role: 'user', content: prompt }
-        ]
-      })
-    });
-
-    if (resposta.status === 429 && tentativa < 3) {
-      console.warn(`Limite de tokens da Groq atingido. Aguardando 15s (tentativa ${tentativa}/3)...`);
-      await esperar(15000);
-      continue;
-    }
-
-    if (!resposta.ok) {
-      throw new Error(`Erro na Groq API (${modelo}) ${resposta.status}: ${await resposta.text()}`);
-    }
-
-    const dados = await resposta.json();
-    return JSON.parse(dados.choices[0].message.content);
-  }
-}
-
-function normalizarDadosIa(bruto, repo) {
-  const categoriasPermitidas = new Set(['fullstack', 'backend', 'frontend']);
-  const categoria = categoriasPermitidas.has(bruto.categoria) ? bruto.categoria : 'frontend';
-  return {
-    titulo: typeof bruto.titulo === 'string' && bruto.titulo.trim() ? bruto.titulo.trim() : repo.name,
-    categoria,
-    etiqueta: typeof bruto.etiqueta === 'string' && bruto.etiqueta.trim() ? bruto.etiqueta.trim() : 'Projeto',
-    resumoCurto: typeof bruto.resumoCurto === 'string' ? bruto.resumoCurto.trim() : (repo.description || ''),
-    problema: typeof bruto.problema === 'string' ? bruto.problema.trim() : 'Automação e prática de engenharia de software.',
-    pontosChave: Array.isArray(bruto.pontosChave) ? bruto.pontosChave.slice(0, 4).map(String) : [],
-    tecnologias: Array.isArray(bruto.tecnologias) ? bruto.tecnologias.map(String) : [repo.language].filter(Boolean),
-    paraQuemE: typeof bruto.paraQuemE === 'string' ? bruto.paraQuemE.trim() : 'Desenvolvedores e recrutadores técnicos.'
-  };
-}
-
-function metadadosPadrao(repo) {
-  return normalizarDadosIa(
-    {
-      titulo: repo.name,
-      categoria: repo.language === 'JavaScript' ? 'frontend' : 'backend',
-      etiqueta: repo.language || 'GitHub',
-      resumoCurto: repo.description || `Repositório ${repo.name} desenvolvido por ${USUARIO_GITHUB}.`,
-      problema: 'Aplicação prática de desenvolvimento web e automação.',
-      pontosChave: ['Código versionado no GitHub', 'Estrutura modular e documentada'],
-      tecnologias: [repo.language, ...(repo.topics || []).filter(t => t !== 'portfolio')].filter(Boolean),
-      paraQuemE: 'Estudantes e desenvolvedores interessados no ecossistema JavaScript.'
-    },
-    repo
-  );
-}
-
-async function gerarResumoProjeto(repo, readme) {
-  const prompt = montarPrompt(repo, readme);
-  if (CHAVE_GROQ) {
-    try {
-      const convertido = await gerarComGroq(prompt);
-      return {
-        geradoPorIa: true,
-        dadosIa: normalizarDadosIa(convertido, repo)
-      };
-    } catch (erro) {
-      console.warn(`Falha na Groq para ${repo.name}: ${erro.message}`);
-    }
-  }
-  return {
-    geradoPorIa: false,
-    dadosIa: metadadosPadrao(repo)
-  };
+  const lista = [repo.language, ...topicos].filter(Boolean);
+  return lista.length > 0 ? [...new Set(lista)] : ['HTML5', 'CSS3', 'JavaScript'];
 }
 
 async function executar() {
-  const listaExistente = await lerProjetosExistentes();
-  const mapaExistente = new Map(listaExistente.map(item => [item.repositorio, item]));
   const repositorios = await buscarRepositoriosMarcados();
-
   const projetosAtualizados = [];
 
   for (const repo of repositorios) {
-    const emCache = mapaExistente.get(repo.name);
-    const semAlteracoes =
-      emCache &&
-      emCache.geradoPorIa !== false &&
-      emCache.ultimoCommitEm === repo.pushed_at &&
-      emCache.urlDemo === (repo.homepage || '');
+    const perfil = PERFIS_PROJETOS[repo.name] || {};
+    const categoria = detectarCategoria(repo);
+    const imagem = await resolverImagemCapa(repo);
 
-    if (semAlteracoes) {
-      projetosAtualizados.push({
-        ...emCache,
-        estrelas: repo.stargazers_count,
-        atualizadoEm: repo.updated_at
-      });
-      console.log(`[CACHE] ${repo.name} sem novos commits.`);
-      continue;
-    }
-
-    console.log(`[SINCRONIZANDO] Processando ${repo.name}...`);
-    const [readme, imagem] = await Promise.all([
-      buscarReadme(repo.name),
-      resolverImagemCapa(repo)
-    ]);
-    const { geradoPorIa, dadosIa } = await gerarResumoProjeto(repo, readme);
+    const etiquetasPadrao = {
+      fullstack: 'Full-Stack',
+      backend: 'Back-End',
+      frontend: 'Front-End'
+    };
 
     projetosAtualizados.push({
       id: repo.id,
       repositorio: repo.name,
-      geradoPorIa,
-      ...dadosIa,
+      titulo: perfil.titulo || repo.name,
+      categoria,
+      etiqueta: perfil.etiqueta || etiquetasPadrao[categoria],
+      resumoCurto: repo.description || `Projeto ${repo.name} desenvolvido por ${USUARIO_GITHUB}.`,
+      problema: perfil.problema || 'Aplicação prática de desenvolvimento web e lógica de programação.',
+      pontosChave: perfil.pontosChave || [
+        'Interface responsiva e organizada',
+        'Código versionado e documentado no GitHub'
+      ],
+      tecnologias: formatarTecnologias(repo),
+      paraQuemE: perfil.paraQuemE || 'Desenvolvedores, estudantes e recrutadores técnicos.',
       imagem,
       imagemAlternativa: `https://opengraph.githubassets.com/1/${USUARIO_GITHUB}/${repo.name}`,
       urlGithub: repo.html_url,
@@ -270,13 +244,11 @@ async function executar() {
       ultimoCommitEm: repo.pushed_at,
       atualizadoEm: repo.updated_at
     });
-
-    await esperar(2000);
   }
 
   await fs.mkdir(path.dirname(CAMINHO_SAIDA), { recursive: true });
   await fs.writeFile(CAMINHO_SAIDA, `${JSON.stringify(projetosAtualizados, null, 2)}\n`, 'utf-8');
-  console.log(`Concluído: ${projetosAtualizados.length} projetos salvos em data/projetos.json.`);
+  console.log(`Concluído: ${projetosAtualizados.length} projetos sincronizados.`);
 }
 
 executar().catch(erro => {

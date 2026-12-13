@@ -2,27 +2,20 @@
   {
     "id": 1430191873,
     "repositorio": "teste_node-js",
-    "geradoPorIa": true,
-    "titulo": "Conversa com Terminal – Interface Interativa via Browser",
+    "titulo": "Conversa com Terminal",
     "categoria": "fullstack",
-    "etiqueta": "Full-Stack & UI de Terminal",
-    "resumoCurto": "Aplicação Node.js que oferece uma conversa estilo terminal no navegador, coletando nome e idade do usuário. Usa Express para servir arquivos estáticos e rotas API, enquanto o front‑end em HTML/CSS/JS reproduz a experiência de linha de comando. Implementada com orientação a objetos e CI via GitHub Actions.",
-    "problema": "Facilita a prática de conceitos de back‑end e UI de terminal sem precisar instalar ferramentas de linha de comando separadas.",
+    "etiqueta": "Full-Stack & Node.js",
+    "resumoCurto": "Minha primeira interação com node js, que agora recebeu um v2, desenvolvendo ainda mais o projeto. ",
+    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
     "pontosChave": [
-      "Interface web que simula terminal",
-      "Rotas API POST para nome e idade",
-      "Lógica de negócio em classe Person (POO)",
-      "Modo CLI legado (v1)"
+      "Arquitetura cliente-servidor com Express.js",
+      "Comandos dinâmicos e respostas em tempo real",
+      "Interface estilizada de linha de comando no navegador"
     ],
     "tecnologias": [
-      "Node.js",
-      "Express.js",
-      "JavaScript (ES6+)",
-      "HTML5",
-      "CSS3",
-      "GitHub Actions"
+      "JavaScript"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores que desejam aprender back‑end, POO e integração front‑back em um projeto simples.",
+    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
     "imagem": "./img/projeto7.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
     "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
@@ -34,30 +27,20 @@
   {
     "id": 1436977584,
     "repositorio": "agente-ia",
-    "geradoPorIa": true,
     "titulo": "J.A.R.V.I.S. – Assistente Virtual IA",
     "categoria": "fullstack",
     "etiqueta": "Full-Stack & IA",
-    "resumoCurto": "Aplicação web que permite conversar por voz com um assistente inspirado no J.A.R.V.I.S. da Marvel, usando reconhecimento e síntese de voz no navegador e inferência rápida via Groq API com fallback para OpenRouter. Front‑end em HTML/CSS/JS e back‑end Node.js/Express.",
-    "problema": "Facilita a interação por voz com modelos de linguagem avançados sem precisar de aplicativos externos, oferecendo resposta em áudio em tempo real.",
+    "resumoCurto": "✋ Eu sou... O homem de ferro. 🤚",
+    "problema": "Facilita a interação por voz com modelos de linguagem em tempo real diretamente no navegador.",
     "pontosChave": [
-      "Interface Reator Arc interativa",
-      "Reconhecimento de voz em tempo real (Web Speech API)",
-      "Processamento de linguagem com Groq API e fallback OpenRouter",
-      "Injeção automática de data e hora no prompt"
+      "Interface visual interativa inspirada no Reator Arc",
+      "Reconhecimento e síntese de voz com Web Speech API",
+      "Back-end Node.js/Express integrado a APIs de IA"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript (Vanilla)",
-      "Node.js",
-      "Express.js",
-      "Groq API",
-      "OpenRouter API",
-      "Web Speech API",
-      "GitHub Actions"
+      "JavaScript"
     ],
-    "paraQuemE": "Usuários que desejam experimentar assistentes de voz baseados em IA diretamente no navegador, como desenvolvedores e entusiastas de tecnologia.",
+    "paraQuemE": "Desenvolvedores e entusiastas que querem testar assistentes de voz com IA.",
     "imagem": "./img/projeto10.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/agente-ia",
     "urlGithub": "https://github.com/AliceSilva2012/agente-ia",
@@ -69,25 +52,20 @@
   {
     "id": 1370333107,
     "repositorio": "spotify",
-    "geradoPorIa": true,
-    "titulo": "Spotify Web",
+    "titulo": "Spotify Web Clone",
     "categoria": "frontend",
     "etiqueta": "Front-End & API",
-    "resumoCurto": "Aplicação web que reproduz prévias de 30 segundos de músicas usando a API do iTunes, com busca dinâmica em tempo real e interface inspirada no Spotify. Desenvolvida com HTML5, CSS3 e JavaScript puro.",
-    "problema": "Facilita a descoberta e a audição rápida de trechos de músicas sem precisar instalar o cliente oficial do Spotify.",
+    "resumoCurto": "Aplicação web interativa inspirada no Spotify, desenvolvida em HTML5, CSS3 e JavaScript, com busca de músicas e reprodução com prévias de 30 segundos, em tempo real através da API do iTunes.",
+    "problema": "Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.",
     "pontosChave": [
-      "Busca dinâmica em tempo real com debounce",
-      "Carrossel horizontal responsivo de playlists",
-      "Player integrado que reproduz prévias de 30 segundos ao clicar nos cards"
+      "Busca em tempo real integrada à API pública do iTunes",
+      "Player funcional com reprodução de prévias de 30 segundos",
+      "Layout escuro inspirado na interface oficial do Spotify"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript (ES6+)",
-      "iTunes API",
-      "Iconify"
+      "CSS"
     ],
-    "paraQuemE": "Usuários que desejam explorar músicas rapidamente e desenvolvedores que buscam um projeto de portfólio front‑end.",
+    "paraQuemE": "Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.",
     "imagem": "./img/projeto8.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/spotify",
     "urlGithub": "https://github.com/AliceSilva2012/spotify",
@@ -99,25 +77,20 @@
   {
     "id": 1389780917,
     "repositorio": "previsao_tempo",
-    "geradoPorIa": true,
-    "titulo": "Previsão do Tempo Interativa com IA",
-    "categoria": "frontend",
+    "titulo": "Previsão do Tempo Inteligente",
+    "categoria": "fullstack",
     "etiqueta": "Front-End & IA",
-    "resumoCurto": "Aplicação web que exibe a previsão do tempo em tempo real e gera sugestões de vestimenta usando IA. Desenvolvida com HTML5, CSS3 e JavaScript puro, consome as APIs OpenWeatherMap e Groq.",
-    "problema": "Facilita o acesso rápido a informações climáticas e recomendações de roupa adequadas ao clima atual.",
+    "resumoCurto": "Aplicação web interativa de previsão do tempo, desenvolvida em HTML5, CSS3 e JavaScript, com consulta climática em tempo real e sugestões de roupas personalizadas com Inteligência Artificial.",
+    "problema": "Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.",
     "pontosChave": [
-      "Busca meteorológica em tempo real",
-      "Sugestão de roupas baseada em IA",
-      "Interface responsiva com tratamento assíncrono"
+      "Consulta de clima, temperatura e umidade em tempo real",
+      "Sugestões personalizadas de vestuário baseadas no clima",
+      "Interface responsiva com atualização instantânea"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "OpenWeatherMap API",
-      "Groq API"
+      "JavaScript"
     ],
-    "paraQuemE": "Público geral que precisa consultar o clima e obter recomendações de vestimenta de forma prática",
+    "paraQuemE": "Qualquer pessoa que deseja consultar o clima de forma prática antes de sair.",
     "imagem": "./img/projeto5.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
     "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
@@ -129,25 +102,20 @@
   {
     "id": 1465700829,
     "repositorio": "trainer-wiki",
-    "geradoPorIa": true,
-    "titulo": "Trainerdex – Pokédex de Treinadores",
+    "titulo": "Trainer Wiki",
     "categoria": "frontend",
-    "etiqueta": "Front-End & API",
-    "resumoCurto": "Aplicação web interativa que exibe informações detalhadas de treinadores da franquia Pokémon, consumindo dados de JSON e da PokéAPI. Desenvolvida com HTML5, CSS3 e JavaScript puro, oferece navegação por teclado e cliques. O layout replica a estética clássica de uma Pokédex.",
-    "problema": "Facilita o acesso rápido e visual a perfis de treinadores e suas equipes, substituindo buscas manuais em múltiplas fontes.",
+    "etiqueta": "Front-End & Catálogo",
+    "resumoCurto": "Uma pokedex local de treinadores.",
+    "problema": "Reúne informações e perfis de treinadores em uma enciclopédia local de fácil acesso.",
     "pontosChave": [
-      "Navegação por D‑Pad e teclado",
-      "Carregamento dinâmico de dados via fetch",
-      "Renderização automática de sprites de equipes"
+      "Interface temática inspirada em dispositivos portáteis",
+      "Exibição estruturada de perfis e equipes",
+      "Navegação rápida sem recarregamento de página"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Fetch API",
-      "PokéAPI"
+      "CSS"
     ],
-    "paraQuemE": "Fãs de Pokémon que desejam uma enciclopédia rápida e visual dos treinadores e suas equipes.",
+    "paraQuemE": "Fãs do universo Pokémon e visitantes explorando layouts criativos.",
     "imagem": "./img/projeto11.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/trainer-wiki",
     "urlGithub": "https://github.com/AliceSilva2012/trainer-wiki",
@@ -159,23 +127,20 @@
   {
     "id": 1346491870,
     "repositorio": "projetoSTEAM",
-    "geradoPorIa": true,
-    "titulo": "SenseFire – Monitoramento Ambiental de Incêndios Florestais",
+    "titulo": "SenseFire – Monitoramento Ambiental",
     "categoria": "frontend",
-    "etiqueta": "Front-End & UI",
-    "resumoCurto": "Aplicação web que visualiza em tempo real dados de sensores de temperatura, umidade e fumaça para detectar incêndios florestais. Desenvolvida com HTML5, CSS3 e JavaScript puro, oferece painéis de status e alertas interativos.",
-    "problema": "Ajuda a detectar rapidamente focos de incêndio em áreas de risco, permitindo intervenções preventivas.",
+    "etiqueta": "Front-End & S.T.E.A.M.",
+    "resumoCurto": "Site institucional do SenseFire, um projeto S.T.E.A.M. de monitoramento e prevenção de incêndios florestais por meio de sensores e um aplicativo de alertas. ",
+    "problema": "Apresenta uma solução tecnológica para prevenção e alerta precoce de incêndios florestais.",
     "pontosChave": [
-      "Monitoramento contínuo de dados ambientais",
-      "Análise de risco com cruzamento de temperatura, umidade e fumaça",
-      "Painel de alertas e relatórios para moradores e autoridades"
+      "Site institucional detalhando o funcionamento dos sensores",
+      "Demonstração visual do fluxo de monitoramento e alertas",
+      "Projeto multidisciplinar focado em impacto ambiental"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript (Vanilla)"
+      "HTML"
     ],
-    "paraQuemE": "Órgãos ambientais, comunidades locais e desenvolvedores interessados em visualização de dados de sensores.",
+    "paraQuemE": "Avaliadores de projetos S.T.E.A.M. e interessados em tecnologia sustentável.",
     "imagem": "./img/projeto2.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/projetoSTEAM",
     "urlGithub": "https://github.com/AliceSilva2012/projetoSTEAM",
@@ -187,23 +152,20 @@
   {
     "id": 1353830860,
     "repositorio": "pixelhub",
-    "geradoPorIa": true,
-    "titulo": "PixelHub - Catálogo Interativo de Jogos",
+    "titulo": "PixelHub",
     "categoria": "frontend",
-    "etiqueta": "Front-End & Catálogo",
-    "resumoCurto": "PixelHub é um site responsivo que exibe um catálogo de jogos com cards dinâmicos, permite busca em tempo real e acesso direto aos sites oficiais. Desenvolvido com HTML5, CSS3 e JavaScript puro.",
-    "problema": "Facilita a busca e visualização de informações de jogos dispersas em múltiplas plataformas, centralizando tudo em um único lugar.",
+    "etiqueta": "Front-End & UI",
+    "resumoCurto": "Meu primeiro projeto. Um site de catálogo de jogos desenvolvido com HTML, CSS e JavaScript, com cards de jogos, avaliações, gêneros, links oficiais e sistema de pesquisa.",
+    "problema": "Centraliza jogos e experiências retrô em uma vitrine organizada e visualmente imersiva.",
     "pontosChave": [
-      "Catálogo dinâmico com cards de jogos",
-      "Busca em tempo real",
-      "Design responsivo com cores temáticas"
+      "Catálogo interativo com identidade visual gamer/retrô",
+      "Navegação fluida entre seções e destaques",
+      "Design responsivo adaptado para desktop e mobile"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript (ES6+)"
+      "JavaScript"
     ],
-    "paraQuemE": "Jogadores e entusiastas que desejam explorar e comparar jogos de forma rápida e visual.",
+    "paraQuemE": "Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.",
     "imagem": "./img/projeto1.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pixelhub",
     "urlGithub": "https://github.com/AliceSilva2012/pixelhub",
@@ -215,25 +177,20 @@
   {
     "id": 1353883787,
     "repositorio": "pokedex",
-    "geradoPorIa": true,
-    "titulo": "Pokédex Web Interativa",
+    "titulo": "Pokédex Web",
     "categoria": "frontend",
     "etiqueta": "Front-End & API",
-    "resumoCurto": "Aplicação web que permite pesquisar e navegar pelos Pokémon usando a PokéAPI, exibindo sprites animados e informações detalhadas. Desenvolvida com HTML5, CSS3 e JavaScript ES6+, utiliza fetch assíncrono para consumir dados em tempo real.",
-    "problema": "Facilita o acesso rápido a informações de Pokémon sem necessidade de instalar aplicativos ou consultar fontes externas.",
+    "resumoCurto": "Pokédex desenvolvida com HTML, CSS e JavaScript, utilizando a PokéAPI para pesquisa e permitir navegação entre Pokémon (projeto baseado na Pokédex dos jogos clássicos de Pokémon). ",
+    "problema": "Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.",
     "pontosChave": [
-      "Pesquisa por nome ou ID com normalização de entrada",
-      "Navegação sequencial com botões Anterior e Próximo",
-      "Exibição de sprites animados e fallback para imagens estáticas",
-      "Tratamento de carregamento e erros com mensagens amigáveis"
+      "Consumo dinâmico de dados da PokéAPI",
+      "Exibição de sprites, numeração e tipos elemental",
+      "Busca rápida e navegação intuitiva entre criaturas"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript (ES6+)",
-      "PokéAPI"
+      "JavaScript"
     ],
-    "paraQuemE": "Fãs de Pokémon, estudantes de desenvolvimento web e curiosos que desejam explorar dados da PokéAPI de forma interativa.",
+    "paraQuemE": "Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.",
     "imagem": "./img/projeto3.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pokedex",
     "urlGithub": "https://github.com/AliceSilva2012/pokedex",
@@ -245,24 +202,20 @@
   {
     "id": 1412575312,
     "repositorio": "ominitrix",
-    "geradoPorIa": true,
-    "titulo": "Omnitrix Web – Relógio Interativo de Ben 10",
+    "titulo": "Omnitrix Web Interativo",
     "categoria": "frontend",
     "etiqueta": "Front-End & Animações",
-    "resumoCurto": "Aplicação web que reproduz o Omnitrix, permitindo ao usuário alternar entre alienígenas com animações holográficas. Desenvolvida com HTML5, CSS3 avançado e JavaScript vanilla, funciona totalmente offline.",
-    "problema": "Oferece uma experiência interativa e educativa para fãs e desenvolvedores que desejam explorar manipulação do DOM e animações CSS sem dependência de servidores.",
+    "resumoCurto": "Aplicação web interativa inspirada no Omnitrix de Ben 10, desenvolvida em HTML5, CSS3 e JavaScript, com transformações entre alienígenas, animações holográficas e design responsivo.",
+    "problema": "Recria de forma interativa no navegador a seleção de alienígenas do clássico Omnitrix.",
     "pontosChave": [
-      "Renderização dinâmica de alienígenas via array JavaScript",
-      "Animações CSS holográficas com keyframes e filtros",
-      "Design responsivo e otimizado para dispositivos móveis",
-      "Operação offline usando assets locais"
+      "Animações e transições visuais controladas via JavaScript",
+      "Efeitos sonoros e visuais sincronizados com a interação",
+      "Estilização avançada com CSS3"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript (Vanilla)"
+      "CSS"
     ],
-    "paraQuemE": "Fãs de Ben 10, estudantes de front‑end e portfólios que buscam demonstrações de animações avançadas.",
+    "paraQuemE": "Fãs de animação e entusiastas de interatividade criativa no navegador.",
     "imagem": "./img/projeto9.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/ominitrix",
     "urlGithub": "https://github.com/AliceSilva2012/ominitrix",
@@ -274,23 +227,20 @@
   {
     "id": 1357431056,
     "repositorio": "deliveryhub",
-    "geradoPorIa": true,
-    "titulo": "DeliveryHub – Landing Page de Delivery de Hambúrgueres",
+    "titulo": "DeliveryHub",
     "categoria": "frontend",
-    "etiqueta": "Front-End & UI",
-    "resumoCurto": "Landing page responsiva desenvolvida em HTML5 e CSS3 que apresenta o cardápio de uma hamburgueria artesanal e permite iniciar pedidos via WhatsApp. O design foca em UX/UI com navegação por âncoras, métricas de impacto e badges de destaque.",
-    "problema": "Facilita a visualização do menu e o contato rápido para pedidos, evitando a necessidade de aplicativos ou sistemas complexos.",
+    "etiqueta": "Front-End & E-commerce",
+    "resumoCurto": "Site de delivery de hambúrgueres artesanais, desenvolvido em HTML e CSS, com cardápio, informações sobre o estabelecimento e pedidos via WhatsApp.",
+    "problema": "Organiza cardápios e pedidos online em uma experiência simples e rápida para o cliente.",
     "pontosChave": [
-      "Navegação fluida por âncoras entre seções",
-      "Integração de botões CTA com WhatsApp para pedidos",
-      "Cardápio estilizado com badges e métricas sociais"
+      "Vitrine de produtos organizada por categorias",
+      "Fluxo visual intuitivo para escolha de itens",
+      "Layout moderno focado em conversão e usabilidade"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "WhatsApp API"
+      "HTML"
     ],
-    "paraQuemE": "Clientes de hamburguerias artesanais que buscam um site rápido e intuitivo para consultar o menu e fazer pedidos.",
+    "paraQuemE": "Pequenos negócios e usuários que buscam interfaces de pedidos online.",
     "imagem": "./img/projeto4.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/deliveryhub",
     "urlGithub": "https://github.com/AliceSilva2012/deliveryhub",
@@ -302,23 +252,20 @@
   {
     "id": 1382495799,
     "repositorio": "selibi",
-    "geradoPorIa": true,
-    "titulo": "Blog Selibi – Blog Literário Interativo",
+    "titulo": "Blog Literário Selibi",
     "categoria": "frontend",
-    "etiqueta": "Front-End & UI/UX",
-    "resumoCurto": "Um site estático responsivo que celebra a autora Thalita Rebouças, desenvolvido com HTML5 e CSS3 puro, incluindo animações, carrossel de livros e navegação suave.",
-    "problema": "Apresenta de forma atraente e acessível a trajetória e obras da autora, facilitando a descoberta de livros e adaptações cinematográficas.",
+    "etiqueta": "Front-End & Conteúdo",
+    "resumoCurto": "Blog literário interativo desenvolvido em HTML5 e CSS3 para a Feira Literária Selibi SESI-SP 2026, homenageando Thalita Rebouças, em um design moderno e responsivo.",
+    "problema": "Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.",
     "pontosChave": [
-      "Carrossel animado de capas de livros",
-      "Linha do tempo interativa da carreira",
-      "Efeitos de hover com blur e backdrop-filter",
-      "Layout responsivo com CSS Grid e Flexbox"
+      "Tipografia e espaçamento pensados para leitura confortável",
+      "Organização clara de artigos e destaques literários",
+      "Interface leve construída com HTML5 e CSS3 semântico"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3 (Flexbox, Grid, animações)"
+      "HTML"
     ],
-    "paraQuemE": "Estudantes, fãs da literatura e visitantes da Feira Literária Selibi que buscam uma experiência visual imersiva.",
+    "paraQuemE": "Leitores e criadores de conteúdo literário na web.",
     "imagem": "./img/projeto6.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/selibi",
     "urlGithub": "https://github.com/AliceSilva2012/selibi",
