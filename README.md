@@ -1,101 +1,79 @@
-<h1 align="center">🚀 Meu Portfólio Web | Alice Silva Pereira</h1>
-
-<img width="1440" height="900" alt="Preview do Portfólio Web" src="https://github.com/user-attachments/assets/ce9774a8-1072-47dc-a140-7acaf5474efc" />
+# 💻 Portfólio Interativo — Alice Silva Pereira
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Acessar_Portfólio-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white)](https://alicesilva2012.github.io/portfolio/)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
-> Bem-vindo ao meu espaço na web! ☕ Aqui centralizo minha trajetória, minhas habilidades e os projetos que desenvolvi até agora.
+Portfólio pessoal desenvolvido para apresentar meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub**.
 
----
-
-## 💻 Sobre o Portfólio
-
-Este é o repositório do meu **Portfólio Web**, que funciona como meu Hub próprio e currículo interativo. O objetivo principal é compartilhar minha evolução técnica: desde a construção de interfaces Front-End até o desenvolvimento Full-Stack com **Node.js**, consumo de APIs de IA e esteiras de testes automatizados com **CI/CD via GitHub Actions**.
-
-A página possui uma identidade visual única e nostálgica (com a animação de fundo da tela inicial do PS2), focada em proporcionar uma navegação fluida e agradável.
+🔗 **Acesse online:** [alicesilva2012.github.io/portfolio](https://alicesilva2012.github.io/portfolio/)
 
 ---
 
-## 🌎 Dá uma olhada! 
+## ✨ Funcionalidades Principais
 
-- **Portfólio:** [VEJA MEU PORTIFÓLIO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/portfolio/)
-
----
-
-## 🚀 Como Executar o Projeto Localmente
-
-### Pré-requisitos
-- Um navegador web moderno (Google Chrome, Firefox, Edge, etc.).
-- [Git](https://git-scm.com) instalado na máquina.
-- Um editor de código como o [VS Code](https://code.visualstudio.com/) (opcional).
-
-### ☕ Passo a Passo
-
-1. **Clone este repositório:**
-   ```bash
-   git clone https://github.com/AliceSilva2012/portfolio.git
-   ```
-
-2. **Acesse a pasta do projeto:**
-   ```bash
-   cd portfolio
-   ```
-
-3. **Execute a aplicação:**
-   - Dê um duplo clique no arquivo `index.html` para abri-lo no navegador, ou
-   - Clique com o botão direito no `index.html` no VS Code e selecione **Open with Live Server**.
+- **Sincronização Automática via GitHub Actions:** Um workflow agendado (`scripts/syncProjetos.js`) consulta diariamente os repositórios públicos marcados com o tópico `portfolio`, extrai metadados e descrições oficiais do GitHub e gera o arquivo estático `data/projetos.json`.
+- **Catálogo Dinâmico com Filtros e Busca Inteligente:**
+  - Filtragem instantânea por categoria (**Todos**, **Full-Stack & IA**, **Back-End & CI/CD** e **Front-End**).
+  - Busca por palavra inteira com Expressões Regulares (evitando falsos positivos como encontrar `"api"` dentro de `"cardápio"`).
+  - Ordenação por **Mais recentes**, **Mais estrelados** ou **Ordem alfabética**.
+- **Modais de Detalhes Padronizados:** Ao clicar em qualquer card ou em **Ver Detalhes**, um modal exibe a ficha técnica completa do projeto (problema que resolve, funcionalidades principais, público-alvo, tecnologias utilizadas e links para demo e código-fonte).
+- **Terminal Interativo (`AliceOS`):** Console funcional embutido na página com comandos reais (`help`, `sobre`, `skills`, `projetos`, `github`, `clear`) e dezenas de *easter eggs* escondidos (`ps2`, `jarvis`, `matrix`, `zelda`, `pokemon`, `tony stark`, entre outros).
+- **Ambiente Visual Imersivo:** Vídeo de fundo temático de PS2 (`ps2.mp4`), efeito de digitação dinâmica (*typewriter*) e layout responsivo.
 
 ---
 
-## ⚙️ Funcionalidades
-
-- **Mini Terminal Interativo (AliceOS):** Janela estilo linha de comando incorporada para executar comandos como `help`, `sobre`, `skills`, `projetos`, `github` e `clear` (ou `limpar`), além de comandos secretos (`easter eggs`).
-- **Filtro Dinâmico de Projetos:** Permite filtrar a galeria em tempo real por categorias (`Todos`, `Full-Stack & IA`, `Back-End & CI/CD` e `Front-End`) sem recarregar a página.
-- **Design Responsivo:** Layout adaptativo usando CSS Grid e Flexbox para celular, tablet e monitores ultrawide.
-- **Tags de Identificação:** Etiquetas coloridas destacando a stack e o foco de cada projeto.
-- **Contato Direto via WhatsApp:** Formulário de envio de mensagens integrado à API do WhatsApp.
-- **Navegação Suave:** Efeito de `smooth scroll` ao navegar entre as seções.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- **HTML5:** Estrutura semântica, formulários e integração de elementos multimídia (vídeo de fundo).
-- **CSS3:**
-  - Layouts adaptativos com **Flexbox** e **CSS Grid** (`auto-fill`).
-  - Animações e efeitos em `glassmorphism` (efeito de vidro).
-- **JavaScript (ES6+):**
-  - Manipulação de DOM e filtragem dinâmica de elementos.
-  - Captura de eventos de teclado (`keydown`) e processamento de comandos para o Mini Terminal.
-  - Formatação e redirecionamento de mensagens via API do WhatsApp.
-- **Versionamento & Ferramentas:** Git, GitHub, VS Code.
-
----
-
-## 📁 Estrutura do Projeto
+## 🏗️ Arquitetura de Sincronização
 
 ```mermaid
-graph TD
-    A[portfolio] --> B[index.html]
-    A --> C[styles.css]
-    A --> D[script.js]
-    A --> E[ps2.mp4]
-    A --> F[img/]
-    F --> G[pfp.jpeg]
-    F --> H[sobre.png]
-    F --> I[projeto1.png ... projeto11.png]
-
-    style B fill:#e34f26,stroke:#fff,stroke-width:2px,color:#fff
-    style C fill:#1572b6,stroke:#fff,stroke-width:2px,color:#fff
-    style D fill:#f7df1e,stroke:#333,stroke-width:2px,color:#000
-    style E fill:#6c757d,stroke:#fff,stroke-width:2px,color:#fff
-    style F fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
+flowchart LR
+    A[Repositórios GitHub<br/>topic: portfolio] -->|GitHub REST API| B[GitHub Actions<br/>scripts/syncProjetos.js]
+    B -->|Metadados + Perfis Técnicos| C[(data/projetos.json)]
+    C -->|Fetch Client-Side| D[Front-End<br/>index.html + script.js]
+    D --> E[Cards, Filtros & Modais]
 ```
 
 ---
 
-**Desenvolvido por Alice Silva Pereira 👍😐😑🤓💻🚀**
+## 🚀 Projetos em Destaque
+
+| Projeto | Categoria | Descrição | Tecnologias | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **NexSteam** | Full-Stack & APIs | Catálogo full-stack de filmes, séries e animes com buscas paralelas, trailers e persistência de favoritos em JSON. | HTML5, CSS3, JavaScript, Node.js, Express.js, Wikipedia API, TVMaze API | [Código](https://github.com/AliceSilva2012/nexsteam) |
+| **J.A.R.V.I.S.** | Full-Stack & IA | Assistente virtual de voz com interface Reator Arc, Web Speech API e back-end integrado à Groq API. | HTML5, CSS3, JavaScript, Node.js, Express.js, Groq API, Web Speech API | [Código](https://github.com/AliceSilva2012/agente-ia) |
+| **Conversa com Terminal** | Full-Stack & Node.js | Terminal web interativo com arquitetura cliente-servidor simulando uma linha de comando no navegador. | HTML5, CSS3, JavaScript, Node.js, Express.js | [Código](https://github.com/AliceSilva2012/teste_node-js) |
+| **Previsão do Tempo Inteligente** | Front-End & IA | Consulta climática em tempo real combinada com sugestões personalizadas de vestuário via IA. | HTML5, CSS3, JavaScript, API Clima, Groq API | [Código](https://github.com/AliceSilva2012/previsao_tempo) |
+| **Spotify Web Clone** | Front-End & API | Player web responsivo inspirado no Spotify com busca de artistas e prévias de 30s via API do iTunes. | HTML5, CSS3, JavaScript, iTunes API | [Código](https://github.com/AliceSilva2012/spotify) |
+| **Pokédex Web** | Front-End & API | Enciclopédia interativa de Pokémon consumindo sprites, numeração e tipos elementais da PokéAPI. | HTML5, CSS3, JavaScript, PokéAPI | [Código](https://github.com/AliceSilva2012/pokedex) |
+| **PixelHub** | Front-End & UI | Vitrine web interativa com identidade visual gamer e retrô para jogos e experiências clássicas. | HTML5, CSS3, JavaScript | [Código](https://github.com/AliceSilva2012/pixelhub) |
+| **SenseFire** | Front-End & S.T.E.A.M. | Plataforma web dedicada ao monitoramento ambiental e alerta precoce contra incêndios florestais. | HTML5, CSS3, JavaScript, IoT / Sensores | [Código](https://github.com/AliceSilva2012/projetoSTEAM) |
+| **DeliveryHub** | Front-End & E-commerce | Site responsivo de delivery de hambúrgueres artesanais com cardápio categorizado e pedidos via WhatsApp. | HTML5, CSS3, JavaScript | [Código](https://github.com/AliceSilva2012/deliveryhub) |
+| **Blog Literário Selibi** | Front-End & Conteúdo | Blog literário responsivo focado em leitura confortável, resenhas e recomendações de livros. | HTML5, CSS3, JavaScript | [Código](https://github.com/AliceSilva2012/selibi) |
+| **Omnitrix Web Interativo** | Front-End & Animações | Simulador web interativo inspirado no Omnitrix com animações CSS3 e manipulação de eventos e áudio. | HTML5, CSS3, JavaScript | [Código](https://github.com/AliceSilva2012/ominitrix) |
+| **Trainer Wiki** | Front-End & Catálogo | Catálogo web temático inspirado em dispositivos portáteis reunindo perfis e equipes de treinadores. | HTML5, CSS3, JavaScript | [Código](https://github.com/AliceSilva2012/trainer-wiki) |
+
+---
+
+## 📂 Estrutura do Projeto
+
+```text
+portfolio/
+├── .github/
+│   └── workflows/
+│       └── update-portfolio.yml   # Automação diária via GitHub Actions
+├── data/
+│   └── projetos.json              # Base gerada automaticamente com os projetos
+├── img/                           # Imagens de capa e previews dos projetos
+├── scripts/
+│   └── syncProjetos.js            # Script Node.js de coleta e padronização
+├── index.html                     # Estrutura semântica e modais
+├── styles.css                     # Estilização responsiva e tema escuro/PS2
+├── script.js                      # Terminal AliceOS, filtros, busca e renderização
+├── ps2.mp4                        # Vídeo de fundo da seção principal
+└── README.md
+```
+
+---
+
