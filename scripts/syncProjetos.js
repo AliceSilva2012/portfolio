@@ -24,6 +24,7 @@ const PERFIS_PROJETOS = {
     titulo: 'J.A.R.V.I.S. – Assistente Virtual IA',
     categoria: 'fullstack',
     etiqueta: 'Full-Stack & IA',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'Groq API', 'Web Speech API'],
     problema: 'Facilita a interação por voz com modelos de linguagem em tempo real diretamente no navegador.',
     pontosChave: [
       'Interface visual interativa inspirada no Reator Arc',
@@ -36,6 +37,7 @@ const PERFIS_PROJETOS = {
     titulo: 'Conversa com Terminal',
     categoria: 'fullstack',
     etiqueta: 'Full-Stack & Node.js',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js'],
     problema: 'Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.',
     pontosChave: [
       'Arquitetura cliente-servidor com Express.js',
@@ -48,6 +50,7 @@ const PERFIS_PROJETOS = {
     titulo: 'Previsão do Tempo Inteligente',
     categoria: 'fullstack',
     etiqueta: 'Front-End & IA',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'API Clima', 'Groq API'],
     problema: 'Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.',
     pontosChave: [
       'Consulta de clima, temperatura e umidade em tempo real',
@@ -60,6 +63,7 @@ const PERFIS_PROJETOS = {
     titulo: 'Spotify Web Clone',
     categoria: 'frontend',
     etiqueta: 'Front-End & API',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'iTunes API'],
     problema: 'Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.',
     pontosChave: [
       'Busca em tempo real integrada à API pública do iTunes',
@@ -72,6 +76,7 @@ const PERFIS_PROJETOS = {
     titulo: 'PixelHub',
     categoria: 'frontend',
     etiqueta: 'Front-End & UI',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
     problema: 'Centraliza jogos e experiências retrô em uma vitrine organizada e visualmente imersiva.',
     pontosChave: [
       'Catálogo interativo com identidade visual gamer/retrô',
@@ -84,6 +89,7 @@ const PERFIS_PROJETOS = {
     titulo: 'SenseFire – Monitoramento Ambiental',
     categoria: 'frontend',
     etiqueta: 'Front-End & S.T.E.A.M.',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'IoT / Sensores'],
     problema: 'Apresenta uma solução tecnológica para prevenção e alerta precoce de incêndios florestais.',
     pontosChave: [
       'Site institucional detalhando o funcionamento dos sensores',
@@ -96,6 +102,7 @@ const PERFIS_PROJETOS = {
     titulo: 'Pokédex Web',
     categoria: 'frontend',
     etiqueta: 'Front-End & API',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'PokéAPI'],
     problema: 'Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.',
     pontosChave: [
       'Consumo dinâmico de dados da PokéAPI',
@@ -108,6 +115,7 @@ const PERFIS_PROJETOS = {
     titulo: 'DeliveryHub',
     categoria: 'frontend',
     etiqueta: 'Front-End & E-commerce',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
     problema: 'Organiza cardápios e pedidos online em uma experiência simples e rápida para o cliente.',
     pontosChave: [
       'Vitrine de produtos organizada por categorias',
@@ -120,6 +128,7 @@ const PERFIS_PROJETOS = {
     titulo: 'Blog Literário Selibi',
     categoria: 'frontend',
     etiqueta: 'Front-End & Conteúdo',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
     problema: 'Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.',
     pontosChave: [
       'Tipografia e espaçamento pensados para leitura confortável',
@@ -132,6 +141,7 @@ const PERFIS_PROJETOS = {
     titulo: 'Omnitrix Web Interativo',
     categoria: 'frontend',
     etiqueta: 'Front-End & Animações',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
     problema: 'Recria de forma interativa no navegador a seleção de alienígenas do clássico Omnitrix.',
     pontosChave: [
       'Animações e transições visuais controladas via JavaScript',
@@ -144,6 +154,7 @@ const PERFIS_PROJETOS = {
     titulo: 'Trainer Wiki',
     categoria: 'frontend',
     etiqueta: 'Front-End & Catálogo',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
     problema: 'Reúne informações e perfis de treinadores em uma enciclopédia local de fácil acesso.',
     pontosChave: [
       'Interface temática inspirada em dispositivos portáteis',
@@ -199,6 +210,11 @@ function detectarCategoria(repo) {
 }
 
 function formatarTecnologias(repo) {
+  const perfil = PERFIS_PROJETOS[repo.name];
+  if (perfil?.tecnologias?.length) {
+    return perfil.tecnologias;
+  }
+
   const topicos = (repo.topics || [])
     .filter(t => t.toLowerCase() !== 'portfolio')
     .map(t => t.charAt(0).toUpperCase() + t.slice(1));

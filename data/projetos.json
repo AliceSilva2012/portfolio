@@ -13,7 +13,11 @@
       "Interface estilizada de linha de comando no navegador"
     ],
     "tecnologias": [
-      "JavaScript"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js"
     ],
     "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
     "imagem": "./img/projeto7.png",
@@ -38,7 +42,13 @@
       "Back-end Node.js/Express integrado a APIs de IA"
     ],
     "tecnologias": [
-      "JavaScript"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Groq API",
+      "Web Speech API"
     ],
     "paraQuemE": "Desenvolvedores e entusiastas que querem testar assistentes de voz com IA.",
     "imagem": "./img/projeto10.png",
@@ -63,7 +73,10 @@
       "Layout escuro inspirado na interface oficial do Spotify"
     ],
     "tecnologias": [
-      "CSS"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "iTunes API"
     ],
     "paraQuemE": "Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.",
     "imagem": "./img/projeto8.png",
@@ -88,7 +101,11 @@
       "Interface responsiva com atualização instantânea"
     ],
     "tecnologias": [
-      "JavaScript"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "API Clima",
+      "Groq API"
     ],
     "paraQuemE": "Qualquer pessoa que deseja consultar o clima de forma prática antes de sair.",
     "imagem": "./img/projeto5.png",
@@ -113,7 +130,9 @@
       "Navegação rápida sem recarregamento de página"
     ],
     "tecnologias": [
-      "CSS"
+      "HTML5",
+      "CSS3",
+      "JavaScript"
     ],
     "paraQuemE": "Fãs do universo Pokémon e visitantes explorando layouts criativos.",
     "imagem": "./img/projeto11.png",
@@ -138,7 +157,10 @@
       "Projeto multidisciplinar focado em impacto ambiental"
     ],
     "tecnologias": [
-      "HTML"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "IoT / Sensores"
     ],
     "paraQuemE": "Avaliadores de projetos S.T.E.A.M. e interessados em tecnologia sustentável.",
     "imagem": "./img/projeto2.png",
@@ -163,6 +185,8 @@
       "Design responsivo adaptado para desktop e mobile"
     ],
     "tecnologias": [
+      "HTML5",
+      "CSS3",
       "JavaScript"
     ],
     "paraQuemE": "Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.",
@@ -188,7 +212,10 @@
       "Busca rápida e navegação intuitiva entre criaturas"
     ],
     "tecnologias": [
-      "JavaScript"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "PokéAPI"
     ],
     "paraQuemE": "Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.",
     "imagem": "./img/projeto3.png",
@@ -213,7 +240,9 @@
       "Estilização avançada com CSS3"
     ],
     "tecnologias": [
-      "CSS"
+      "HTML5",
+      "CSS3",
+      "JavaScript"
     ],
     "paraQuemE": "Fãs de animação e entusiastas de interatividade criativa no navegador.",
     "imagem": "./img/projeto9.png",
@@ -238,7 +267,9 @@
       "Layout moderno focado em conversão e usabilidade"
     ],
     "tecnologias": [
-      "HTML"
+      "HTML5",
+      "CSS3",
+      "JavaScript"
     ],
     "paraQuemE": "Pequenos negócios e usuários que buscam interfaces de pedidos online.",
     "imagem": "./img/projeto4.png",
@@ -263,7 +294,9 @@
       "Interface leve construída com HTML5 e CSS3 semântico"
     ],
     "tecnologias": [
-      "HTML"
+      "HTML5",
+      "CSS3",
+      "JavaScript"
     ],
     "paraQuemE": "Leitores e criadores de conteúdo literário na web.",
     "imagem": "./img/projeto6.png",
