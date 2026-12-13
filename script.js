@@ -180,10 +180,11 @@ function ordenarLista(lista) {
 function renderizarProjetos() {
     if (!containerProjetos) return;
 
-    const termoNormalizado = normalizarTexto(termoBusca);
+    const termoNormalizado = normalizarTexto(termoBusca.trim());
 
     const filtrados = todosOsProjetos.filter(projeto => {
-        const bateCategoria = categoriaAtiva === 'todos' || projeto.categoria === categoriaAtiva;
+        const categoriaProjeto = normalizarTexto(projeto.categoria);
+        const bateCategoria = categoriaAtiva === 'todos' || categoriaProjeto === categoriaAtiva;
         if (!bateCategoria) return false;
         if (!termoNormalizado) return true;
 
@@ -192,11 +193,12 @@ function renderizarProjetos() {
             projeto.repositorio,
             projeto.etiqueta,
             projeto.resumoCurto,
-            projeto.problema,
             ...(projeto.tecnologias || [])
         ].join(' '));
 
-        return alvoBusca.includes(termoNormalizado);
+        const termoEscapado = termoNormalizado.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const regexPalavra = new RegExp(`(?:^|[^a-z0-9])${termoEscapado}`, 'i');
+        return regexPalavra.test(alvoBusca);
     });
 
     const ordenados = ordenarLista(filtrados);
@@ -215,7 +217,6 @@ function renderizarProjetos() {
         card.setAttribute('data-category', projeto.categoria);
 
         const selosTech = (projeto.tecnologias || [])
-            .slice(0, 4)
             .map(tech => `<span class="selo-tecnologia">${tech}</span>`)
             .join('');
 
@@ -279,7 +280,7 @@ botoesFiltro.forEach(botao => {
     botao.addEventListener('click', () => {
         botoesFiltro.forEach(b => b.classList.remove('ativo'));
         botao.classList.add('ativo');
-        categoriaAtiva = botao.getAttribute('data-categoria') || 'todos';
+        categoriaAtiva = normalizarTexto(botao.getAttribute('data-categoria') || 'todos');
         renderizarProjetos();
     });
 });

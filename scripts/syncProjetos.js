@@ -162,6 +162,19 @@ const PERFIS_PROJETOS = {
       'Navegação rápida sem recarregamento de página'
     ],
     paraQuemE: 'Fãs do universo Pokémon e visitantes explorando layouts criativos.'
+  },
+    nexsteam: {
+    titulo: 'NexSteam – Catálogo de Filmes, Séries e Animes',
+    categoria: 'fullstack',
+    etiqueta: 'Full-Stack & APIs',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'Wikipedia API', 'TVMaze API'],
+    problema: 'Centraliza filmes, séries e animes em uma vitrine única com busca rápida, trailers e lista de favoritos persistente.',
+    pontosChave: [
+      'Consultas paralelas com Promise.all nas APIs da Wikipedia e TVMaze com cache em memória',
+      'Persistência de favoritos em arquivo JSON via rotas REST (GET, POST, DELETE)',
+      'Modal de detalhes com player de trailers do YouTube e tradução sob demanda'
+    ],
+    paraQuemE: 'Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming.'
   }
 };
 

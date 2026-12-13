@@ -1,11 +1,42 @@
 [
   {
+    "id": 1495216273,
+    "repositorio": "nexsteam",
+    "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & APIs",
+    "resumoCurto": "Catálogo full-stack de filmes, séries e animes desenvolvido com Node.js e Express, integrando buscas em paralelo na Wikipedia REST API e TVMaze API, persistência de favoritos em JSON e modal interativo com trailers do YouTube.",
+    "problema": "Centraliza filmes, séries e animes em uma vitrine única com busca rápida, trailers e lista de favoritos persistente.",
+    "pontosChave": [
+      "Consultas paralelas com Promise.all nas APIs da Wikipedia e TVMaze com cache em memória",
+      "Persistência de favoritos em arquivo JSON via rotas REST (GET, POST, DELETE)",
+      "Modal de detalhes com player de trailers do YouTube e tradução sob demanda"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Wikipedia API",
+      "TVMaze API"
+    ],
+    "paraQuemE": "Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming.",
+    "imagem": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
+    "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
+    "urlDemo": "",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-12-13T16:26:28Z",
+    "atualizadoEm": "2026-12-13T17:19:16Z"
+  },
+  {
     "id": 1430191873,
     "repositorio": "teste_node-js",
     "titulo": "Conversa com Terminal",
     "categoria": "fullstack",
     "etiqueta": "Full-Stack & Node.js",
-    "resumoCurto": "Minha primeira interação com node js, que agora recebeu um v2, desenvolvendo ainda mais o projeto. ",
+    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
     "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
     "pontosChave": [
       "Arquitetura cliente-servidor com Express.js",
@@ -26,7 +57,7 @@
     "urlDemo": "",
     "estrelas": 1,
     "ultimoCommitEm": "2026-12-09T20:45:37Z",
-    "atualizadoEm": "2026-12-10T20:56:19Z"
+    "atualizadoEm": "2026-12-13T17:06:06Z"
   },
   {
     "id": 1436977584,
@@ -34,7 +65,7 @@
     "titulo": "J.A.R.V.I.S. – Assistente Virtual IA",
     "categoria": "fullstack",
     "etiqueta": "Full-Stack & IA",
-    "resumoCurto": "✋ Eu sou... O homem de ferro. 🤚",
+    "resumoCurto": "Assistente virtual de voz inspirado no J.A.R.V.I.S., com interface visual de Reator Arc, reconhecimento e síntese de fala via Web Speech API e back-end Node.js/Express integrado à API da Groq.",
     "problema": "Facilita a interação por voz com modelos de linguagem em tempo real diretamente no navegador.",
     "pontosChave": [
       "Interface visual interativa inspirada no Reator Arc",
@@ -57,7 +88,7 @@
     "urlDemo": "",
     "estrelas": 1,
     "ultimoCommitEm": "2026-12-07T19:34:40Z",
-    "atualizadoEm": "2026-12-10T20:53:28Z"
+    "atualizadoEm": "2026-12-13T17:05:31Z"
   },
   {
     "id": 1370333107,
@@ -65,7 +96,7 @@
     "titulo": "Spotify Web Clone",
     "categoria": "frontend",
     "etiqueta": "Front-End & API",
-    "resumoCurto": "Aplicação web interativa inspirada no Spotify, desenvolvida em HTML5, CSS3 e JavaScript, com busca de músicas e reprodução com prévias de 30 segundos, em tempo real através da API do iTunes.",
+    "resumoCurto": "Player web responsivo inspirado no Spotify, desenvolvido em HTML5, CSS3 e JavaScript, com busca de artistas em tempo real e prévias de músicas via API do iTunes.",
     "problema": "Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.",
     "pontosChave": [
       "Busca em tempo real integrada à API pública do iTunes",
@@ -85,7 +116,7 @@
     "urlDemo": "https://alicesilva2012.github.io/spotify/",
     "estrelas": 1,
     "ultimoCommitEm": "2026-12-06T17:30:53Z",
-    "atualizadoEm": "2026-12-10T20:55:39Z"
+    "atualizadoEm": "2026-12-13T17:08:07Z"
   },
   {
     "id": 1389780917,
@@ -93,7 +124,7 @@
     "titulo": "Previsão do Tempo Inteligente",
     "categoria": "fullstack",
     "etiqueta": "Front-End & IA",
-    "resumoCurto": "Aplicação web interativa de previsão do tempo, desenvolvida em HTML5, CSS3 e JavaScript, com consulta climática em tempo real e sugestões de roupas personalizadas com Inteligência Artificial.",
+    "resumoCurto": "Aplicação web de consulta climática em tempo real que combina dados meteorológicos com sugestões personalizadas de vestuário geradas por Inteligência Artificial.",
     "problema": "Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.",
     "pontosChave": [
       "Consulta de clima, temperatura e umidade em tempo real",
@@ -114,7 +145,7 @@
     "urlDemo": "https://alicesilva2012.github.io/previsao_tempo/",
     "estrelas": 1,
     "ultimoCommitEm": "2026-11-24T18:43:34Z",
-    "atualizadoEm": "2026-12-10T20:56:57Z"
+    "atualizadoEm": "2026-12-13T17:07:01Z"
   },
   {
     "id": 1465700829,
@@ -122,7 +153,7 @@
     "titulo": "Trainer Wiki",
     "categoria": "frontend",
     "etiqueta": "Front-End & Catálogo",
-    "resumoCurto": "Uma pokedex local de treinadores.",
+    "resumoCurto": "Catálogo web temático inspirado em dispositivos portáteis que reúne perfis e equipes de treinadores Pokémon com navegação dinâmica em JavaScript.",
     "problema": "Reúne informações e perfis de treinadores em uma enciclopédia local de fácil acesso.",
     "pontosChave": [
       "Interface temática inspirada em dispositivos portáteis",
@@ -141,7 +172,7 @@
     "urlDemo": "https://alicesilva2012.github.io/trainer-wiki/",
     "estrelas": 1,
     "ultimoCommitEm": "2026-11-20T18:53:11Z",
-    "atualizadoEm": "2026-12-10T21:01:59Z"
+    "atualizadoEm": "2026-12-13T17:15:00Z"
   },
   {
     "id": 1346491870,
@@ -149,7 +180,7 @@
     "titulo": "SenseFire – Monitoramento Ambiental",
     "categoria": "frontend",
     "etiqueta": "Front-End & S.T.E.A.M.",
-    "resumoCurto": "Site institucional do SenseFire, um projeto S.T.E.A.M. de monitoramento e prevenção de incêndios florestais por meio de sensores e um aplicativo de alertas. ",
+    "resumoCurto": "Plataforma web de um projeto S.T.E.A.M. dedicado ao monitoramento ambiental e alerta precoce para prevenção de incêndios florestais com sensores inteligentes.",
     "problema": "Apresenta uma solução tecnológica para prevenção e alerta precoce de incêndios florestais.",
     "pontosChave": [
       "Site institucional detalhando o funcionamento dos sensores",
@@ -166,10 +197,10 @@
     "imagem": "./img/projeto2.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/projetoSTEAM",
     "urlGithub": "https://github.com/AliceSilva2012/projetoSTEAM",
-    "urlDemo": "",
+    "urlDemo": "https://alicesilva2012.github.io/projetoSTEAM/",
     "estrelas": 1,
     "ultimoCommitEm": "2026-11-19T01:04:27Z",
-    "atualizadoEm": "2026-12-10T21:01:37Z"
+    "atualizadoEm": "2026-12-13T17:11:47Z"
   },
   {
     "id": 1353830860,
@@ -177,7 +208,7 @@
     "titulo": "PixelHub",
     "categoria": "frontend",
     "etiqueta": "Front-End & UI",
-    "resumoCurto": "Meu primeiro projeto. Um site de catálogo de jogos desenvolvido com HTML, CSS e JavaScript, com cards de jogos, avaliações, gêneros, links oficiais e sistema de pesquisa.",
+    "resumoCurto": "Vitrine web interativa com identidade visual gamer e retrô, estruturada com HTML5, CSS3 e JavaScript para organizar jogos e experiências clássicas.",
     "problema": "Centraliza jogos e experiências retrô em uma vitrine organizada e visualmente imersiva.",
     "pontosChave": [
       "Catálogo interativo com identidade visual gamer/retrô",
@@ -196,7 +227,7 @@
     "urlDemo": "https://alicesilva2012.github.io/pixelhub/",
     "estrelas": 1,
     "ultimoCommitEm": "2026-11-19T00:59:32Z",
-    "atualizadoEm": "2026-12-10T21:01:09Z"
+    "atualizadoEm": "2026-12-13T17:08:42Z"
   },
   {
     "id": 1353883787,
@@ -204,7 +235,7 @@
     "titulo": "Pokédex Web",
     "categoria": "frontend",
     "etiqueta": "Front-End & API",
-    "resumoCurto": "Pokédex desenvolvida com HTML, CSS e JavaScript, utilizando a PokéAPI para pesquisa e permitir navegação entre Pokémon (projeto baseado na Pokédex dos jogos clássicos de Pokémon). ",
+    "resumoCurto": "Enciclopédia interativa de Pokémon desenvolvida com JavaScript puro, consumindo dados dinâmicos da PokéAPI para exibir sprites, numeração e tipos elementais.",
     "problema": "Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.",
     "pontosChave": [
       "Consumo dinâmico de dados da PokéAPI",
@@ -224,7 +255,7 @@
     "urlDemo": "https://alicesilva2012.github.io/pokedex/",
     "estrelas": 1,
     "ultimoCommitEm": "2026-11-19T00:52:51Z",
-    "atualizadoEm": "2026-12-10T21:00:33Z"
+    "atualizadoEm": "2026-12-13T17:12:29Z"
   },
   {
     "id": 1412575312,
@@ -232,7 +263,7 @@
     "titulo": "Omnitrix Web Interativo",
     "categoria": "frontend",
     "etiqueta": "Front-End & Animações",
-    "resumoCurto": "Aplicação web interativa inspirada no Omnitrix de Ben 10, desenvolvida em HTML5, CSS3 e JavaScript, com transformações entre alienígenas, animações holográficas e design responsivo.",
+    "resumoCurto": "Simulador web interativo inspirado no Omnitrix, utilizando animações avançadas em CSS3 e manipulação de eventos e áudio em JavaScript.",
     "problema": "Recria de forma interativa no navegador a seleção de alienígenas do clássico Omnitrix.",
     "pontosChave": [
       "Animações e transições visuais controladas via JavaScript",
@@ -251,7 +282,7 @@
     "urlDemo": "https://alicesilva2012.github.io/ominitrix/",
     "estrelas": 1,
     "ultimoCommitEm": "2026-11-19T00:48:40Z",
-    "atualizadoEm": "2026-12-10T21:00:16Z"
+    "atualizadoEm": "2026-12-13T17:14:34Z"
   },
   {
     "id": 1357431056,
@@ -259,7 +290,7 @@
     "titulo": "DeliveryHub",
     "categoria": "frontend",
     "etiqueta": "Front-End & E-commerce",
-    "resumoCurto": "Site de delivery de hambúrgueres artesanais, desenvolvido em HTML e CSS, com cardápio, informações sobre o estabelecimento e pedidos via WhatsApp.",
+    "resumoCurto": "Site responsivo de delivery de hambúrgueres artesanais desenvolvido em HTML5, CSS3 e JavaScript, com cardápio categorizado e fluxo direto de pedidos via WhatsApp.",
     "problema": "Organiza cardápios e pedidos online em uma experiência simples e rápida para o cliente.",
     "pontosChave": [
       "Vitrine de produtos organizada por categorias",
@@ -278,7 +309,7 @@
     "urlDemo": "https://alicesilva2012.github.io/deliveryhub/",
     "estrelas": 0,
     "ultimoCommitEm": "2026-11-19T00:44:03Z",
-    "atualizadoEm": "2026-12-10T20:59:24Z"
+    "atualizadoEm": "2026-12-13T17:13:25Z"
   },
   {
     "id": 1382495799,
@@ -286,7 +317,7 @@
     "titulo": "Blog Literário Selibi",
     "categoria": "frontend",
     "etiqueta": "Front-End & Conteúdo",
-    "resumoCurto": "Blog literário interativo desenvolvido em HTML5 e CSS3 para a Feira Literária Selibi SESI-SP 2026, homenageando Thalita Rebouças, em um design moderno e responsivo.",
+    "resumoCurto": "Blog literário responsivo focado em leitura confortável, resenhas e recomendações de livros, construído com HTML5 semântico e estilização moderna em CSS3.",
     "problema": "Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.",
     "pontosChave": [
       "Tipografia e espaçamento pensados para leitura confortável",
@@ -305,6 +336,6 @@
     "urlDemo": "https://alicesilva2012.github.io/selibi/",
     "estrelas": 0,
     "ultimoCommitEm": "2026-11-19T00:18:22Z",
-    "atualizadoEm": "2026-12-10T20:55:06Z"
+    "atualizadoEm": "2026-12-13T17:14:12Z"
   }
 ]
