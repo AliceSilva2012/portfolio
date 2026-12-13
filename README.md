@@ -5,6 +5,9 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Bot](https://img.shields.io/badge/GitHub_Bot-24292F?style=for-the-badge&logo=github&logoColor=white)
+
 
 Portfólio pessoal desenvolvido para apresentar meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub**.
 
