@@ -1,5 +1,34 @@
 [
   {
+    "id": 1430191873,
+    "repositorio": "teste_node-js",
+    "titulo": "Conversa com Terminal",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & Node.js",
+    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
+    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
+    "pontosChave": [
+      "Arquitetura cliente-servidor com Express.js",
+      "Comandos dinâmicos e respostas em tempo real",
+      "Interface estilizada de linha de comando no navegador"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js"
+    ],
+    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
+    "imagem": "./img/projeto7.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
+    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
+    "urlDemo": "https://conversacomterminal.vercel.app",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-13T19:31:10Z",
+    "atualizadoEm": "2026-12-13T19:31:26Z"
+  },
+  {
     "id": 1495216273,
     "repositorio": "nexsteam",
     "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
@@ -25,39 +54,10 @@
     "imagem": "./img/projeto12.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
     "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
-    "urlDemo": "",
+    "urlDemo": "https://nexsteam.vercel.app/",
     "estrelas": 0,
-    "ultimoCommitEm": "2026-12-13T16:26:28Z",
-    "atualizadoEm": "2026-12-13T17:19:16Z"
-  },
-  {
-    "id": 1430191873,
-    "repositorio": "teste_node-js",
-    "titulo": "Conversa com Terminal",
-    "categoria": "fullstack",
-    "etiqueta": "Full-Stack & Node.js",
-    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
-    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
-    "pontosChave": [
-      "Arquitetura cliente-servidor com Express.js",
-      "Comandos dinâmicos e respostas em tempo real",
-      "Interface estilizada de linha de comando no navegador"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Node.js",
-      "Express.js"
-    ],
-    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
-    "imagem": "./img/projeto7.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
-    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
-    "urlDemo": "",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-09T20:45:37Z",
-    "atualizadoEm": "2026-12-13T17:06:06Z"
+    "ultimoCommitEm": "2026-12-13T19:16:23Z",
+    "atualizadoEm": "2026-12-13T19:16:49Z"
   },
   {
     "id": 1436977584,
@@ -85,10 +85,10 @@
     "imagem": "./img/projeto10.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/agente-ia",
     "urlGithub": "https://github.com/AliceSilva2012/agente-ia",
-    "urlDemo": "",
+    "urlDemo": "https://jarvis-agent-vert.vercel.app",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-07T19:34:40Z",
-    "atualizadoEm": "2026-12-13T17:05:31Z"
+    "ultimoCommitEm": "2026-12-13T19:03:59Z",
+    "atualizadoEm": "2026-12-13T19:03:32Z"
   },
   {
     "id": 1370333107,
