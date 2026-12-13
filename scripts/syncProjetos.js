@@ -16,7 +16,8 @@ const CAPAS_LOCAIS = {
   deliveryhub: './img/projeto4.png',
   selibi: './img/projeto6.png',
   ominitrix: './img/projeto9.png',
-  'trainer-wiki': './img/projeto11.png'
+  'trainer-wiki': './img/projeto11.png',
+  nexsteam: './img/projeto12.png'
 };
 
 const PERFIS_PROJETOS = {
