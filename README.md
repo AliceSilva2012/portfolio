@@ -10,7 +10,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Bot](https://img.shields.io/badge/GitHub_Bot-24292F?style=for-the-badge&logo=github&logoColor=white)
 
-Portfólio pessoal desenvolvido para apresentar meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub**.
+---
+
+## 🔗 Sobre o projeto
+
+Meu portfólio pessoal desenvolvido para apresentar um pouco de quem sou, minha jornada, minhas estatísticas e meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub**.
 
 ---
 
