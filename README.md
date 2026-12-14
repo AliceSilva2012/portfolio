@@ -23,7 +23,6 @@ Meu portfólio pessoal desenvolvido para apresentar um pouco de quem sou, minha 
 - **Sincronização Automática via GitHub Actions:** Um workflow agendado (`scripts/syncProjetos.js`) consulta diariamente os repositórios públicos marcados com o tópico `portfolio`, extrai metadados e descrições oficiais do GitHub e gera o arquivo estático `data/projetos.json`.
 - **Catálogo Dinâmico com Filtros e Busca Inteligente:**
   - Filtragem instantânea por categoria (**Todos**, **Full-Stack & IA**, **Back-End & CI/CD** e **Front-End**).
-  - Busca por palavra inteira com Expressões Regulares (evitando falsos positivos como encontrar `"api"` dentro de `"cardápio"`).
   - Ordenação por **Mais recentes**, **Mais estrelados** ou **Ordem alfabética**.
 - **Modais de Detalhes Padronizados:** Ao clicar em qualquer card ou em **Ver Detalhes**, um modal exibe a ficha técnica completa do projeto (problema que resolve, funcionalidades principais, público-alvo, tecnologias utilizadas e links para demo e código-fonte).
 - **Terminal Interativo (`AliceOS`):** Console funcional embutido na página com comandos reais (`help`, `sobre`, `skills`, `projetos`, `github`, `clear`) e dezenas de *easter eggs* escondidos (`ps2`, `jarvis`, `matrix`, `zelda`, `pokemon`, `tony stark`, entre outros).
