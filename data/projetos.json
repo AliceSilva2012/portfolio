@@ -25,39 +25,8 @@
     "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
     "urlDemo": "https://conversacomterminal.vercel.app",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-13T19:31:10Z",
+    "ultimoCommitEm": "2026-12-14T17:34:29Z",
     "atualizadoEm": "2026-12-13T19:31:26Z"
-  },
-  {
-    "id": 1495216273,
-    "repositorio": "nexsteam",
-    "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
-    "categoria": "fullstack",
-    "etiqueta": "Full-Stack & APIs",
-    "resumoCurto": "Catálogo full-stack de filmes, séries e animes desenvolvido com Node.js e Express, integrando buscas em paralelo na Wikipedia REST API e TVMaze API, persistência de favoritos em JSON e modal interativo com trailers do YouTube.",
-    "problema": "Centraliza filmes, séries e animes em uma vitrine única com busca rápida, trailers e lista de favoritos persistente.",
-    "pontosChave": [
-      "Consultas paralelas com Promise.all nas APIs da Wikipedia e TVMaze com cache em memória",
-      "Persistência de favoritos em arquivo JSON via rotas REST (GET, POST, DELETE)",
-      "Modal de detalhes com player de trailers do YouTube e tradução sob demanda"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Node.js",
-      "Express.js",
-      "Wikipedia API",
-      "TVMaze API"
-    ],
-    "paraQuemE": "Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming.",
-    "imagem": "./img/projeto12.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
-    "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
-    "urlDemo": "https://nexsteam.vercel.app/",
-    "estrelas": 0,
-    "ultimoCommitEm": "2026-12-13T19:16:23Z",
-    "atualizadoEm": "2026-12-13T19:16:49Z"
   },
   {
     "id": 1436977584,
@@ -87,8 +56,39 @@
     "urlGithub": "https://github.com/AliceSilva2012/agente-ia",
     "urlDemo": "https://jarvis-agent-vert.vercel.app",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-13T19:03:59Z",
+    "ultimoCommitEm": "2026-12-14T16:24:13Z",
     "atualizadoEm": "2026-12-13T19:03:32Z"
+  },
+  {
+    "id": 1495216273,
+    "repositorio": "nexsteam",
+    "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & APIs",
+    "resumoCurto": "Catálogo full-stack de filmes, séries e animes desenvolvido com Node.js e Express, integrando buscas em paralelo na Wikipedia REST API e TVMaze API, persistência de favoritos em JSON e modal interativo com trailers do YouTube.",
+    "problema": "Centraliza filmes, séries e animes em uma vitrine única com busca rápida, trailers e lista de favoritos persistente.",
+    "pontosChave": [
+      "Consultas paralelas com Promise.all nas APIs da Wikipedia e TVMaze com cache em memória",
+      "Persistência de favoritos em arquivo JSON via rotas REST (GET, POST, DELETE)",
+      "Modal de detalhes com player de trailers do YouTube e tradução sob demanda"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Wikipedia API",
+      "TVMaze API"
+    ],
+    "paraQuemE": "Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming.",
+    "imagem": "./img/projeto12.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
+    "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
+    "urlDemo": "https://nexsteam.vercel.app/",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-12-14T15:58:35Z",
+    "atualizadoEm": "2026-12-13T19:16:49Z"
   },
   {
     "id": 1370333107,
