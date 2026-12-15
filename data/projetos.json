@@ -1,34 +1,5 @@
 [
   {
-    "id": 1430191873,
-    "repositorio": "teste_node-js",
-    "titulo": "Conversa com Terminal",
-    "categoria": "fullstack",
-    "etiqueta": "Full-Stack & Node.js",
-    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
-    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
-    "pontosChave": [
-      "Arquitetura cliente-servidor com Express.js",
-      "Comandos dinâmicos e respostas em tempo real",
-      "Interface estilizada de linha de comando no navegador"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Node.js",
-      "Express.js"
-    ],
-    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
-    "imagem": "./img/projeto7.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
-    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
-    "urlDemo": "https://conversacomterminal.vercel.app",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-14T17:34:29Z",
-    "atualizadoEm": "2026-12-13T19:31:26Z"
-  },
-  {
     "id": 1436977584,
     "repositorio": "agente-ia",
     "titulo": "J.A.R.V.I.S. – Assistente Virtual IA",
@@ -56,7 +27,7 @@
     "urlGithub": "https://github.com/AliceSilva2012/agente-ia",
     "urlDemo": "https://jarvis-agent-vert.vercel.app",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-14T16:24:13Z",
+    "ultimoCommitEm": "2026-12-15T17:43:37Z",
     "atualizadoEm": "2026-12-13T19:03:32Z"
   },
   {
@@ -86,9 +57,38 @@
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
     "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
     "urlDemo": "https://nexsteam.vercel.app/",
-    "estrelas": 0,
-    "ultimoCommitEm": "2026-12-14T15:58:35Z",
-    "atualizadoEm": "2026-12-13T19:16:49Z"
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-15T17:01:18Z",
+    "atualizadoEm": "2026-12-15T02:18:07Z"
+  },
+  {
+    "id": 1430191873,
+    "repositorio": "teste_node-js",
+    "titulo": "Conversa com Terminal",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & Node.js",
+    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
+    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
+    "pontosChave": [
+      "Arquitetura cliente-servidor com Express.js",
+      "Comandos dinâmicos e respostas em tempo real",
+      "Interface estilizada de linha de comando no navegador"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js"
+    ],
+    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
+    "imagem": "./img/projeto7.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
+    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
+    "urlDemo": "https://conversacomterminal.vercel.app",
+    "estrelas": 2,
+    "ultimoCommitEm": "2026-12-14T19:30:40Z",
+    "atualizadoEm": "2026-12-14T19:39:33Z"
   },
   {
     "id": 1370333107,
@@ -143,9 +143,9 @@
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
     "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
     "urlDemo": "https://alicesilva2012.github.io/previsao_tempo/",
-    "estrelas": 1,
+    "estrelas": 0,
     "ultimoCommitEm": "2026-11-24T18:43:34Z",
-    "atualizadoEm": "2026-12-13T17:07:01Z"
+    "atualizadoEm": "2026-12-15T17:53:40Z"
   },
   {
     "id": 1465700829,
