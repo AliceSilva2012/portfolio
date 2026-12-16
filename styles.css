@@ -907,3 +907,25 @@
     display: inline-flex;
     align-items: center;
 }
+
+.revelar {
+    opacity: 0;
+    transform: translateY(70px) scale(0.92);
+    transition:
+        opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.revelar.visivel {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .revelar {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

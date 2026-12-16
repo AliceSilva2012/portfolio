@@ -375,3 +375,46 @@ document.addEventListener('keydown', evento => {
         fecharModalProjeto();
     }
 });
+
+function iniciarAnimacaoScroll() { //ANIMACIOOOOOOOOOOOOOOOONEEEEE
+    const observador = new IntersectionObserver((entradas, obs) => {
+        entradas.forEach(entrada => {
+            if (entrada.isIntersecting) {
+                entrada.target.classList.add('visivel');
+                obs.unobserve(entrada.target);
+            }
+        });
+    }, {
+        threshold: 0.22,
+        rootMargin: '0px 0px -60px 0px'
+    });
+
+    const observarElementos = () => {
+        const alvos = document.querySelectorAll(
+            'section h2, .sobre-caixa, .projetos-card, .tecnologias-card, .habilidades-card, .terminal-container, .contatos-card, .estatisticas-container'
+        );
+        alvos.forEach((el, indice) => {
+            if (!el.classList.contains('revelar')) {
+                el.classList.add('revelar');
+                if (
+                    el.classList.contains('projetos-card') ||
+                    el.classList.contains('tecnologias-card') ||
+                    el.classList.contains('habilidades-card')
+                ) {
+                    el.style.transitionDelay = `${(indice % 4) * 130}ms`;
+                }
+                observador.observe(el);
+            }
+        });
+    };
+
+    observarElementos();
+
+    const listaProjetos = document.getElementById('lista-projetos');
+    if (listaProjetos) {
+        const mutacao = new MutationObserver(observarElementos);
+        mutacao.observe(listaProjetos, { childList: true });
+    }
+}
+
+iniciarAnimacaoScroll();
