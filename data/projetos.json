@@ -1,32 +1,34 @@
 [
   {
-    "id": 1430191873,
-    "repositorio": "teste_node-js",
-    "titulo": "Conversa com Terminal",
+    "id": 1436977584,
+    "repositorio": "agente-ia",
+    "titulo": "J.A.R.V.I.S. – Assistente Virtual IA",
     "categoria": "fullstack",
-    "etiqueta": "Full-Stack & Node.js",
-    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
-    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
+    "etiqueta": "Full-Stack & IA",
+    "resumoCurto": "Assistente virtual de voz inspirado no J.A.R.V.I.S., com interface visual de Reator Arc, reconhecimento e síntese de fala via Web Speech API e back-end Node.js/Express integrado à API da Groq.",
+    "problema": "Facilita a interação por voz com modelos de linguagem em tempo real diretamente no navegador.",
     "pontosChave": [
-      "Arquitetura cliente-servidor com Express.js",
-      "Comandos dinâmicos e respostas em tempo real",
-      "Interface estilizada de linha de comando no navegador"
+      "Interface visual interativa inspirada no Reator Arc",
+      "Reconhecimento e síntese de voz com Web Speech API",
+      "Back-end Node.js/Express integrado a APIs de IA"
     ],
     "tecnologias": [
       "HTML5",
       "CSS3",
       "JavaScript",
       "Node.js",
-      "Express.js"
+      "Express.js",
+      "Groq API",
+      "Web Speech API"
     ],
-    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
-    "imagem": "./img/projeto7.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
-    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
-    "urlDemo": "https://conversacomterminal.vercel.app",
+    "paraQuemE": "Desenvolvedores e entusiastas que querem testar assistentes de voz com IA.",
+    "imagem": "./img/projeto10.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/agente-ia",
+    "urlGithub": "https://github.com/AliceSilva2012/agente-ia",
+    "urlDemo": "https://jarvis-agent-vert.vercel.app",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-13T19:31:10Z",
-    "atualizadoEm": "2026-12-13T19:31:26Z"
+    "ultimoCommitEm": "2026-12-15T17:43:37Z",
+    "atualizadoEm": "2026-12-13T19:03:32Z"
   },
   {
     "id": 1495216273,
@@ -55,40 +57,38 @@
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
     "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
     "urlDemo": "https://nexsteam.vercel.app/",
-    "estrelas": 0,
-    "ultimoCommitEm": "2026-12-13T19:16:23Z",
-    "atualizadoEm": "2026-12-13T19:16:49Z"
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-15T17:01:18Z",
+    "atualizadoEm": "2026-12-15T02:18:07Z"
   },
   {
-    "id": 1436977584,
-    "repositorio": "agente-ia",
-    "titulo": "J.A.R.V.I.S. – Assistente Virtual IA",
+    "id": 1430191873,
+    "repositorio": "teste_node-js",
+    "titulo": "Conversa com Terminal",
     "categoria": "fullstack",
-    "etiqueta": "Full-Stack & IA",
-    "resumoCurto": "Assistente virtual de voz inspirado no J.A.R.V.I.S., com interface visual de Reator Arc, reconhecimento e síntese de fala via Web Speech API e back-end Node.js/Express integrado à API da Groq.",
-    "problema": "Facilita a interação por voz com modelos de linguagem em tempo real diretamente no navegador.",
+    "etiqueta": "Full-Stack & Node.js",
+    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
+    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
     "pontosChave": [
-      "Interface visual interativa inspirada no Reator Arc",
-      "Reconhecimento e síntese de voz com Web Speech API",
-      "Back-end Node.js/Express integrado a APIs de IA"
+      "Arquitetura cliente-servidor com Express.js",
+      "Comandos dinâmicos e respostas em tempo real",
+      "Interface estilizada de linha de comando no navegador"
     ],
     "tecnologias": [
       "HTML5",
       "CSS3",
       "JavaScript",
       "Node.js",
-      "Express.js",
-      "Groq API",
-      "Web Speech API"
+      "Express.js"
     ],
-    "paraQuemE": "Desenvolvedores e entusiastas que querem testar assistentes de voz com IA.",
-    "imagem": "./img/projeto10.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/agente-ia",
-    "urlGithub": "https://github.com/AliceSilva2012/agente-ia",
-    "urlDemo": "https://jarvis-agent-vert.vercel.app",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-13T19:03:59Z",
-    "atualizadoEm": "2026-12-13T19:03:32Z"
+    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
+    "imagem": "./img/projeto7.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
+    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
+    "urlDemo": "https://conversacomterminal.vercel.app",
+    "estrelas": 2,
+    "ultimoCommitEm": "2026-12-14T19:30:40Z",
+    "atualizadoEm": "2026-12-14T19:39:33Z"
   },
   {
     "id": 1370333107,
@@ -143,9 +143,9 @@
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
     "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
     "urlDemo": "https://alicesilva2012.github.io/previsao_tempo/",
-    "estrelas": 1,
+    "estrelas": 0,
     "ultimoCommitEm": "2026-11-24T18:43:34Z",
-    "atualizadoEm": "2026-12-13T17:07:01Z"
+    "atualizadoEm": "2026-12-15T17:53:40Z"
   },
   {
     "id": 1465700829,
