@@ -15,7 +15,7 @@
 
 ## ⚙️ Sobre o projeto
 
-Meu portfólio pessoal desenvolvido para apresentar um pouco de quem sou, minha jornada, minhas estatísticas e meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub**.
+Meu portfólio pessoal desenvolvido para apresentar um pouco de quem sou, minha jornada, minhas estatísticas e meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub** (bot).
 
 ---
 
