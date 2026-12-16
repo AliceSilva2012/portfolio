@@ -63,7 +63,7 @@ flowchart LR
 
 ## 🌎 Teste meu projeto no seu navegador!
 
-- **🔗 Portfólio Interativo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://portfolio-7xn07asuw-alice-aa95.vercel.app/)
+- **🔗 Portfólio Interativo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://portfolio-web-neon-one.vercel.app/)
 
 ---
 
