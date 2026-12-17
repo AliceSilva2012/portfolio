@@ -51,15 +51,10 @@ flowchart LR
 | **NexSteam** | Full-Stack & APIs | Catálogo full-stack de filmes, séries e animes com buscas paralelas, trailers e persistência de favoritos em JSON. | HTML5, CSS3, JavaScript, Node.js, Express.js, Wikipedia API, TVMaze API | [Repositório](https://github.com/AliceSilva2012/nexsteam) |
 | **J.A.R.V.I.S.** | Full-Stack & IA | Assistente virtual de voz com interface Reator Arc, Web Speech API e back-end integrado à Groq API. | HTML5, CSS3, JavaScript, Node.js, Express.js, Groq API, Web Speech API | [Repositório](https://github.com/AliceSilva2012/agente-ia) |
 | **Conversa com Terminal** | Full-Stack & Node.js | Terminal web interativo com arquitetura cliente-servidor simulando uma linha de comando no navegador. | HTML5, CSS3, JavaScript, Node.js, Express.js | [Repositório](https://github.com/AliceSilva2012/teste_node-js) |
-| **Previsão do Tempo Inteligente** | Front-End & IA | Consulta climática em tempo real combinada com sugestões personalizadas de vestuário via IA. | HTML5, CSS3, JavaScript, API Clima, Groq API | [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
+| **Previsão do Tempo** | Front-End & IA | Consulta climática em tempo real combinada com sugestões personalizadas de vestuário via IA. | HTML5, CSS3, JavaScript, API Clima, Groq API | [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
 | **Spotify Web Clone** | Front-End & API | Player web responsivo inspirado no Spotify com busca de artistas e prévias de 30s via API do iTunes. | HTML5, CSS3, JavaScript, iTunes API | [Repositório](https://github.com/AliceSilva2012/spotify) |
 | **Pokédex Web** | Front-End & API | Enciclopédia interativa de Pokémon consumindo sprites, numeração e tipos elementais da PokéAPI. | HTML5, CSS3, JavaScript, PokéAPI | [Repositório](https://github.com/AliceSilva2012/pokedex) |
-| **PixelHub** | Front-End & UI | Vitrine web interativa com identidade visual gamer e retrô para jogos e experiências clássicas. | HTML5, CSS3, JavaScript | [Repositório](https://github.com/AliceSilva2012/pixelhub) |
-| **SenseFire** | Front-End & S.T.E.A.M. | Plataforma web dedicada ao monitoramento ambiental e alerta precoce contra incêndios florestais. | HTML5, CSS3, JavaScript, IoT / Sensores | [Repositório](https://github.com/AliceSilva2012/projetoSTEAM) |
-| **DeliveryHub** | Front-End & E-commerce | Site responsivo de delivery de hambúrgueres artesanais com cardápio categorizado e pedidos via WhatsApp. | HTML5, CSS3, JavaScript | [Repositório](https://github.com/AliceSilva2012/deliveryhub) |
-| **Blog Literário Selibi** | Front-End & Conteúdo | Blog literário responsivo focado em leitura confortável, resenhas e recomendações de livros. | HTML5, CSS3, JavaScript | [Repositório](https://github.com/AliceSilva2012/selibi) |
-| **Omnitrix Web Interativo** | Front-End & Animações | Simulador web interativo inspirado no Omnitrix com animações CSS3 e manipulação de eventos e áudio. | HTML5, CSS3, JavaScript | [Repositório](https://github.com/AliceSilva2012/ominitrix) |
-| **Trainer Wiki** | Front-End & Catálogo | Catálogo web temático inspirado em dispositivos portáteis reunindo perfis e equipes de treinadores. | HTML5, CSS3, JavaScript | [Repositório](https://github.com/AliceSilva2012/trainer-wiki) |
+| **Blog Literário Selibi** | Front-End & Conteúdo | Blog literário responsivo focado em leitura confortável, Thalita Rebouças e recomendações de livros. | HTML5, CSS3 | [Repositório](https://github.com/AliceSilva2012/selibi) |
 
 ---
 
