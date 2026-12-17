@@ -116,6 +116,8 @@ portfolio/
 
 ---
 
-## 👩‍💻 Contribuidora
+<div align="center">
+  <h3>Desenvolvido por **Alice Silva Pereira** 🚀</h3>
+  <p>Gostou? Dá uma estrela no repositório!<br>[Ou explore meus repositórios.]()</p>
 
-Desenvolvido por **Alice Silva Pereira** 🚀🚀🚀
+
