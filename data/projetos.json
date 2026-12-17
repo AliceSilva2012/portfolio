@@ -1,5 +1,33 @@
 [
   {
+    "id": 1370333107,
+    "repositorio": "spotify",
+    "titulo": "Spotify Web Clone",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & API",
+    "resumoCurto": "Recriação interativa do Spotify Web desenvolvida com HTML5, CSS3 e JavaScript Vanilla, integrando a iTunes Search API para busca em tempo real, player nos cards com pause/retomada, biblioteca de playlists, músicas curtidas e perfil customizável salvo via localStorage.",
+    "problema": "Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.",
+    "pontosChave": [
+      "Busca em tempo real integrada à API pública do iTunes",
+      "Player funcional com reprodução de prévias de 30 segundos",
+      "Layout escuro inspirado na interface oficial do Spotify"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "iTunes API"
+    ],
+    "paraQuemE": "Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.",
+    "imagem": "./img/projeto8.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/spotify",
+    "urlGithub": "https://github.com/AliceSilva2012/spotify",
+    "urlDemo": "https://spotify-kappa-peach.vercel.app/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-17T01:34:42Z",
+    "atualizadoEm": "2026-12-16T21:33:20Z"
+  },
+  {
     "id": 1495216273,
     "repositorio": "nexsteam",
     "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
@@ -27,7 +55,7 @@
     "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
     "urlDemo": "https://nexsteam.vercel.app/",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-16T03:08:41Z",
+    "ultimoCommitEm": "2026-12-16T21:01:59Z",
     "atualizadoEm": "2026-12-15T02:18:07Z"
   },
   {
@@ -58,7 +86,7 @@
     "urlGithub": "https://github.com/AliceSilva2012/agente-ia",
     "urlDemo": "https://jarvis-agent-vert.vercel.app",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-15T17:43:37Z",
+    "ultimoCommitEm": "2026-12-16T15:04:04Z",
     "atualizadoEm": "2026-12-13T19:03:32Z"
   },
   {
@@ -89,34 +117,6 @@
     "estrelas": 2,
     "ultimoCommitEm": "2026-12-14T19:30:40Z",
     "atualizadoEm": "2026-12-14T19:39:33Z"
-  },
-  {
-    "id": 1370333107,
-    "repositorio": "spotify",
-    "titulo": "Spotify Web Clone",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & API",
-    "resumoCurto": "Player web responsivo inspirado no Spotify, desenvolvido em HTML5, CSS3 e JavaScript, com busca de artistas em tempo real e prévias de músicas via API do iTunes.",
-    "problema": "Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.",
-    "pontosChave": [
-      "Busca em tempo real integrada à API pública do iTunes",
-      "Player funcional com reprodução de prévias de 30 segundos",
-      "Layout escuro inspirado na interface oficial do Spotify"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "iTunes API"
-    ],
-    "paraQuemE": "Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.",
-    "imagem": "./img/projeto8.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/spotify",
-    "urlGithub": "https://github.com/AliceSilva2012/spotify",
-    "urlDemo": "https://alicesilva2012.github.io/spotify/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-06T17:30:53Z",
-    "atualizadoEm": "2026-12-13T17:08:07Z"
   },
   {
     "id": 1389780917,
