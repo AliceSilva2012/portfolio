@@ -118,6 +118,6 @@ portfolio/
 
 <div align="center">
   <p>Desenvolvido por <b>Alice Silva Pereira</b> 🚀</p>
-  <p>Gostou? Dá uma estrela no repositório!<br>[Ou explore meus repositórios.]()</p>
+  <p>Gostou? Dá uma estrela no repositório!<br>[Ou explore meus repositórios.](https://github.com/repos?q=owner%3A%40AliceSilva2012)</p>
 
 
