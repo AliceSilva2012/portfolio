@@ -15,7 +15,7 @@
 
 ## ⚙️ Sobre o projeto
 
-Esse é o meu portfólio pessoal desenvolvido para apresentar um pouco sobre mim, minha jornada, minhas estatísticas e meus projetos de forma interativa, nele eu consegui unir aquela estética retrô nostalgica inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub** (juntando tecnologia, automação e nostalgia em uma interface só).
+Esse é o meu portfólio pessoal, desenvolvido para apresentar um pouco sobre mim, minha jornada, minhas estatísticas e meus projetos de forma interativa. Nele, consegui unir aquela estética retrô nostálgica inspirada no PlayStation 2, um mini-terminal interativo (`AliceOS`) e um pipeline de sincronização automática com a API do GitHub (juntando tecnologia, automação e nostalgia em uma interface só).
 
 ---
 
@@ -44,9 +44,9 @@ flowchart LR
 
 ---
 
-## 🚀 Projetos em Destaque
+## 💻 Projetos em Destaque
 
-| Projeto | Categoria | Descrição | Tecnologias | Links |
+| Projeto | Categoria | Descrição | Tecnologias | Código |
 | :--- | :--- | :--- | :--- | :--- |
 | **NexSteam** | Full-Stack & APIs | Catálogo full-stack de filmes, séries e animes com buscas paralelas, trailers e persistência de favoritos em JSON. | HTML5, CSS3, JavaScript, Node.js, Express.js, Wikipedia API, TVMaze API | [Repositório](https://github.com/AliceSilva2012/nexsteam) |
 | **J.A.R.V.I.S.** | Full-Stack & IA | Assistente virtual de voz com interface Reator Arc, Web Speech API e back-end integrado à Groq API. | HTML5, CSS3, JavaScript, Node.js, Express.js, Groq API, Web Speech API | [Repositório](https://github.com/AliceSilva2012/agente-ia) |
@@ -116,6 +116,8 @@ portfolio/
 
 <div align="center">
   <p>Desenvolvido por <b>Alice Silva Pereira</b> 🚀</p>
-  <p>Gostou? Dá uma estrela no repositório! (quero pegar conquistas)<br>Ou explore meus outros repositórios.</p>
+  <p>Gostou? Dá uma estrela no repositório! (quero pegar conquistas)<br>
+    <a href="[https://github.com/AliceSilva2012?tab=repositories](https://github.com/AliceSilva2012?tab=repositories)">Ou explore meus outros repositórios.</a>
+  </p>
 </div>
 
