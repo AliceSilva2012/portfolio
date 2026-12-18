@@ -74,7 +74,7 @@ flowchart LR
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/AliceSilva2012/portfolio.git](https://github.com/AliceSilva2012/portfolio.git)
+   git clone https://github.com/AliceSilva2012/portfolio.git
    ```
 
 2. **Acesse a pasta do projeto:**
