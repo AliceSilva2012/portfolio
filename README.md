@@ -56,7 +56,7 @@ flowchart LR
 | `clear` | Limpa a tela do terminal |
 
 > [!TIP]
-> Existem vários *easter eggs* escondidos no terminal (tente digitar `ps2`, `matrix`, `jarvis`, `zelda`, `pokemon` ou `tony stark`). 👀
+> Existem vários *easter eggs* escondidos no terminal (tente digitar `ps2`, `matrix`, `jarvis`, `zelda`, `pokemon` ou `tony stark`). 👀👀
 
 ---
 
