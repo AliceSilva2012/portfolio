@@ -55,7 +55,8 @@ flowchart LR
 | `github` | Exibe o link direto para o meu perfil |
 | `clear` | Limpa a tela do terminal |
 
-> Dica: existem vários *easter eggs* escondidos (como `ps2`, `matrix`, `jarvis`, entre outros). 👀
+> [!TIP]
+> Existem vários *easter eggs* escondidos no terminal (tente digitar `ps2`, `matrix`, `jarvis`, `zelda`, `pokemon` ou `tony stark`). 👀
 
 ---
 
