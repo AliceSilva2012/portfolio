@@ -114,10 +114,8 @@ portfolio/
 └── README.md
 ```
 
----
-
 <div align="center">
   <p>Desenvolvido por <b>Alice Silva Pereira</b> 🚀</p>
   <p>Gostou? Dá uma estrela no repositório!<br>Ou explore meus outros repositórios.</p>
-
+</div>
 
