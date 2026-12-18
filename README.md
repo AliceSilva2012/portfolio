@@ -1,6 +1,6 @@
 # 💻 Portfólio Interativo — Alice Silva Pereira
 
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/3ef647c9-d4c6-429e-a77d-c9faa76211df" />
+<img width="1440" height="900" alt="Preview do Portfólio Interativo" src="https://github.com/user-attachments/assets/3ef647c9-d4c6-429e-a77d-c9faa76211df" />
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -52,7 +52,7 @@ flowchart LR
 | `sobre` | Mostra um resumo sobre mim e minha trajetória |
 | `skills` | Exibe as tecnologias que eu mais uso |
 | `projetos` | Resume os principais projetos do catálogo |
-| `github` | Exibe o link direto para o meu perfil do Github |
+| `github` | Exibe o link direto para o meu perfil do GitHub |
 | `clear` | Limpa a tela do terminal |
 
 > [!TIP]
@@ -128,7 +128,7 @@ portfolio/
 <div align="center">
   <p>Desenvolvido por <b>Alice Silva Pereira</b> 🚀</p>
   <p>Gostou? Dá uma estrela no repositório! (⭐️ quero pegar conquistas)<br>
-    <a href="[https://github.com/AliceSilva2012?tab=repositories](https://github.com/AliceSilva2012?tab=repositories)">Ou explore meus outros repositórios.</a>
+    <a href="https://github.com/AliceSilva2012?tab=repositories">Ou explore meus outros repositórios.</a>
   </p>
 </div>
 
