@@ -1,6 +1,6 @@
 # 💻 Portfólio Interativo — Alice Silva Pereira
 
-<img width="1440" height="900" alt="Preview do Portfólio Interativo" src="https://github.com/user-attachments/assets/0c3e2613-0b72-4a77-90d2-0c2840d5998e" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/3ef647c9-d4c6-429e-a77d-c9faa76211df" />
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
