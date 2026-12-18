@@ -52,7 +52,7 @@ flowchart LR
 | `sobre` | Mostra um resumo sobre mim e minha trajetória |
 | `skills` | Exibe as tecnologias que eu mais uso |
 | `projetos` | Resume os principais projetos do catálogo |
-| `github` | Exibe o link direto para o meu perfil |
+| `github` | Exibe o link direto para o meu perfil do Github |
 | `clear` | Limpa a tela do terminal |
 
 > [!TIP]
