@@ -15,13 +15,13 @@
 
 ## ⚙️ Sobre o projeto
 
-Meu portfólio pessoal desenvolvido para apresentar um pouco de quem sou, minha jornada, minhas estatísticas e meus projetos Full-Stack, Front-End e automações de forma interativa, unindo estética retrô inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub** (bot).
+Esse é o meu portfólio pessoal desenvolvido para apresentar um pouco sobre mim, minha jornada, minhas estatísticas e meus projetos de forma interativa, nele eu consegui unir aquela estética retrô nostalgica inspirada no **PlayStation 2**, um **mini-terminal interativo (`AliceOS`)** e um pipeline de **sincronização automática com a API do GitHub** (juntando tecnologia, automação e nostalgia em uma interface só).
 
 ---
 
 ## ✨ Funcionalidades Principais
 
-- **Sincronização Automática via GitHub Actions:** Um workflow agendado (`scripts/syncProjetos.js`) consulta diariamente os repositórios públicos marcados com o tópico `portfolio`, extrai metadados e descrições oficiais do GitHub e gera o arquivo estático `data/projetos.json`.
+- **Sincronização Automática via GitHub Actions:** Um workflow agendado (`scripts/syncProjetos.js`) consulta diariamente os repositórios públicos marcados com a tag `portfolio`, extrai metadados e descrições oficiais do GitHub e gera o arquivo estático `data/projetos.json`.
 - **Catálogo Dinâmico com Filtros e Busca Inteligente:**
   - Filtragem instantânea por categoria (**Todos**, **Full-Stack & IA**, **Back-End & CI/CD** e **Front-End**).
   - Busca por palavra inteira com Expressões Regulares (evitando falsos positivos como encontrar `"api"` dentro de `"cardápio"`).
@@ -116,6 +116,6 @@ portfolio/
 
 <div align="center">
   <p>Desenvolvido por <b>Alice Silva Pereira</b> 🚀</p>
-  <p>Gostou? Dá uma estrela no repositório!<br>Ou explore meus outros repositórios.</p>
+  <p>Gostou? Dá uma estrela no repositório! (quero pegar conquistas)<br>Ou explore meus outros repositórios.</p>
 </div>
 
