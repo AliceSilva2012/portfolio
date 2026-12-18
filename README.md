@@ -44,17 +44,27 @@ flowchart LR
 
 ---
 
-## 💻 Projetos em Destaque
+## 💻 Comandos do `AliceOS`
 
-| Projeto | Categoria | Descrição | Tecnologias | Código |
-| :--- | :--- | :--- | :--- | :--- |
-| **NexSteam** | Full-Stack & APIs | Catálogo full-stack de filmes, séries e animes com buscas paralelas, trailers e persistência de favoritos em JSON. | HTML5, CSS3, JavaScript, Node.js, Express.js, Wikipedia API, TVMaze API | [Repositório](https://github.com/AliceSilva2012/nexsteam) |
-| **J.A.R.V.I.S.** | Full-Stack & IA | Assistente virtual de voz com interface Reator Arc, Web Speech API e back-end integrado à Groq API. | HTML5, CSS3, JavaScript, Node.js, Express.js, Groq API, Web Speech API | [Repositório](https://github.com/AliceSilva2012/agente-ia) |
-| **Conversa com Terminal** | Full-Stack & Node.js | Terminal web interativo com arquitetura cliente-servidor simulando uma linha de comando no navegador. | HTML5, CSS3, JavaScript, Node.js, Express.js | [Repositório](https://github.com/AliceSilva2012/teste_node-js) |
-| **Previsão do Tempo** | Front-End & IA | Consulta climática em tempo real combinada com sugestões personalizadas de vestuário via IA. | HTML5, CSS3, JavaScript, API Clima, Groq API | [Repositório](https://github.com/AliceSilva2012/previsao_tempo) |
-| **Spotify Web Clone** | Front-End & API | Player web responsivo inspirado no Spotify com busca de artistas e prévias de 30s via API do iTunes. | HTML5, CSS3, JavaScript, iTunes API | [Repositório](https://github.com/AliceSilva2012/spotify) |
-| **Pokédex Web** | Front-End & API | Enciclopédia interativa de Pokémon consumindo sprites, numeração e tipos elementais da PokéAPI. | HTML5, CSS3, JavaScript, PokéAPI | [Repositório](https://github.com/AliceSilva2012/pokedex) |
-| **Blog Literário Selibi** | Front-End & Conteúdo | Blog literário responsivo focado em leitura confortável, Thalita Rebouças e recomendações de livros. | HTML5, CSS3 | [Repositório](https://github.com/AliceSilva2012/selibi) |
+| Comando | O que faz |
+| :--- | :--- |
+| `help` | Lista os comandos disponíveis no terminal |
+| `sobre` | Mostra um resumo sobre mim e minha trajetória |
+| `skills` | Exibe as tecnologias que eu mais uso |
+| `projetos` | Resume os principais projetos do catálogo |
+| `github` | Exibe o link direto para o meu perfil |
+| `clear` | Limpa a tela do terminal |
+
+> Dica: existem vários *easter eggs* escondidos (como `ps2`, `matrix`, `jarvis`, entre outros). 👀
+
+---
+
+## 📊 Como um novo projeto entra no portfólio?
+
+1. O repositório é criado no GitHub com o tópico `portfolio`.
+2. Diariamente (ou sob demanda), o workflow do **GitHub Actions** executa `scripts/syncProjetos.js`.
+3. O script coleta os metadados oficiais via GitHub REST API, cruza com os perfis técnicos e atualiza o arquivo `data/projetos.json`.
+4. O front-end consome o JSON atualizado automaticamente e renderiza os cards, filtros e modais.
 
 ---
 
