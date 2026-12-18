@@ -70,7 +70,6 @@ flowchart LR
 ---
 
 ## 🌎 Teste meu projeto no seu navegador!
-E aí, dá uma olhada:
 
 - **🔗 Portfólio Interativo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://portfolio-web-neon-one.vercel.app/)
 
