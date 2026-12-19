@@ -41,6 +41,7 @@ const comandos = {
     "donkey kong": "🦍 'Não esquece do pokemon!'",
     "capitao america": "Eu posso fazer isso o dia todo.",
     thor: "Traga-me o Thanos!",
+    vingadores: "Já ouviu falar do Tony Stark? Ele é um cara legal, mas não se esqueça dos outros Vingadores! <br> Tente procurar mais easter eggs, tem muitos escondidos!",
     hulk: "Esse é o meu segredo, Capitão, tô sempre com raiva.",
     "homem aranha": "🕷️ 'Com grandes poderes vêm grandes responsabilidades.'",
     "viuva negra": "Eu não tinha nada, e aí eu consegui esse emprego, essa família. Mas nada dura para sempre.",
