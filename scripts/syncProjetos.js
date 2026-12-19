@@ -17,7 +17,8 @@ const CAPAS_LOCAIS = {
   selibi: './img/projeto6.png',
   ominitrix: './img/projeto9.png',
   'trainer-wiki': './img/projeto11.png',
-  nexsteam: './img/projeto12.png'
+    nexsteam: './img/projeto12.png',
+  'analisador-texto': './img/projeto13.png'
 };
 
 const PERFIS_PROJETOS = {
@@ -176,7 +177,20 @@ const PERFIS_PROJETOS = {
       'Modal de detalhes com player de trailers do YouTube e tradução sob demanda'
     ],
     paraQuemE: 'Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming.'
-  }
+  },
+    'analisador-texto': {
+    titulo: 'Analisador de Texto',
+    categoria: 'fullstack',
+    etiqueta: 'Full-Stack & Python',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'Python'],
+    problema: 'Integra Node.js e Python nativo para analisar textos colados no navegador e retornar estatísticas em tempo real.',
+    pontosChave: [
+      'Comunicação entre servidor Express e script Python via execFile e stdin',
+      'Contagem de linhas, palavras, caracteres, palavra mais longa e frequência de termos',
+      'Interface em tema escuro com cards dinâmicos e botão em linear-gradient'
+    ],
+    paraQuemE: 'Estudantes e desenvolvedores explorando a integração prática entre JavaScript e Python.'
+    }
 };
 
 function cabecalhosGithub() {
