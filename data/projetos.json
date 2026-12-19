@@ -2,20 +2,26 @@
   {
     "id": 1503691099,
     "repositorio": "analisador-texto",
-    "titulo": "analisador-texto",
-    "categoria": "frontend",
-    "etiqueta": "Front-End",
+    "titulo": "Analisador de Texto",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & Python",
     "resumoCurto": "Analisador de texto integrando Node.js (Express) e Python. Recebe textos pelo navegador e calcula em tempo real linhas, palavras, caracteres, palavra mais longa e frequência de termos sem dependências externas.",
-    "problema": "Aplicação prática de desenvolvimento web e lógica de programação.",
+    "problema": "Integra Node.js e Python nativo para analisar textos colados no navegador e retornar estatísticas em tempo real.",
     "pontosChave": [
-      "Interface responsiva e organizada",
-      "Código versionado e documentado no GitHub"
+      "Comunicação entre servidor Express e script Python via execFile e stdin",
+      "Contagem de linhas, palavras, caracteres, palavra mais longa e frequência de termos",
+      "Interface em tema escuro com cards dinâmicos e botão em linear-gradient"
     ],
     "tecnologias": [
-      "HTML"
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Python"
     ],
-    "paraQuemE": "Desenvolvedores, estudantes e recrutadores técnicos.",
-    "imagem": "https://opengraph.githubassets.com/1/AliceSilva2012/analisador-texto",
+    "paraQuemE": "Estudantes e desenvolvedores explorando a integração prática entre JavaScript e Python.",
+    "imagem": "./img/projeto13.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/analisador-texto",
     "urlGithub": "https://github.com/AliceSilva2012/analisador-texto",
     "urlDemo": "",
