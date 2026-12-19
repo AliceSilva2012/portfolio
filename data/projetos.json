@@ -1,5 +1,29 @@
 [
   {
+    "id": 1503691099,
+    "repositorio": "analisador-texto",
+    "titulo": "analisador-texto",
+    "categoria": "frontend",
+    "etiqueta": "Front-End",
+    "resumoCurto": "Analisador de texto integrando Node.js (Express) e Python. Recebe textos pelo navegador e calcula em tempo real linhas, palavras, caracteres, palavra mais longa e frequência de termos sem dependências externas.",
+    "problema": "Aplicação prática de desenvolvimento web e lógica de programação.",
+    "pontosChave": [
+      "Interface responsiva e organizada",
+      "Código versionado e documentado no GitHub"
+    ],
+    "tecnologias": [
+      "HTML"
+    ],
+    "paraQuemE": "Desenvolvedores, estudantes e recrutadores técnicos.",
+    "imagem": "https://opengraph.githubassets.com/1/AliceSilva2012/analisador-texto",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/analisador-texto",
+    "urlGithub": "https://github.com/AliceSilva2012/analisador-texto",
+    "urlDemo": "",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-12-19T21:20:00Z",
+    "atualizadoEm": "2026-12-19T21:34:19Z"
+  },
+  {
     "id": 1495216273,
     "repositorio": "nexsteam",
     "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
