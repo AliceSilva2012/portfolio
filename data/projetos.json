@@ -27,8 +27,35 @@
     "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
     "urlDemo": "https://nexsteam.vercel.app/",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-17T18:41:50Z",
+    "ultimoCommitEm": "2026-12-19T04:11:57Z",
     "atualizadoEm": "2026-12-15T02:18:07Z"
+  },
+  {
+    "id": 1382495799,
+    "repositorio": "selibi",
+    "titulo": "Blog Literário Selibi",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & Conteúdo",
+    "resumoCurto": "Blog literário responsivo focado em leitura confortável, resenhas e recomendações de livros, construído com HTML5 semântico e estilização moderna em CSS3.",
+    "problema": "Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.",
+    "pontosChave": [
+      "Tipografia e espaçamento pensados para leitura confortável",
+      "Organização clara de artigos e destaques literários",
+      "Interface leve construída com HTML5 e CSS3 semântico"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "paraQuemE": "Leitores e criadores de conteúdo literário na web.",
+    "imagem": "./img/projeto6.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/selibi",
+    "urlGithub": "https://github.com/AliceSilva2012/selibi",
+    "urlDemo": "https://alicesilva2012.github.io/selibi/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-18T21:13:43Z",
+    "atualizadoEm": "2026-12-19T03:57:57Z"
   },
   {
     "id": 1370333107,
@@ -310,32 +337,5 @@
     "estrelas": 0,
     "ultimoCommitEm": "2026-11-19T00:44:03Z",
     "atualizadoEm": "2026-12-13T17:13:25Z"
-  },
-  {
-    "id": 1382495799,
-    "repositorio": "selibi",
-    "titulo": "Blog Literário Selibi",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & Conteúdo",
-    "resumoCurto": "Blog literário responsivo focado em leitura confortável, resenhas e recomendações de livros, construído com HTML5 semântico e estilização moderna em CSS3.",
-    "problema": "Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.",
-    "pontosChave": [
-      "Tipografia e espaçamento pensados para leitura confortável",
-      "Organização clara de artigos e destaques literários",
-      "Interface leve construída com HTML5 e CSS3 semântico"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "paraQuemE": "Leitores e criadores de conteúdo literário na web.",
-    "imagem": "./img/projeto6.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/selibi",
-    "urlGithub": "https://github.com/AliceSilva2012/selibi",
-    "urlDemo": "https://alicesilva2012.github.io/selibi/",
-    "estrelas": 0,
-    "ultimoCommitEm": "2026-11-19T00:18:22Z",
-    "atualizadoEm": "2026-12-13T17:14:12Z"
   }
 ]
