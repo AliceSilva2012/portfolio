@@ -1,5 +1,33 @@
 [
   {
+    "id": 1370333107,
+    "repositorio": "spotify",
+    "titulo": "Spotify Web Clone",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & API",
+    "resumoCurto": "Recriação interativa do Spotify Web desenvolvida com HTML5, CSS3 e JavaScript Vanilla, integrando a iTunes Search API para busca em tempo real, player nos cards com pause/retomada, biblioteca de playlists, músicas curtidas e perfil customizável salvo via localStorage.",
+    "problema": "Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.",
+    "pontosChave": [
+      "Busca em tempo real integrada à API pública do iTunes",
+      "Player funcional com reprodução de prévias de 30 segundos",
+      "Layout escuro inspirado na interface oficial do Spotify"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "iTunes API"
+    ],
+    "paraQuemE": "Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.",
+    "imagem": "./img/projeto8.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/spotify",
+    "urlGithub": "https://github.com/AliceSilva2012/spotify",
+    "urlDemo": "https://spotify-kappa-peach.vercel.app/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-20T03:53:43Z",
+    "atualizadoEm": "2026-12-16T21:33:20Z"
+  },
+  {
     "id": 1503691099,
     "repositorio": "analisador-texto",
     "titulo": "Analisador de Texto",
@@ -24,10 +52,10 @@
     "imagem": "./img/projeto13.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/analisador-texto",
     "urlGithub": "https://github.com/AliceSilva2012/analisador-texto",
-    "urlDemo": "",
+    "urlDemo": "https://analisador-texto.vercel.app",
     "estrelas": 0,
-    "ultimoCommitEm": "2026-12-19T21:20:00Z",
-    "atualizadoEm": "2026-12-19T21:34:19Z"
+    "ultimoCommitEm": "2026-12-19T22:30:39Z",
+    "atualizadoEm": "2026-12-19T22:22:59Z"
   },
   {
     "id": 1495216273,
@@ -86,34 +114,6 @@
     "estrelas": 1,
     "ultimoCommitEm": "2026-12-18T21:13:43Z",
     "atualizadoEm": "2026-12-19T03:57:57Z"
-  },
-  {
-    "id": 1370333107,
-    "repositorio": "spotify",
-    "titulo": "Spotify Web Clone",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & API",
-    "resumoCurto": "Recriação interativa do Spotify Web desenvolvida com HTML5, CSS3 e JavaScript Vanilla, integrando a iTunes Search API para busca em tempo real, player nos cards com pause/retomada, biblioteca de playlists, músicas curtidas e perfil customizável salvo via localStorage.",
-    "problema": "Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.",
-    "pontosChave": [
-      "Busca em tempo real integrada à API pública do iTunes",
-      "Player funcional com reprodução de prévias de 30 segundos",
-      "Layout escuro inspirado na interface oficial do Spotify"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "iTunes API"
-    ],
-    "paraQuemE": "Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.",
-    "imagem": "./img/projeto8.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/spotify",
-    "urlGithub": "https://github.com/AliceSilva2012/spotify",
-    "urlDemo": "https://spotify-kappa-peach.vercel.app/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-17T01:34:42Z",
-    "atualizadoEm": "2026-12-16T21:33:20Z"
   },
   {
     "id": 1436977584,
