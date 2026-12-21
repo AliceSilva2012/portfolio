@@ -1,310 +1,33 @@
 [
   {
-    "id": 1389780917,
-    "repositorio": "previsao_tempo",
-    "titulo": "Previsão do Tempo Inteligente",
-    "categoria": "fullstack",
-    "etiqueta": "Front-End & IA",
-    "resumoCurto": "Aplicação web de consulta climática em tempo real que combina dados meteorológicos com sugestões personalizadas de vestuário geradas por Inteligência Artificial.",
-    "problema": "Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.",
+    "id": 1506198996,
+    "repositorio": "encurtador-links",
+    "titulo": "Encurtador de Links para Devs",
+    "categoria": "backend",
+    "etiqueta": "Back-End & API REST",
+    "resumoCurto": "API REST de encurtador de links para devs em Node.js e Express, com whitelist de domínios (GitHub, Vercel, Netlify, Render e Railway), alias personalizado, contador de cliques, persistência em JSON e CLI interativo.",
+    "problema": "Permite encurtar links de repositórios e deploys (GitHub, Vercel, Netlify, Render e Railway) com validação por whitelist e apelido personalizado.",
     "pontosChave": [
-      "Consulta de clima, temperatura e umidade em tempo real",
-      "Sugestões personalizadas de vestuário baseadas no clima",
-      "Interface responsiva com atualização instantânea"
+      "Rotas REST (GET, POST, DELETE) com suporte a alias opcional e redirecionamento HTTP",
+      "Validação de URLs por whitelist de domínios para devs e prevenção de duplicidade (HTTP 409)",
+      "Persistência local com contador de cliques em dados.json e utilitário CLI (cli.js) para terminal"
     ],
     "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "API Clima",
-      "Groq API"
-    ],
-    "paraQuemE": "Qualquer pessoa que deseja consultar o clima de forma prática antes de sair.",
-    "imagem": "./img/projeto5.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
-    "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
-    "urlDemo": "https://alicesilva2012.github.io/previsao_tempo/",
-    "estrelas": 0,
-    "ultimoCommitEm": "2026-12-21T03:11:26Z",
-    "atualizadoEm": "2026-12-15T17:53:40Z"
-  },
-  {
-    "id": 1465700829,
-    "repositorio": "trainer-wiki",
-    "titulo": "Trainer Wiki",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & Catálogo",
-    "resumoCurto": "Catálogo web temático inspirado em dispositivos portáteis que reúne perfis e equipes de treinadores Pokémon com navegação dinâmica em JavaScript.",
-    "problema": "Reúne informações e perfis de treinadores em uma enciclopédia local de fácil acesso.",
-    "pontosChave": [
-      "Interface temática inspirada em dispositivos portáteis",
-      "Exibição estruturada de perfis e equipes",
-      "Navegação rápida sem recarregamento de página"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "paraQuemE": "Fãs do universo Pokémon e visitantes explorando layouts criativos.",
-    "imagem": "./img/projeto11.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/trainer-wiki",
-    "urlGithub": "https://github.com/AliceSilva2012/trainer-wiki",
-    "urlDemo": "https://alicesilva2012.github.io/trainer-wiki/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T02:56:43Z",
-    "atualizadoEm": "2026-12-13T17:15:00Z"
-  },
-  {
-    "id": 1503691099,
-    "repositorio": "analisador-texto",
-    "titulo": "Analisador de Texto",
-    "categoria": "fullstack",
-    "etiqueta": "Full-Stack & Python",
-    "resumoCurto": "Analisador de texto integrando Node.js (Express) e Python. Recebe textos pelo navegador e calcula em tempo real linhas, palavras, caracteres, palavra mais longa e frequência de termos sem dependências externas.",
-    "problema": "Integra Node.js e Python nativo para analisar textos colados no navegador e retornar estatísticas em tempo real.",
-    "pontosChave": [
-      "Comunicação entre servidor Express e script Python via execFile e stdin",
-      "Contagem de linhas, palavras, caracteres, palavra mais longa e frequência de termos",
-      "Interface em tema escuro com cards dinâmicos e botão em linear-gradient"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
       "Node.js",
       "Express.js",
-      "Python"
+      "JavaScript",
+      "API REST",
+      "CLI",
+      "JSON"
     ],
-    "paraQuemE": "Estudantes e desenvolvedores explorando a integração prática entre JavaScript e Python.",
-    "imagem": "./img/projeto13.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/analisador-texto",
-    "urlGithub": "https://github.com/AliceSilva2012/analisador-texto",
-    "urlDemo": "https://analisador-texto.vercel.app",
+    "paraQuemE": "Desenvolvedores e recrutadores avaliando APIs RESTful, manipulação de arquivos com fs e ferramentas CLI em Node.js.",
+    "imagem": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
+    "urlGithub": "https://github.com/AliceSilva2012/encurtador-links",
+    "urlDemo": "",
     "estrelas": 0,
-    "ultimoCommitEm": "2026-12-21T02:55:38Z",
-    "atualizadoEm": "2026-12-21T02:55:50Z"
-  },
-  {
-    "id": 1346491870,
-    "repositorio": "projetoSTEAM",
-    "titulo": "SenseFire – Monitoramento Ambiental",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & S.T.E.A.M.",
-    "resumoCurto": "Plataforma web de um projeto S.T.E.A.M. dedicado ao monitoramento ambiental e alerta precoce para prevenção de incêndios florestais com sensores inteligentes.",
-    "problema": "Apresenta uma solução tecnológica para prevenção e alerta precoce de incêndios florestais.",
-    "pontosChave": [
-      "Site institucional detalhando o funcionamento dos sensores",
-      "Demonstração visual do fluxo de monitoramento e alertas",
-      "Projeto multidisciplinar focado em impacto ambiental"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "IoT / Sensores"
-    ],
-    "paraQuemE": "Avaliadores de projetos S.T.E.A.M. e interessados em tecnologia sustentável.",
-    "imagem": "./img/projeto2.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/projetoSTEAM",
-    "urlGithub": "https://github.com/AliceSilva2012/projetoSTEAM",
-    "urlDemo": "https://alicesilva2012.github.io/projetoSTEAM/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T02:55:19Z",
-    "atualizadoEm": "2026-12-13T17:11:47Z"
-  },
-  {
-    "id": 1353830860,
-    "repositorio": "pixelhub",
-    "titulo": "PixelHub",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & UI",
-    "resumoCurto": "Vitrine web interativa com identidade visual gamer e retrô, estruturada com HTML5, CSS3 e JavaScript para organizar jogos e experiências clássicas.",
-    "problema": "Centraliza jogos e experiências retrô em uma vitrine organizada e visualmente imersiva.",
-    "pontosChave": [
-      "Catálogo interativo com identidade visual gamer/retrô",
-      "Navegação fluida entre seções e destaques",
-      "Design responsivo adaptado para desktop e mobile"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "paraQuemE": "Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.",
-    "imagem": "./img/projeto1.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pixelhub",
-    "urlGithub": "https://github.com/AliceSilva2012/pixelhub",
-    "urlDemo": "https://alicesilva2012.github.io/pixelhub/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T02:54:53Z",
-    "atualizadoEm": "2026-12-13T17:08:42Z"
-  },
-  {
-    "id": 1353883787,
-    "repositorio": "pokedex",
-    "titulo": "Pokédex Web",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & API",
-    "resumoCurto": "Enciclopédia interativa de Pokémon desenvolvida com JavaScript puro, consumindo dados dinâmicos da PokéAPI para exibir sprites, numeração e tipos elementais.",
-    "problema": "Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.",
-    "pontosChave": [
-      "Consumo dinâmico de dados da PokéAPI",
-      "Exibição de sprites, numeração e tipos elemental",
-      "Busca rápida e navegação intuitiva entre criaturas"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "PokéAPI"
-    ],
-    "paraQuemE": "Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.",
-    "imagem": "./img/projeto3.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pokedex",
-    "urlGithub": "https://github.com/AliceSilva2012/pokedex",
-    "urlDemo": "https://alicesilva2012.github.io/pokedex/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T02:54:26Z",
-    "atualizadoEm": "2026-12-13T17:12:29Z"
-  },
-  {
-    "id": 1412575312,
-    "repositorio": "ominitrix",
-    "titulo": "Omnitrix Web Interativo",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & Animações",
-    "resumoCurto": "Simulador web interativo inspirado no Omnitrix, utilizando animações avançadas em CSS3 e manipulação de eventos e áudio em JavaScript.",
-    "problema": "Recria de forma interativa no navegador a seleção de alienígenas do clássico Omnitrix.",
-    "pontosChave": [
-      "Animações e transições visuais controladas via JavaScript",
-      "Efeitos sonoros e visuais sincronizados com a interação",
-      "Estilização avançada com CSS3"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "paraQuemE": "Fãs de animação e entusiastas de interatividade criativa no navegador.",
-    "imagem": "./img/projeto9.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/ominitrix",
-    "urlGithub": "https://github.com/AliceSilva2012/ominitrix",
-    "urlDemo": "https://alicesilva2012.github.io/ominitrix/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T02:54:01Z",
-    "atualizadoEm": "2026-12-13T17:14:34Z"
-  },
-  {
-    "id": 1357431056,
-    "repositorio": "deliveryhub",
-    "titulo": "DeliveryHub",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & E-commerce",
-    "resumoCurto": "Site responsivo de delivery de hambúrgueres artesanais desenvolvido em HTML5, CSS3 e JavaScript, com cardápio categorizado e fluxo direto de pedidos via WhatsApp.",
-    "problema": "Organiza cardápios e pedidos online em uma experiência simples e rápida para o cliente.",
-    "pontosChave": [
-      "Vitrine de produtos organizada por categorias",
-      "Fluxo visual intuitivo para escolha de itens",
-      "Layout moderno focado em conversão e usabilidade"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "paraQuemE": "Pequenos negócios e usuários que buscam interfaces de pedidos online.",
-    "imagem": "./img/projeto4.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/deliveryhub",
-    "urlGithub": "https://github.com/AliceSilva2012/deliveryhub",
-    "urlDemo": "https://alicesilva2012.github.io/deliveryhub/",
-    "estrelas": 0,
-    "ultimoCommitEm": "2026-12-21T02:53:34Z",
-    "atualizadoEm": "2026-12-13T17:13:25Z"
-  },
-  {
-    "id": 1430191873,
-    "repositorio": "teste_node-js",
-    "titulo": "Conversa com Terminal",
-    "categoria": "fullstack",
-    "etiqueta": "Full-Stack & Node.js",
-    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
-    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
-    "pontosChave": [
-      "Arquitetura cliente-servidor com Express.js",
-      "Comandos dinâmicos e respostas em tempo real",
-      "Interface estilizada de linha de comando no navegador"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Node.js",
-      "Express.js"
-    ],
-    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
-    "imagem": "./img/projeto7.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
-    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
-    "urlDemo": "https://conversacomterminal.vercel.app",
-    "estrelas": 2,
-    "ultimoCommitEm": "2026-12-21T02:52:30Z",
-    "atualizadoEm": "2026-12-14T19:39:33Z"
-  },
-  {
-    "id": 1370333107,
-    "repositorio": "spotify",
-    "titulo": "Spotify Web Clone",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & API",
-    "resumoCurto": "Recriação interativa do Spotify Web desenvolvida com HTML5, CSS3 e JavaScript Vanilla, integrando a iTunes Search API para busca em tempo real, player nos cards com pause/retomada, biblioteca de playlists, músicas curtidas e perfil customizável salvo via localStorage.",
-    "problema": "Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.",
-    "pontosChave": [
-      "Busca em tempo real integrada à API pública do iTunes",
-      "Player funcional com reprodução de prévias de 30 segundos",
-      "Layout escuro inspirado na interface oficial do Spotify"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "iTunes API"
-    ],
-    "paraQuemE": "Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.",
-    "imagem": "./img/projeto8.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/spotify",
-    "urlGithub": "https://github.com/AliceSilva2012/spotify",
-    "urlDemo": "https://spotify-kappa-peach.vercel.app/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T02:51:47Z",
-    "atualizadoEm": "2026-12-16T21:33:20Z"
-  },
-  {
-    "id": 1382495799,
-    "repositorio": "selibi",
-    "titulo": "Blog Literário Selibi",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & Conteúdo",
-    "resumoCurto": "Blog literário responsivo focado em leitura confortável, resenhas e recomendações de livros, construído com HTML5 semântico e estilização moderna em CSS3.",
-    "problema": "Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.",
-    "pontosChave": [
-      "Tipografia e espaçamento pensados para leitura confortável",
-      "Organização clara de artigos e destaques literários",
-      "Interface leve construída com HTML5 e CSS3 semântico"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "paraQuemE": "Leitores e criadores de conteúdo literário na web.",
-    "imagem": "./img/projeto6.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/selibi",
-    "urlGithub": "https://github.com/AliceSilva2012/selibi",
-    "urlDemo": "https://alicesilva2012.github.io/selibi/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-20T20:25:00Z",
-    "atualizadoEm": "2026-12-20T20:43:56Z"
+    "ultimoCommitEm": "2026-12-21T21:18:27Z",
+    "atualizadoEm": "2026-12-21T21:16:47Z"
   },
   {
     "id": 1495216273,
@@ -334,8 +57,315 @@
     "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
     "urlDemo": "https://nexsteam.vercel.app/",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-20T20:24:11Z",
-    "atualizadoEm": "2026-12-20T20:14:14Z"
+    "ultimoCommitEm": "2026-12-21T17:13:34Z",
+    "atualizadoEm": "2026-12-21T14:16:44Z"
+  },
+  {
+    "id": 1465700829,
+    "repositorio": "trainer-wiki",
+    "titulo": "Trainer Wiki",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & Catálogo",
+    "resumoCurto": "Catálogo web temático inspirado em dispositivos portáteis que reúne perfis e equipes de treinadores Pokémon com navegação dinâmica em JavaScript.",
+    "problema": "Reúne informações e perfis de treinadores em uma enciclopédia local de fácil acesso.",
+    "pontosChave": [
+      "Interface temática inspirada em dispositivos portáteis",
+      "Exibição estruturada de perfis e equipes",
+      "Navegação rápida sem recarregamento de página"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "paraQuemE": "Fãs do universo Pokémon e visitantes explorando layouts criativos.",
+    "imagem": "./img/projeto11.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/trainer-wiki",
+    "urlGithub": "https://github.com/AliceSilva2012/trainer-wiki",
+    "urlDemo": "https://alicesilva2012.github.io/trainer-wiki/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-21T15:46:50Z",
+    "atualizadoEm": "2026-12-21T15:43:27Z"
+  },
+  {
+    "id": 1346491870,
+    "repositorio": "projetoSTEAM",
+    "titulo": "SenseFire – Monitoramento Ambiental",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & S.T.E.A.M.",
+    "resumoCurto": "Plataforma web de um projeto S.T.E.A.M. dedicado ao monitoramento ambiental e alerta precoce para prevenção de incêndios florestais com sensores inteligentes.",
+    "problema": "Apresenta uma solução tecnológica para prevenção e alerta precoce de incêndios florestais.",
+    "pontosChave": [
+      "Site institucional detalhando o funcionamento dos sensores",
+      "Demonstração visual do fluxo de monitoramento e alertas",
+      "Projeto multidisciplinar focado em impacto ambiental"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "IoT / Sensores"
+    ],
+    "paraQuemE": "Avaliadores de projetos S.T.E.A.M. e interessados em tecnologia sustentável.",
+    "imagem": "./img/projeto2.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/projetoSTEAM",
+    "urlGithub": "https://github.com/AliceSilva2012/projetoSTEAM",
+    "urlDemo": "https://alicesilva2012.github.io/projetoSTEAM/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-21T15:37:09Z",
+    "atualizadoEm": "2026-12-21T15:30:02Z"
+  },
+  {
+    "id": 1353830860,
+    "repositorio": "pixelhub",
+    "titulo": "PixelHub",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & UI",
+    "resumoCurto": "Vitrine web interativa com identidade visual gamer e retrô, estruturada com HTML5, CSS3 e JavaScript para organizar jogos e experiências clássicas.",
+    "problema": "Centraliza jogos e experiências retrô em uma vitrine organizada e visualmente imersiva.",
+    "pontosChave": [
+      "Catálogo interativo com identidade visual gamer/retrô",
+      "Navegação fluida entre seções e destaques",
+      "Design responsivo adaptado para desktop e mobile"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "paraQuemE": "Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.",
+    "imagem": "./img/projeto1.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pixelhub",
+    "urlGithub": "https://github.com/AliceSilva2012/pixelhub",
+    "urlDemo": "https://alicesilva2012.github.io/pixelhub/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-21T15:27:12Z",
+    "atualizadoEm": "2026-12-21T15:26:19Z"
+  },
+  {
+    "id": 1353883787,
+    "repositorio": "pokedex",
+    "titulo": "Pokédex Web",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & API",
+    "resumoCurto": "Enciclopédia interativa de Pokémon desenvolvida com JavaScript puro, consumindo dados dinâmicos da PokéAPI para exibir sprites, numeração e tipos elementais.",
+    "problema": "Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.",
+    "pontosChave": [
+      "Consumo dinâmico de dados da PokéAPI",
+      "Exibição de sprites, numeração e tipos elemental",
+      "Busca rápida e navegação intuitiva entre criaturas"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "PokéAPI"
+    ],
+    "paraQuemE": "Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.",
+    "imagem": "./img/projeto3.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pokedex",
+    "urlGithub": "https://github.com/AliceSilva2012/pokedex",
+    "urlDemo": "https://alicesilva2012.github.io/pokedex/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-21T15:16:04Z",
+    "atualizadoEm": "2026-12-21T15:07:46Z"
+  },
+  {
+    "id": 1412575312,
+    "repositorio": "ominitrix",
+    "titulo": "Omnitrix Web Interativo",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & Animações",
+    "resumoCurto": "Simulador web interativo inspirado no Omnitrix, utilizando animações avançadas em CSS3 e manipulação de eventos e áudio em JavaScript.",
+    "problema": "Recria de forma interativa no navegador a seleção de alienígenas do clássico Omnitrix.",
+    "pontosChave": [
+      "Animações e transições visuais controladas via JavaScript",
+      "Efeitos sonoros e visuais sincronizados com a interação",
+      "Estilização avançada com CSS3"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "paraQuemE": "Fãs de animação e entusiastas de interatividade criativa no navegador.",
+    "imagem": "./img/projeto9.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/ominitrix",
+    "urlGithub": "https://github.com/AliceSilva2012/ominitrix",
+    "urlDemo": "https://alicesilva2012.github.io/ominitrix/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-21T14:59:29Z",
+    "atualizadoEm": "2026-12-21T15:02:45Z"
+  },
+  {
+    "id": 1357431056,
+    "repositorio": "deliveryhub",
+    "titulo": "DeliveryHub",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & E-commerce",
+    "resumoCurto": "Site responsivo de delivery de hambúrgueres artesanais desenvolvido em HTML5, CSS3 e JavaScript, com cardápio categorizado e fluxo direto de pedidos via WhatsApp.",
+    "problema": "Organiza cardápios e pedidos online em uma experiência simples e rápida para o cliente.",
+    "pontosChave": [
+      "Vitrine de produtos organizada por categorias",
+      "Fluxo visual intuitivo para escolha de itens",
+      "Layout moderno focado em conversão e usabilidade"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "paraQuemE": "Pequenos negócios e usuários que buscam interfaces de pedidos online.",
+    "imagem": "./img/projeto4.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/deliveryhub",
+    "urlGithub": "https://github.com/AliceSilva2012/deliveryhub",
+    "urlDemo": "https://alicesilva2012.github.io/deliveryhub/",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-12-21T14:48:25Z",
+    "atualizadoEm": "2026-12-21T14:39:41Z"
+  },
+  {
+    "id": 1430191873,
+    "repositorio": "teste_node-js",
+    "titulo": "Conversa com Terminal",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & Node.js",
+    "resumoCurto": "Terminal web interativo com arquitetura full-stack em Node.js e Express, simulando uma linha de comando no navegador com respostas dinâmicas orientadas a objetos.",
+    "problema": "Simula um ambiente de terminal interativo na web com lógica orientada a objetos no servidor.",
+    "pontosChave": [
+      "Arquitetura cliente-servidor com Express.js",
+      "Comandos dinâmicos e respostas em tempo real",
+      "Interface estilizada de linha de comando no navegador"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js"
+    ],
+    "paraQuemE": "Estudantes de programação praticando Node.js, rotas e manipulação do DOM.",
+    "imagem": "./img/projeto7.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/teste_node-js",
+    "urlGithub": "https://github.com/AliceSilva2012/teste_node-js",
+    "urlDemo": "https://conversacomterminal.vercel.app",
+    "estrelas": 2,
+    "ultimoCommitEm": "2026-12-21T14:35:12Z",
+    "atualizadoEm": "2026-12-21T14:34:18Z"
+  },
+  {
+    "id": 1370333107,
+    "repositorio": "spotify",
+    "titulo": "Spotify Web Clone",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & API",
+    "resumoCurto": "Recriação interativa do Spotify Web desenvolvida com HTML5, CSS3 e JavaScript Vanilla, integrando a iTunes Search API para busca em tempo real, player nos cards com pause/retomada, biblioteca de playlists, músicas curtidas e perfil customizável salvo via localStorage.",
+    "problema": "Permite pesquisar artistas e ouvir prévias de músicas sem precisar instalar aplicativos.",
+    "pontosChave": [
+      "Busca em tempo real integrada à API pública do iTunes",
+      "Player funcional com reprodução de prévias de 30 segundos",
+      "Layout escuro inspirado na interface oficial do Spotify"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "iTunes API"
+    ],
+    "paraQuemE": "Amantes de música e recrutadores avaliando consumo de REST APIs no front-end.",
+    "imagem": "./img/projeto8.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/spotify",
+    "urlGithub": "https://github.com/AliceSilva2012/spotify",
+    "urlDemo": "https://spotify-kappa-peach.vercel.app/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-21T14:25:31Z",
+    "atualizadoEm": "2026-12-21T14:28:01Z"
+  },
+  {
+    "id": 1389780917,
+    "repositorio": "previsao_tempo",
+    "titulo": "Previsão do Tempo Inteligente",
+    "categoria": "fullstack",
+    "etiqueta": "Front-End & IA",
+    "resumoCurto": "Aplicação web de consulta climática em tempo real que combina dados meteorológicos com sugestões personalizadas de vestuário geradas por Inteligência Artificial.",
+    "problema": "Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.",
+    "pontosChave": [
+      "Consulta de clima, temperatura e umidade em tempo real",
+      "Sugestões personalizadas de vestuário baseadas no clima",
+      "Interface responsiva com atualização instantânea"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "API Clima",
+      "Groq API"
+    ],
+    "paraQuemE": "Qualquer pessoa que deseja consultar o clima de forma prática antes de sair.",
+    "imagem": "./img/projeto5.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
+    "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
+    "urlDemo": "https://alicesilva2012.github.io/previsao_tempo/",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-12-21T03:11:26Z",
+    "atualizadoEm": "2026-12-21T14:13:38Z"
+  },
+  {
+    "id": 1503691099,
+    "repositorio": "analisador-texto",
+    "titulo": "Analisador de Texto",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & Python",
+    "resumoCurto": "Analisador de texto integrando Node.js (Express) e Python. Recebe textos pelo navegador e calcula em tempo real linhas, palavras, caracteres, palavra mais longa e frequência de termos sem dependências externas.",
+    "problema": "Integra Node.js e Python nativo para analisar textos colados no navegador e retornar estatísticas em tempo real.",
+    "pontosChave": [
+      "Comunicação entre servidor Express e script Python via execFile e stdin",
+      "Contagem de linhas, palavras, caracteres, palavra mais longa e frequência de termos",
+      "Interface em tema escuro com cards dinâmicos e botão em linear-gradient"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Python"
+    ],
+    "paraQuemE": "Estudantes e desenvolvedores explorando a integração prática entre JavaScript e Python.",
+    "imagem": "./img/projeto13.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/analisador-texto",
+    "urlGithub": "https://github.com/AliceSilva2012/analisador-texto",
+    "urlDemo": "",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-12-21T02:55:38Z",
+    "atualizadoEm": "2026-12-21T15:40:00Z"
+  },
+  {
+    "id": 1382495799,
+    "repositorio": "selibi",
+    "titulo": "Blog Literário Selibi",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & Conteúdo",
+    "resumoCurto": "Blog literário responsivo focado em leitura confortável, resenhas e recomendações de livros, construído com HTML5 semântico e estilização moderna em CSS3.",
+    "problema": "Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.",
+    "pontosChave": [
+      "Tipografia e espaçamento pensados para leitura confortável",
+      "Organização clara de artigos e destaques literários",
+      "Interface leve construída com HTML5 e CSS3 semântico"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "paraQuemE": "Leitores e criadores de conteúdo literário na web.",
+    "imagem": "./img/projeto6.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/selibi",
+    "urlGithub": "https://github.com/AliceSilva2012/selibi",
+    "urlDemo": "https://alicesilva2012.github.io/selibi/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-20T20:25:00Z",
+    "atualizadoEm": "2026-12-20T20:43:56Z"
   },
   {
     "id": 1436977584,
