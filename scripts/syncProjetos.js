@@ -190,7 +190,20 @@ const PERFIS_PROJETOS = {
       'Interface em tema escuro com cards dinâmicos e botão em linear-gradient'
     ],
     paraQuemE: 'Estudantes e desenvolvedores explorando a integração prática entre JavaScript e Python.'
-    }
+    },
+      'encurtador-links': {
+    titulo: 'Encurtador de Links para Devs',
+    categoria: 'backend',
+    etiqueta: 'Back-End & API REST',
+    tecnologias: ['Node.js', 'Express.js', 'JavaScript', 'API REST', 'CLI', 'JSON'],
+    problema: 'Permite encurtar links de repositórios e deploys (GitHub, Vercel, Netlify, Render e Railway) com validação por whitelist e apelido personalizado.',
+    pontosChave: [
+      'Rotas REST (GET, POST, DELETE) com suporte a alias opcional e redirecionamento HTTP',
+      'Validação de URLs por whitelist de domínios para devs e prevenção de duplicidade (HTTP 409)',
+      'Persistência local com contador de cliques em dados.json e utilitário CLI (cli.js) para terminal'
+    ],
+    paraQuemE: 'Desenvolvedores e recrutadores avaliando APIs RESTful, manipulação de arquivos com fs e ferramentas CLI em Node.js.'
+  }
 };
 
 function cabecalhosGithub() {
