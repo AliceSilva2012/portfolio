@@ -1,5 +1,34 @@
 [
   {
+    "id": 1389780917,
+    "repositorio": "previsao_tempo",
+    "titulo": "Previsão do Tempo Inteligente",
+    "categoria": "fullstack",
+    "etiqueta": "Front-End & IA",
+    "resumoCurto": "Aplicação web de consulta climática em tempo real que combina dados meteorológicos com sugestões personalizadas de vestuário geradas por Inteligência Artificial.",
+    "problema": "Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.",
+    "pontosChave": [
+      "Consulta de clima, temperatura e umidade em tempo real",
+      "Sugestões personalizadas de vestuário baseadas no clima",
+      "Interface responsiva com atualização instantânea"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "API Clima",
+      "Groq API"
+    ],
+    "paraQuemE": "Qualquer pessoa que deseja consultar o clima de forma prática antes de sair.",
+    "imagem": "./img/projeto5.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
+    "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
+    "urlDemo": "",
+    "estrelas": 0,
+    "ultimoCommitEm": "2026-12-24T16:51:38Z",
+    "atualizadoEm": "2026-12-24T16:52:48Z"
+  },
+  {
     "id": 1503691099,
     "repositorio": "analisador-texto",
     "titulo": "Analisador de Texto",
@@ -310,35 +339,6 @@
     "estrelas": 1,
     "ultimoCommitEm": "2026-12-21T14:25:31Z",
     "atualizadoEm": "2026-12-21T14:28:01Z"
-  },
-  {
-    "id": 1389780917,
-    "repositorio": "previsao_tempo",
-    "titulo": "Previsão do Tempo Inteligente",
-    "categoria": "fullstack",
-    "etiqueta": "Front-End & IA",
-    "resumoCurto": "Aplicação web de consulta climática em tempo real que combina dados meteorológicos com sugestões personalizadas de vestuário geradas por Inteligência Artificial.",
-    "problema": "Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.",
-    "pontosChave": [
-      "Consulta de clima, temperatura e umidade em tempo real",
-      "Sugestões personalizadas de vestuário baseadas no clima",
-      "Interface responsiva com atualização instantânea"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "API Clima",
-      "Groq API"
-    ],
-    "paraQuemE": "Qualquer pessoa que deseja consultar o clima de forma prática antes de sair.",
-    "imagem": "./img/projeto5.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
-    "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
-    "urlDemo": "https://alicesilva2012.github.io/previsao_tempo/",
-    "estrelas": 0,
-    "ultimoCommitEm": "2026-12-21T03:11:26Z",
-    "atualizadoEm": "2026-12-21T14:13:38Z"
   },
   {
     "id": 1382495799,
