@@ -23,10 +23,40 @@
     "imagem": "./img/projeto5.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/previsao_tempo",
     "urlGithub": "https://github.com/AliceSilva2012/previsao_tempo",
-    "urlDemo": "",
+    "urlDemo": "https://previsao-tempo-project.vercel.app",
     "estrelas": 0,
-    "ultimoCommitEm": "2026-12-24T16:51:38Z",
-    "atualizadoEm": "2026-12-24T16:52:48Z"
+    "ultimoCommitEm": "2026-12-25T21:33:41Z",
+    "atualizadoEm": "2026-12-25T21:32:42Z"
+  },
+  {
+    "id": 1506198996,
+    "repositorio": "encurtador-links",
+    "titulo": "Encurtador de Links para Devs",
+    "categoria": "backend",
+    "etiqueta": "Back-End & API REST",
+    "resumoCurto": "API REST de encurtador de links para devs em Node.js e Express, com whitelist de domínios (GitHub, Vercel, Netlify, Render e Railway), alias personalizado, contador de cliques, persistência em JSON e CLI interativo.",
+    "problema": "Permite encurtar links de repositórios e deploys (GitHub, Vercel, Netlify, Render e Railway) com validação por whitelist e apelido personalizado.",
+    "pontosChave": [
+      "Rotas REST (GET, POST, DELETE) com suporte a alias opcional e redirecionamento HTTP",
+      "Validação de URLs por whitelist de domínios para devs e prevenção de duplicidade (HTTP 409)",
+      "Persistência local com contador de cliques em dados.json e utilitário CLI (cli.js) para terminal"
+    ],
+    "tecnologias": [
+      "Node.js",
+      "Express.js",
+      "JavaScript",
+      "API REST",
+      "CLI",
+      "JSON"
+    ],
+    "paraQuemE": "Desenvolvedores e recrutadores avaliando APIs RESTful, manipulação de arquivos com fs e ferramentas CLI em Node.js.",
+    "imagem": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
+    "urlGithub": "https://github.com/AliceSilva2012/encurtador-links",
+    "urlDemo": "",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-25T21:01:21Z",
+    "atualizadoEm": "2026-12-21T22:54:52Z"
   },
   {
     "id": 1503691099,
@@ -57,36 +87,6 @@
     "estrelas": 0,
     "ultimoCommitEm": "2026-12-22T23:05:51Z",
     "atualizadoEm": "2026-12-22T23:06:03Z"
-  },
-  {
-    "id": 1506198996,
-    "repositorio": "encurtador-links",
-    "titulo": "Encurtador de Links para Devs",
-    "categoria": "backend",
-    "etiqueta": "Back-End & API REST",
-    "resumoCurto": "API REST de encurtador de links para devs em Node.js e Express, com whitelist de domínios (GitHub, Vercel, Netlify, Render e Railway), alias personalizado, contador de cliques, persistência em JSON e CLI interativo.",
-    "problema": "Permite encurtar links de repositórios e deploys (GitHub, Vercel, Netlify, Render e Railway) com validação por whitelist e apelido personalizado.",
-    "pontosChave": [
-      "Rotas REST (GET, POST, DELETE) com suporte a alias opcional e redirecionamento HTTP",
-      "Validação de URLs por whitelist de domínios para devs e prevenção de duplicidade (HTTP 409)",
-      "Persistência local com contador de cliques em dados.json e utilitário CLI (cli.js) para terminal"
-    ],
-    "tecnologias": [
-      "Node.js",
-      "Express.js",
-      "JavaScript",
-      "API REST",
-      "CLI",
-      "JSON"
-    ],
-    "paraQuemE": "Desenvolvedores e recrutadores avaliando APIs RESTful, manipulação de arquivos com fs e ferramentas CLI em Node.js.",
-    "imagem": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
-    "urlGithub": "https://github.com/AliceSilva2012/encurtador-links",
-    "urlDemo": "",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T21:39:30Z",
-    "atualizadoEm": "2026-12-21T22:54:52Z"
   },
   {
     "id": 1495216273,
