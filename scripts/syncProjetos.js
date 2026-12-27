@@ -51,16 +51,18 @@ const PERFIS_PROJETOS = {
   previsao_tempo: {
     titulo: 'Previsão do Tempo Inteligente',
     categoria: 'fullstack',
-    etiqueta: 'Front-End & IA',
-    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'API Clima', 'Groq API'],
-    problema: 'Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes.',
+    etiqueta: 'Full-Stack & IA',
+    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express', 'OpenWeatherMap API', 'Groq API'],
+    problema: 'Ajuda a decidir o que vestir combinando dados climáticos reais com sugestões inteligentes, mantendo as chaves de API protegidas no servidor.',
     pontosChave: [
+      'Back-end em Node.js/Express para proteger chaves de API com .env',
       'Consulta de clima, temperatura e umidade em tempo real',
-      'Sugestões personalizadas de vestuário baseadas no clima',
+      'Sugestões personalizadas de vestuário com IA (Groq)',
       'Interface responsiva com atualização instantânea'
     ],
     paraQuemE: 'Qualquer pessoa que deseja consultar o clima de forma prática antes de sair.'
   },
+
   spotify: {
     titulo: 'Spotify Web Clone',
     categoria: 'frontend',
@@ -79,7 +81,7 @@ const PERFIS_PROJETOS = {
     categoria: 'frontend',
     etiqueta: 'Front-End & UI',
     tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
-    problema: 'Centraliza jogos e experiências retrô em uma vitrine organizada e visualmente imersiva.',
+    problema: 'Centraliza informações de jogos e experiências retrô em uma só vitrine organizada e visualmente imersiva.',
     pontosChave: [
       'Catálogo interativo com identidade visual gamer/retrô',
       'Navegação fluida entre seções e destaques',
@@ -131,7 +133,7 @@ const PERFIS_PROJETOS = {
     categoria: 'frontend',
     etiqueta: 'Front-End & Conteúdo',
     tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
-    problema: 'Oferece um espaço dedicado à leitura, resenhas e compartilhamento de recomendações de livros.',
+    problema: 'Oferece um espaço dedicado à leitura e compartilhamento de recomendações de livros em uma só interface.',
     pontosChave: [
       'Tipografia e espaçamento pensados para leitura confortável',
       'Organização clara de artigos e destaques literários',
@@ -144,13 +146,13 @@ const PERFIS_PROJETOS = {
     categoria: 'frontend',
     etiqueta: 'Front-End & Animações',
     tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
-    problema: 'Recria de forma interativa no navegador a seleção de alienígenas do clássico Omnitrix.',
+    problema: 'Recria de forma interativa no navegador a seleção de alienígenas do clássico Omnitrix do Ben10.',
     pontosChave: [
       'Animações e transições visuais controladas via JavaScript',
       'Efeitos sonoros e visuais sincronizados com a interação',
       'Estilização avançada com CSS3'
     ],
-    paraQuemE: 'Fãs de animação e entusiastas de interatividade criativa no navegador.'
+    paraQuemE: 'Fãs da animação e entusiastas de interatividade criativa no navegador.'
   },
   'trainer-wiki': {
     titulo: 'Trainer Wiki',
@@ -170,39 +172,39 @@ const PERFIS_PROJETOS = {
     categoria: 'fullstack',
     etiqueta: 'Full-Stack & APIs',
     tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'Wikipedia API', 'TVMaze API'],
-    problema: 'Centraliza filmes, séries e animes em uma vitrine única com busca rápida, trailers e lista de favoritos persistente.',
+    problema: 'Centraliza filmes, séries e animes em uma vitrine única com busca rápida, trailers e lista de favoritos persistente, reunindo diversos tipos de conteúdo em uma só interface.',
     pontosChave: [
       'Consultas paralelas com Promise.all nas APIs da Wikipedia e TVMaze com cache em memória',
       'Persistência de favoritos em arquivo JSON via rotas REST (GET, POST, DELETE)',
       'Modal de detalhes com player de trailers do YouTube e tradução sob demanda'
     ],
-    paraQuemE: 'Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming.'
+    paraQuemE: 'Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming de fácil acesso.'
   },
     'analisador-texto': {
     titulo: 'Analisador de Texto',
     categoria: 'fullstack',
     etiqueta: 'Full-Stack & Python',
     tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'Python'],
-    problema: 'Integra Node.js e Python nativo para analisar textos colados no navegador e retornar estatísticas em tempo real.',
+    problema: 'Ajuda a revisar textos com rapidez, contando palavras, linhas e caracteres e identificando termos repetidos para melhorar a escrita.',
     pontosChave: [
       'Comunicação entre servidor Express e script Python via execFile e stdin',
       'Contagem de linhas, palavras, caracteres, palavra mais longa e frequência de termos',
       'Interface em tema escuro com cards dinâmicos e botão em linear-gradient'
     ],
-    paraQuemE: 'Estudantes e desenvolvedores explorando a integração prática entre JavaScript e Python.'
+    paraQuemE: 'Estudantes, redatores, criadores de conteúdo e qualquer pessoa que precise revisar ou analisar textos de forma rápida.'
     },
       'encurtador-links': {
     titulo: 'Encurtador de Links para Devs',
     categoria: 'backend',
     etiqueta: 'Back-End & API REST',
     tecnologias: ['Node.js', 'Express.js', 'JavaScript', 'API REST', 'CLI', 'JSON'],
-    problema: 'Permite encurtar links de repositórios e deploys (GitHub, Vercel, Netlify, Render e Railway) com validação por whitelist e apelido personalizado.',
+    problema: 'Organiza e encurta URLs longas de repositórios e deploys com apelidos fáceis de compartilhar, bloqueando domínios não confiáveis por whitelist e contabilizando os acessos.',
     pontosChave: [
       'Rotas REST (GET, POST, DELETE) com suporte a alias opcional e redirecionamento HTTP',
       'Validação de URLs por whitelist de domínios para devs e prevenção de duplicidade (HTTP 409)',
       'Persistência local com contador de cliques em dados.json e utilitário CLI (cli.js) para terminal'
     ],
-    paraQuemE: 'Desenvolvedores e recrutadores avaliando APIs RESTful, manipulação de arquivos com fs e ferramentas CLI em Node.js.'
+    paraQuemE: 'Desenvolvedores, estudantes de programação e recrutadores que querem compartilhar links de projetos de forma mais limpa e acompanhar os cliques.'
   }
 };
 
