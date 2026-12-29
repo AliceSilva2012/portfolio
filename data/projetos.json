@@ -1,5 +1,60 @@
 [
   {
+    "id": 1353883787,
+    "repositorio": "pokedex",
+    "titulo": "Pokédex Web",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & API",
+    "resumoCurto": "Enciclopédia interativa de Pokémon desenvolvida com JavaScript puro, consumindo dados dinâmicos da PokéAPI para exibir sprites, numeração e tipos elementais.",
+    "problema": "Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.",
+    "pontosChave": [
+      "Consumo dinâmico de dados da PokéAPI",
+      "Exibição de sprites, numeração e tipos elemental",
+      "Busca rápida e navegação intuitiva entre criaturas"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "PokéAPI"
+    ],
+    "paraQuemE": "Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.",
+    "imagem": "./img/projeto3.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pokedex",
+    "urlGithub": "https://github.com/AliceSilva2012/pokedex",
+    "urlDemo": "https://alicesilva2012.github.io/pokedex/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-29T02:19:40Z",
+    "atualizadoEm": "2026-12-21T15:07:46Z"
+  },
+  {
+    "id": 1353830860,
+    "repositorio": "pixelhub",
+    "titulo": "PixelHub",
+    "categoria": "frontend",
+    "etiqueta": "Front-End & UI",
+    "resumoCurto": "Catálogo interativo de jogos em estilo cartucho com Node.js, Express e RAWG API. Inclui capas dinâmicas com cache, skeleton loading, modais de trailer e status salvo no localStorage.",
+    "problema": "Centraliza informações de jogos e experiências retrô em uma só vitrine organizada e visualmente imersiva.",
+    "pontosChave": [
+      "Catálogo interativo com identidade visual gamer/retrô",
+      "Navegação fluida entre seções e destaques",
+      "Design responsivo adaptado para desktop e mobile"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "paraQuemE": "Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.",
+    "imagem": "./img/projeto1.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pixelhub",
+    "urlGithub": "https://github.com/AliceSilva2012/pixelhub",
+    "urlDemo": "https://pixelhub-rosy.vercel.app",
+    "estrelas": 1,
+    "ultimoCommitEm": "2026-12-28T14:37:05Z",
+    "atualizadoEm": "2026-12-28T14:41:32Z"
+  },
+  {
     "id": 1389780917,
     "repositorio": "previsao_tempo",
     "titulo": "Previsão do Tempo Inteligente",
@@ -176,61 +231,6 @@
     "estrelas": 1,
     "ultimoCommitEm": "2026-12-21T15:37:09Z",
     "atualizadoEm": "2026-12-21T15:30:02Z"
-  },
-  {
-    "id": 1353830860,
-    "repositorio": "pixelhub",
-    "titulo": "PixelHub",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & UI",
-    "resumoCurto": "Vitrine web interativa com identidade visual gamer e retrô, estruturada com HTML5, CSS3 e JavaScript para organizar jogos e experiências clássicas.",
-    "problema": "Centraliza informações de jogos e experiências retrô em uma só vitrine organizada e visualmente imersiva.",
-    "pontosChave": [
-      "Catálogo interativo com identidade visual gamer/retrô",
-      "Navegação fluida entre seções e destaques",
-      "Design responsivo adaptado para desktop e mobile"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    "paraQuemE": "Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.",
-    "imagem": "./img/projeto1.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pixelhub",
-    "urlGithub": "https://github.com/AliceSilva2012/pixelhub",
-    "urlDemo": "https://alicesilva2012.github.io/pixelhub/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T15:27:12Z",
-    "atualizadoEm": "2026-12-21T15:26:19Z"
-  },
-  {
-    "id": 1353883787,
-    "repositorio": "pokedex",
-    "titulo": "Pokédex Web",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & API",
-    "resumoCurto": "Enciclopédia interativa de Pokémon desenvolvida com JavaScript puro, consumindo dados dinâmicos da PokéAPI para exibir sprites, numeração e tipos elementais.",
-    "problema": "Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.",
-    "pontosChave": [
-      "Consumo dinâmico de dados da PokéAPI",
-      "Exibição de sprites, numeração e tipos elemental",
-      "Busca rápida e navegação intuitiva entre criaturas"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "PokéAPI"
-    ],
-    "paraQuemE": "Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.",
-    "imagem": "./img/projeto3.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pokedex",
-    "urlGithub": "https://github.com/AliceSilva2012/pokedex",
-    "urlDemo": "https://alicesilva2012.github.io/pokedex/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-21T15:16:04Z",
-    "atualizadoEm": "2026-12-21T15:07:46Z"
   },
   {
     "id": 1412575312,
