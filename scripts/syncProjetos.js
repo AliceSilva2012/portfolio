@@ -78,16 +78,17 @@ const PERFIS_PROJETOS = {
   },
   pixelhub: {
     titulo: 'PixelHub',
-    categoria: 'frontend',
-    etiqueta: 'Front-End & UI',
-    tecnologias: ['HTML5', 'CSS3', 'JavaScript'],
-    problema: 'Centraliza informações de jogos e experiências retrô em uma só vitrine organizada e visualmente imersiva.',
+    categoria: 'fullstack',
+    etiqueta: 'Full-Stack & API',
+    demo: 'https://pixelhub-rosy.vercel.app',
+    tecnologias: ['Node.js', 'Express', 'HTML5', 'CSS3', 'JavaScript', 'RAWG API', 'localStorage', 'Vercel'],
+    problema: 'Centraliza descoberta de jogos, trailers e controle de progresso pessoal em um catálogo em estilo cartucho.',
     pontosChave: [
-      'Catálogo interativo com identidade visual gamer/retrô',
-      'Navegação fluida entre seções e destaques',
-      'Design responsivo adaptado para desktop e mobile'
+      'Back-end em Node.js e Express com RAWG API, capas dinâmicas com cache e skeleton loading',
+      'Busca em tempo real, filtros por status salvos no localStorage e ordenação dinâmica',
+      'Modais com trailer do YouTube e botão "Me Surpreenda" para sortear jogos do catálogo'
     ],
-    paraQuemE: 'Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.'
+    paraQuemE: 'Jogadores buscando organizar o que querem jogar e visitantes explorando interfaces temáticas full-stack.'
   },
   projetoSTEAM: {
     titulo: 'SenseFire – Monitoramento Ambiental',
@@ -104,16 +105,16 @@ const PERFIS_PROJETOS = {
   },
   pokedex: {
     titulo: 'Pokédex Web',
-    categoria: 'frontend',
-    etiqueta: 'Front-End & API',
-    tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'PokéAPI'],
-    problema: 'Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.',
+    categoria: 'fullstack',
+    etiqueta: 'Full-Stack & API',
+    tecnologias: ['Node.js', 'Express', 'HTML5', 'CSS3', 'JavaScript', 'PokéAPI', 'localStorage', 'Vercel'],
+    problema: 'Facilita a consulta rápida de status, tipos, gritos e montagem de time Pokémon em uma interface clássica e responsiva.',
     pontosChave: [
-      'Consumo dinâmico de dados da PokéAPI',
-      'Exibição de sprites, numeração e tipos elemental',
-      'Busca rápida e navegação intuitiva entre criaturas'
+      'Servidor proxy em Node.js e Express com cache em memória (Map) para a PokéAPI',
+      'Modal de detalhes com barras de status base, habilidades, tipos e arte oficial',
+      'Gritos originais (latest e legacy 8 bits alternáveis pela tecla L) e sistema Meu Time salvo no localStorage'
     ],
-    paraQuemE: 'Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.'
+    paraQuemE: 'Fãs da franquia Pokémon e desenvolvedores estudando arquitetura full-stack e integração com APIs.'
   },
   deliveryhub: {
     titulo: 'DeliveryHub',
