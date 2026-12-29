@@ -3,49 +3,58 @@
     "id": 1353883787,
     "repositorio": "pokedex",
     "titulo": "Pokédex Web",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & API",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & API",
     "resumoCurto": "Enciclopédia interativa de Pokémon desenvolvida com JavaScript puro, consumindo dados dinâmicos da PokéAPI para exibir sprites, numeração e tipos elementais.",
-    "problema": "Facilita a consulta rápida de status, tipos e visual de Pokémon em uma interface leve.",
+    "problema": "Facilita a consulta rápida de status, tipos, gritos e montagem de time Pokémon em uma interface clássica e responsiva.",
     "pontosChave": [
-      "Consumo dinâmico de dados da PokéAPI",
-      "Exibição de sprites, numeração e tipos elemental",
-      "Busca rápida e navegação intuitiva entre criaturas"
+      "Servidor proxy em Node.js e Express com cache em memória (Map) para a PokéAPI",
+      "Modal de detalhes com barras de status base, habilidades, tipos e arte oficial",
+      "Gritos originais (latest e legacy 8 bits alternáveis pela tecla L) e sistema Meu Time salvo no localStorage"
     ],
     "tecnologias": [
+      "Node.js",
+      "Express",
       "HTML5",
       "CSS3",
       "JavaScript",
-      "PokéAPI"
+      "PokéAPI",
+      "localStorage",
+      "Vercel"
     ],
-    "paraQuemE": "Fãs da franquia Pokémon e desenvolvedores estudando integração com APIs.",
+    "paraQuemE": "Fãs da franquia Pokémon e desenvolvedores estudando arquitetura full-stack e integração com APIs.",
     "imagem": "./img/projeto3.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pokedex",
     "urlGithub": "https://github.com/AliceSilva2012/pokedex",
-    "urlDemo": "https://alicesilva2012.github.io/pokedex/",
+    "urlDemo": "https://pokedex-one-coral-58.vercel.app",
     "estrelas": 1,
-    "ultimoCommitEm": "2026-12-29T02:19:40Z",
-    "atualizadoEm": "2026-12-21T15:07:46Z"
+    "ultimoCommitEm": "2026-12-29T14:14:03Z",
+    "atualizadoEm": "2026-12-29T14:27:22Z"
   },
   {
     "id": 1353830860,
     "repositorio": "pixelhub",
     "titulo": "PixelHub",
-    "categoria": "frontend",
-    "etiqueta": "Front-End & UI",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & API",
     "resumoCurto": "Catálogo interativo de jogos em estilo cartucho com Node.js, Express e RAWG API. Inclui capas dinâmicas com cache, skeleton loading, modais de trailer e status salvo no localStorage.",
-    "problema": "Centraliza informações de jogos e experiências retrô em uma só vitrine organizada e visualmente imersiva.",
+    "problema": "Centraliza descoberta de jogos, trailers e controle de progresso pessoal em um catálogo em estilo cartucho.",
     "pontosChave": [
-      "Catálogo interativo com identidade visual gamer/retrô",
-      "Navegação fluida entre seções e destaques",
-      "Design responsivo adaptado para desktop e mobile"
+      "Back-end em Node.js e Express com RAWG API, capas dinâmicas com cache e skeleton loading",
+      "Busca em tempo real, filtros por status salvos no localStorage e ordenação dinâmica",
+      "Modais com trailer do YouTube e botão \"Me Surpreenda\" para sortear jogos do catálogo"
     ],
     "tecnologias": [
+      "Node.js",
+      "Express",
       "HTML5",
       "CSS3",
-      "JavaScript"
+      "JavaScript",
+      "RAWG API",
+      "localStorage",
+      "Vercel"
     ],
-    "paraQuemE": "Fãs de jogos clássicos e visitantes explorando design de interfaces temáticas.",
+    "paraQuemE": "Jogadores buscando organizar o que querem jogar e visitantes explorando interfaces temáticas full-stack.",
     "imagem": "./img/projeto1.png",
     "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/pixelhub",
     "urlGithub": "https://github.com/AliceSilva2012/pixelhub",
