@@ -19,6 +19,15 @@ Esse é o meu portfólio pessoal, desenvolvido para apresentar um pouco sobre mi
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **🔗 Portfólio Interativo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://portfolio-web-neon-one.vercel.app/)
+
+> [!TIP]
+> Quer rodar na sua máquina? Veja o passo a passo na seção [Como Executar o Projeto Localmente](#-como-executar-o-projeto-localmente) abaixo.
+
+---
+
 ## ✨ Funcionalidades Principais
 
 - **Sincronização Automática via GitHub Actions:** Um workflow agendado (`scripts/syncProjetos.js`) consulta diariamente os repositórios públicos marcados com a tag `portfolio`, extrai metadados e descrições oficiais do GitHub e gera o arquivo estático `data/projetos.json`.
@@ -66,12 +75,6 @@ flowchart LR
 2. Diariamente (ou sob demanda), o workflow do **GitHub Actions** executa `scripts/syncProjetos.js`.
 3. O script coleta os metadados oficiais via GitHub REST API, cruza com os perfis técnicos e atualiza o arquivo `data/projetos.json`.
 4. O front-end consome o JSON atualizado automaticamente e renderiza os cards, filtros e modais.
-
----
-
-## 🌎 Teste meu projeto no seu navegador!
-
-- **🔗 Portfólio Interativo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://portfolio-web-neon-one.vercel.app/)
 
 ---
 
