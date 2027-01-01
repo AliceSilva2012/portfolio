@@ -419,3 +419,37 @@ function iniciarAnimacaoScroll() { //ANIMACIOOOOOOOOOOOOOOOONEEEEE
 }
 
 iniciarAnimacaoScroll();
+
+function iniciarScrollSpySidebar() {
+    const linksSidebar = document.querySelectorAll('.sidebar .menu-link');
+    const secoes = document.querySelectorAll('main[id], section[id]');
+
+    if (!linksSidebar.length || !secoes.length) return;
+
+    // Atualiza o ativo imediatamente ao clicar no link
+    linksSidebar.forEach(link => {
+        link.addEventListener('click', () => {
+            linksSidebar.forEach(l => l.classList.remove('ativo'));
+            link.classList.add('ativo');
+        });
+    });
+
+    // Atualiza o ativo automaticamente conforme o usuário rola a página
+    const observadorMenu = new IntersectionObserver((entradas) => {
+        entradas.forEach(entrada => {
+            if (entrada.isIntersecting) {
+                const idAtual = entrada.target.getAttribute('id');
+                linksSidebar.forEach(link => {
+                    link.classList.toggle('ativo', link.getAttribute('href') === `#${idAtual}`);
+                });
+            }
+        });
+    }, {
+        rootMargin: '-35% 0px -55% 0px',
+        threshold: 0
+    });
+
+    secoes.forEach(secao => observadorMenu.observe(secao));
+}
+
+iniciarScrollSpySidebar();
