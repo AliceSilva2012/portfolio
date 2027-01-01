@@ -1,6 +1,6 @@
 # 💻 Portfólio Interativo — Alice Silva Pereira
 
-<img width="1440" height="900" alt="Preview do Portfólio Interativo" src="https://github.com/user-attachments/assets/3ef647c9-d4c6-429e-a77d-c9faa76211df" />
+<img width="1440" height="900" alt="Preview do Portfólio Interativo" src="[https://github.com/user-attachments/assets/3ef647c9-d4c6-429e-a77d-c9faa76211df](https://github.com/user-attachments/assets/3ef647c9-d4c6-429e-a77d-c9faa76211df)" />
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -15,7 +15,7 @@
 
 ## ⚙️ Sobre o projeto
 
-Esse é o meu portfólio pessoal, desenvolvido para apresentar um pouco sobre mim, minha jornada, minhas estatísticas e meus projetos de forma interativa. Nele, consegui unir aquela estética retrô nostálgica inspirada no PlayStation 2, um mini-terminal interativo (`AliceOS`) e um pipeline de sincronização automática com a API do GitHub (juntando tecnologia, automação e nostalgia em uma interface só).
+Esse é o meu portfólio pessoal, desenvolvido para apresentar um pouco sobre mim, minha jornada, minhas estatísticas e meus projetos de forma interativa. Nele, consegui unir aquela estética retrô nostálgica inspirada no PlayStation 2, uma interface moderna com **sidebar fixa** e navegação por ScrollSpy, um mini-terminal interativo (`AliceOS`) e um pipeline de sincronização automática com a API do GitHub.
 
 ---
 
@@ -30,6 +30,7 @@ Esse é o meu portfólio pessoal, desenvolvido para apresentar um pouco sobre mi
 
 ## ✨ Funcionalidades Principais
 
+- **Sidebar Fixa com ScrollSpy e Hero Unificado:** Navegação lateral fixa (que se adapta para barra superior compacta no celular) destacando automaticamente a seção ativa conforme a rolagem da página, com as seções **Início** e **Sobre Mim** reunidas logo na tela inicial junto com tags de tecnologias e botões de ação rápida.
 - **Sincronização Automática via GitHub Actions:** Um workflow agendado (`scripts/syncProjetos.js`) consulta diariamente os repositórios públicos marcados com a tag `portfolio`, extrai metadados e descrições oficiais do GitHub e gera o arquivo estático `data/projetos.json`.
 - **Catálogo Dinâmico com Filtros e Busca Inteligente:**
   - Filtragem instantânea por categoria (**Todos**, **Full-Stack & IA**, **Back-End & CI/CD** e **Front-End**).
@@ -37,7 +38,7 @@ Esse é o meu portfólio pessoal, desenvolvido para apresentar um pouco sobre mi
   - Ordenação por **Mais recentes**, **Mais estrelados** ou **Ordem alfabética**.
 - **Modais de Detalhes Padronizados:** Ao clicar em qualquer card ou em **Ver Detalhes**, um modal exibe a ficha técnica completa do projeto (problema que resolve, funcionalidades principais, público-alvo, tecnologias utilizadas e links para demo e código-fonte).
 - **Terminal Interativo (`AliceOS`):** Console funcional embutido na página com comandos reais (`help`, `sobre`, `skills`, `projetos`, `github`, `clear`) e dezenas de *easter eggs* escondidos (`ps2`, `jarvis`, `matrix`, `zelda`, `pokemon`, `tony stark`, entre outros).
-- **Animações de Scroll Reveal e Ambiente Imersivo:** Entrada nítida e escalonada das seções e cards conforme a rolagem da página (`IntersectionObserver`), vídeo de fundo temático de PS2 (`ps2.mp4`), efeito de digitação dinâmica (*typewriter*) e layout responsivo.
+- **Animações de Scroll Reveal e Ambiente Imersivo:** Entrada nítida e escalonada das seções e cards conforme a rolagem da página (`IntersectionObserver`), vídeo de fundo temático de PS2 (`ps2.mp4`), efeito de digitação dinâmica (*typewriter*) e estatísticas do GitHub em tempo real com animação da cobrinha das contribuições.
 
 ---
 
@@ -120,9 +121,9 @@ portfolio/
 ├── img/                           # Imagens de capa e previews dos projetos
 ├── scripts/
 │   └── syncProjetos.js            # Script Node.js de coleta e padronização
-├── index.html                     # Estrutura semântica e modais
-├── styles.css                     # Estilização responsiva e tema escuro/PS2
-├── script.js                      # Terminal AliceOS, filtros, busca e renderização
+├── index.html                     # Estrutura semântica, sidebar e modais
+├── styles.css                     # Estilização responsiva, sidebar e tema escuro/PS2
+├── script.js                      # Terminal AliceOS, ScrollSpy, filtros, busca e renderização
 ├── ps2.mp4                        # Vídeo de fundo da seção principal
 └── README.md
 ```
@@ -130,7 +131,6 @@ portfolio/
 <div align="center">
   <p>Desenvolvido por <b>Alice Silva Pereira</b> 🚀</p>
   <p>Gostou? Dá uma estrela no repositório! (⭐️ quero pegar conquistas)<br>
-    <a href="https://github.com/AliceSilva2012?tab=repositories">Ou explore meus outros repositórios.</a>
+    <a href="[https://github.com/AliceSilva2012?tab=repositories](https://github.com/AliceSilva2012?tab=repositories)">Ou explore meus outros repositórios.</a>
   </p>
 </div>
-
