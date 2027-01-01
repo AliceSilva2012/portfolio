@@ -207,6 +207,19 @@ const PERFIS_PROJETOS = {
       'Persistência local com contador de cliques em dados.json e utilitário CLI (cli.js) para terminal'
     ],
     paraQuemE: 'Desenvolvedores, estudantes de programação e recrutadores que querem compartilhar links de projetos de forma mais limpa e acompanhar os cliques.'
+  },
+   'uptime-checker': {
+  titulo: 'Uptime Checker – Monitoramento de Sites e APIs',
+  categoria: 'fullstack',
+  etiqueta: 'Full-Stack & APIs',
+  tecnologias: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Express.js', 'Nodemailer', 'Gmail SMTP'],
+  problema: 'Monitora continuamente se sites e APIs estão no ar ou fora do ar, medindo latência e código HTTP em um dashboard dark mode com alertas automáticos por e-mail.',
+  pontosChave: [
+    'Verificações automáticas em segundo plano com setInterval e timeout via AbortController',
+    'Alertas por e-mail com Nodemailer (Gmail SMTP) e lógica anti-spam por mudança de status',
+    'CRUD completo com persistência local em JSON (data/sites.json) via módulo fs'
+  ],
+  paraQuemE: 'Desenvolvedores e equipes que querem acompanhar a disponibilidade de sites e APIs com alertas diretos no e-mail sem depender de bancos externos.'
   }
 };
 
