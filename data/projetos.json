@@ -1,5 +1,36 @@
 [
   {
+    "id": 1520142732,
+    "repositorio": "uptime-checker",
+    "titulo": "Uptime Checker – Monitoramento de Sites e APIs",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & APIs",
+    "resumoCurto": "Monitoramento full-stack de sites e APIs com Node.js, Express e Nodemailer — verificações automáticas em segundo plano, lógica anti-spam para alertas por e-mail e persistência em JSON.",
+    "problema": "Monitora continuamente se sites e APIs estão no ar ou fora do ar, medindo latência e código HTTP em um dashboard dark mode com alertas automáticos por e-mail.",
+    "pontosChave": [
+      "Verificações automáticas em segundo plano com setInterval e timeout via AbortController",
+      "Alertas por e-mail com Nodemailer (Gmail SMTP) e lógica anti-spam por mudança de status",
+      "CRUD completo com persistência local em JSON (data/sites.json) via módulo fs"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Nodemailer",
+      "Gmail SMTP"
+    ],
+    "paraQuemE": "Desenvolvedores e equipes que querem acompanhar a disponibilidade de sites e APIs com alertas diretos no e-mail sem depender de bancos externos.",
+    "imagem": "./img/projeto14.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/uptime-checker",
+    "urlGithub": "https://github.com/AliceSilva2012/uptime-checker",
+    "urlDemo": "",
+    "estrelas": 0,
+    "ultimoCommitEm": "2027-01-01T18:38:46Z",
+    "atualizadoEm": "2027-01-01T18:43:29Z"
+  },
+  {
     "id": 1495216273,
     "repositorio": "nexsteam",
     "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
