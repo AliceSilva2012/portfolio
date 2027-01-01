@@ -18,7 +18,8 @@ const CAPAS_LOCAIS = {
   ominitrix: './img/projeto9.png',
   'trainer-wiki': './img/projeto11.png',
     nexsteam: './img/projeto12.png',
-  'analisador-texto': './img/projeto13.png'
+  'analisador-texto': './img/projeto13.png',
+  'uptime-checker': './img/projeto14.png'
 };
 
 const PERFIS_PROJETOS = {
