@@ -103,9 +103,8 @@ flowchart LR
    ```
 
 4. **Inicie a interface Front-end:**
-   - Abra a pasta no **VS Code**, clique com o botão direito no arquivo `index.html` e selecione **Open with Live Server**.
-   - Navegue pelos cards, teste os filtros e a barra de busca inteligente.
-   - Explore o **terminal AliceOS** digitando `help` (e tente encontrar os *easter eggs* escondidos!).
+   - **No VS Code:** clique com o botão direito em `index.html` e selecione **Open with Live Server**.
+   - **Via terminal (opcional):** rode um servidor estático na pasta, como `npx serve` ou `python3 -m http.server`.
 
 ---
 
