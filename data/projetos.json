@@ -1,5 +1,66 @@
 [
   {
+    "id": 1495216273,
+    "repositorio": "nexsteam",
+    "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
+    "categoria": "fullstack",
+    "etiqueta": "Full-Stack & APIs",
+    "resumoCurto": "Catálogo full-stack de filmes, séries e animes desenvolvido com Node.js e Express, integrando buscas em paralelo na Wikipedia REST API e TVMaze API, persistência de favoritos em JSON e modal interativo com trailers do YouTube.",
+    "problema": "Centraliza filmes, séries e animes em uma vitrine única com busca rápida, trailers e lista de favoritos persistente, reunindo diversos tipos de conteúdo em uma só interface.",
+    "pontosChave": [
+      "Consultas paralelas com Promise.all nas APIs da Wikipedia e TVMaze com cache em memória",
+      "Persistência de favoritos em arquivo JSON via rotas REST (GET, POST, DELETE)",
+      "Modal de detalhes com player de trailers do YouTube e tradução sob demanda"
+    ],
+    "tecnologias": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Wikipedia API",
+      "TVMaze API"
+    ],
+    "paraQuemE": "Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming de fácil acesso.",
+    "imagem": "./img/projeto12.png",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
+    "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
+    "urlDemo": "https://nexsteam.vercel.app/",
+    "estrelas": 1,
+    "ultimoCommitEm": "2027-01-01T01:15:23Z",
+    "atualizadoEm": "2026-12-21T14:16:44Z"
+  },
+  {
+    "id": 1506198996,
+    "repositorio": "encurtador-links",
+    "titulo": "Encurtador de Links para Devs",
+    "categoria": "backend",
+    "etiqueta": "Back-End & API REST",
+    "resumoCurto": "API REST de encurtador de links para devs em Node.js e Express, com whitelist de domínios (GitHub, Vercel, Netlify, Render e Railway), alias personalizado, contador de cliques, persistência em JSON e CLI interativo.",
+    "problema": "Organiza e encurta URLs longas de repositórios e deploys com apelidos fáceis de compartilhar, bloqueando domínios não confiáveis por whitelist e contabilizando os acessos.",
+    "pontosChave": [
+      "Rotas REST (GET, POST, DELETE) com suporte a alias opcional e redirecionamento HTTP",
+      "Validação de URLs por whitelist de domínios para devs e prevenção de duplicidade (HTTP 409)",
+      "Persistência local com contador de cliques em dados.json e utilitário CLI (cli.js) para terminal"
+    ],
+    "tecnologias": [
+      "Node.js",
+      "Express.js",
+      "JavaScript",
+      "API REST",
+      "CLI",
+      "JSON"
+    ],
+    "paraQuemE": "Desenvolvedores, estudantes de programação e recrutadores que querem compartilhar links de projetos de forma mais limpa e acompanhar os cliques.",
+    "imagem": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
+    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
+    "urlGithub": "https://github.com/AliceSilva2012/encurtador-links",
+    "urlDemo": "",
+    "estrelas": 1,
+    "ultimoCommitEm": "2027-01-01T01:10:00Z",
+    "atualizadoEm": "2026-12-21T22:54:52Z"
+  },
+  {
     "id": 1382495799,
     "repositorio": "selibi",
     "titulo": "Blog Literário Selibi",
@@ -288,37 +349,6 @@
     "atualizadoEm": "2026-12-20T20:41:28Z"
   },
   {
-    "id": 1495216273,
-    "repositorio": "nexsteam",
-    "titulo": "NexSteam – Catálogo de Filmes, Séries e Animes",
-    "categoria": "fullstack",
-    "etiqueta": "Full-Stack & APIs",
-    "resumoCurto": "Catálogo full-stack de filmes, séries e animes desenvolvido com Node.js e Express, integrando buscas em paralelo na Wikipedia REST API e TVMaze API, persistência de favoritos em JSON e modal interativo com trailers do YouTube.",
-    "problema": "Centraliza filmes, séries e animes em uma vitrine única com busca rápida, trailers e lista de favoritos persistente, reunindo diversos tipos de conteúdo em uma só interface.",
-    "pontosChave": [
-      "Consultas paralelas com Promise.all nas APIs da Wikipedia e TVMaze com cache em memória",
-      "Persistência de favoritos em arquivo JSON via rotas REST (GET, POST, DELETE)",
-      "Modal de detalhes com player de trailers do YouTube e tradução sob demanda"
-    ],
-    "tecnologias": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "Node.js",
-      "Express.js",
-      "Wikipedia API",
-      "TVMaze API"
-    ],
-    "paraQuemE": "Fãs de filmes, séries e animes que querem organizar e explorar títulos em uma interface estilo streaming de fácil acesso.",
-    "imagem": "./img/projeto12.png",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/nexsteam",
-    "urlGithub": "https://github.com/AliceSilva2012/nexsteam",
-    "urlDemo": "https://nexsteam.vercel.app/",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-30T01:50:30Z",
-    "atualizadoEm": "2026-12-21T14:16:44Z"
-  },
-  {
     "id": 1353830860,
     "repositorio": "pixelhub",
     "titulo": "PixelHub",
@@ -349,36 +379,6 @@
     "estrelas": 1,
     "ultimoCommitEm": "2026-12-30T01:46:46Z",
     "atualizadoEm": "2026-12-28T14:41:32Z"
-  },
-  {
-    "id": 1506198996,
-    "repositorio": "encurtador-links",
-    "titulo": "Encurtador de Links para Devs",
-    "categoria": "backend",
-    "etiqueta": "Back-End & API REST",
-    "resumoCurto": "API REST de encurtador de links para devs em Node.js e Express, com whitelist de domínios (GitHub, Vercel, Netlify, Render e Railway), alias personalizado, contador de cliques, persistência em JSON e CLI interativo.",
-    "problema": "Organiza e encurta URLs longas de repositórios e deploys com apelidos fáceis de compartilhar, bloqueando domínios não confiáveis por whitelist e contabilizando os acessos.",
-    "pontosChave": [
-      "Rotas REST (GET, POST, DELETE) com suporte a alias opcional e redirecionamento HTTP",
-      "Validação de URLs por whitelist de domínios para devs e prevenção de duplicidade (HTTP 409)",
-      "Persistência local com contador de cliques em dados.json e utilitário CLI (cli.js) para terminal"
-    ],
-    "tecnologias": [
-      "Node.js",
-      "Express.js",
-      "JavaScript",
-      "API REST",
-      "CLI",
-      "JSON"
-    ],
-    "paraQuemE": "Desenvolvedores, estudantes de programação e recrutadores que querem compartilhar links de projetos de forma mais limpa e acompanhar os cliques.",
-    "imagem": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
-    "imagemAlternativa": "https://opengraph.githubassets.com/1/AliceSilva2012/encurtador-links",
-    "urlGithub": "https://github.com/AliceSilva2012/encurtador-links",
-    "urlDemo": "",
-    "estrelas": 1,
-    "ultimoCommitEm": "2026-12-25T21:01:21Z",
-    "atualizadoEm": "2026-12-21T22:54:52Z"
   },
   {
     "id": 1503691099,
